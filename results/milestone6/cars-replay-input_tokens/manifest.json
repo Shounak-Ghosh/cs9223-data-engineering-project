@@ -1,0 +1,67 @@
+{
+  "agreement_threshold": 0.95,
+  "api_calls_made": 0,
+  "calls_files": {
+    "results/milestone6/cars-collect/combined-crash-brakes/calls.jsonl": "51f0475e0a7429292a76dcf09784c9c85e03f960e71e94e785d60b3fa8f851e5",
+    "results/milestone6/cars-collect/combined-crash-injury-airbags/calls.jsonl": "536ae9e3776908ca3246eb972b61ef105b9a27769d529eb285e57cbc901519bb",
+    "results/milestone6/cars-collect/combined-crash-injury/calls.jsonl": "921fce58c1355a1214328e2cf322c37085cf7bb2eb7302fd49cdb45fd6609709",
+    "results/milestone6/cars-collect/combined-injury-airbags/calls.jsonl": "1270de997fad0902cef26b96326a9abb8ab2a36558e788bdf4684cd18a269ceb",
+    "results/milestone6/cars-collect/independent/calls.jsonl": "bcd2e5c1f5d112dd1b23d7501d9a0bb455a1415f5f9854f84f6753ebb2f59d0f"
+  },
+  "created_at": "2026-12-04T17:01:28.736381+00:00",
+  "dataset": "sembench-cars",
+  "guard_rows": [
+    3,
+    5,
+    10
+  ],
+  "input_file": "data/sembench_cars.jsonl",
+  "input_sha256": "0509bd97c9301c0f1e1195984cc61da5ceb3e238389a90614f2a1350eebb6e26",
+  "k": [
+    10,
+    20
+  ],
+  "modes": [
+    "full",
+    "cheap"
+  ],
+  "objective": "input_tokens",
+  "pricing": {
+    "input_per_million": 0.042,
+    "output_per_million": 0.0
+  },
+  "queries": [
+    "crash,injury",
+    "crash,brakes",
+    "injury,airbags",
+    "crash,injury,airbags"
+  ],
+  "repeat_check": {
+    "repeated_requests": 0,
+    "same_decisions": 0,
+    "same_input_tokens": 0
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "threshold": 0.5
+}

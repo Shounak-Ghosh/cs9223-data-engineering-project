@@ -1,0 +1,156 @@
+{
+  "call_bounds": {
+    "combined_calls": 2400,
+    "one_question_calls": 2400,
+    "queries": [
+      "crash,injury",
+      "crash,brakes",
+      "injury,airbags",
+      "crash,injury,airbags"
+    ],
+    "records": 600,
+    "total_calls": 4800
+  },
+  "filters": {
+    "airbags": "Is this vehicle complaint mainly about the airbags?",
+    "brakes": "Is this vehicle complaint mainly about the service brakes (the regular braking system)?",
+    "crash": "Does this vehicle complaint describe a crash, accident, or collision?",
+    "injury": "Does this vehicle complaint report that someone was injured?"
+  },
+  "finished_at": "2026-12-04T16:59:58.533038+00:00",
+  "input_file": "data/sembench_cars.jsonl",
+  "input_manifest": {
+    "crash_flag_counts": {
+      "False": 300,
+      "True": 300
+    },
+    "dataset": {
+      "name": "SemBench",
+      "revision": "c4b2bcff3a5907148f504cfb6faea4c6d3f90e8f",
+      "scenario": "cars_text_complaints",
+      "source_url": "https://github.com/SemBench/SemBench"
+    },
+    "dataset_repo": "https://github.com/SemBench/SemBench",
+    "duplicate_texts": 0,
+    "gold_positive_counts": {
+      "airbags": 101,
+      "brakes": 60,
+      "crash": 300,
+      "injury": 131
+    },
+    "metadata_fields_not_sent": [
+      "component_class",
+      "numberOfInjuries",
+      "make",
+      "model",
+      "modelYear",
+      "crash_flag"
+    ],
+    "model_input": "text only; gold and metadata fields are never sent",
+    "predicates_file": "data/cars/predicates.json",
+    "predicates_sha256": "4983f96084a53190e96310a0ad5fb74422df874e541f4f9f40af258ee523eea4",
+    "sample_rows": 600,
+    "sample_seed": 42,
+    "sample_sha256": "0509bd97c9301c0f1e1195984cc61da5ceb3e238389a90614f2a1350eebb6e26",
+    "sampling_method": "enriched: 300 crash and 300 non-crash complaints, seed 42, source order",
+    "source_download": "https://drive.usercontent.google.com/download?id=1ER5pooCIi2q6ZTYUrJw_ha_X3byNQB9M&export=download&confirm=t",
+    "source_files": {
+      "nhtsa-dataset.zip": "22a287c85c3f3d5e27372ea2a5db3f642352e4a21186bfd0dbcf3f3a687f068e",
+      "nhtsa_dataset/nhtsa_component_classification.csv": "9578a2e6e3fbec717c8237d4a53d8d09aaeffbcaab439a3cca3b8c2d072a8c9e"
+    },
+    "source_gold_rates": {
+      "airbags": 0.03937203136028079,
+      "brakes": 0.07101844610190183,
+      "crash": 0.04873179075342248,
+      "injury": 0.030578181332621177
+    },
+    "source_rows": 157269,
+    "task": {
+      "dataset": {
+        "name": "SemBench",
+        "revision": "c4b2bcff3a5907148f504cfb6faea4c6d3f90e8f",
+        "scenario": "cars_text_complaints",
+        "source_url": "https://github.com/SemBench/SemBench"
+      },
+      "id_column": "odiNumber",
+      "predicates": {
+        "airbags": {
+          "kind": "semantic",
+          "label_column": "airbags_label",
+          "label_source": "NHTSA complaint field as filed (SemBench Cars nhtsa_component_classification.csv): positive when component_class in ['AIR BAGS']",
+          "negative_values": [
+            "0"
+          ],
+          "positive_values": [
+            "1"
+          ],
+          "prompt": "Is this vehicle complaint mainly about the airbags?"
+        },
+        "brakes": {
+          "kind": "semantic",
+          "label_column": "brakes_label",
+          "label_source": "NHTSA complaint field as filed (SemBench Cars nhtsa_component_classification.csv): positive when component_class in ['SERVICE BRAKES']",
+          "negative_values": [
+            "0"
+          ],
+          "positive_values": [
+            "1"
+          ],
+          "prompt": "Is this vehicle complaint mainly about the service brakes (the regular braking system)?"
+        },
+        "crash": {
+          "kind": "semantic",
+          "label_column": "crash_label",
+          "label_source": "NHTSA complaint field as filed (SemBench Cars nhtsa_component_classification.csv): positive when crash in ['True']",
+          "negative_values": [
+            "0"
+          ],
+          "positive_values": [
+            "1"
+          ],
+          "prompt": "Does this vehicle complaint describe a crash, accident, or collision?"
+        },
+        "injury": {
+          "kind": "semantic",
+          "label_column": "injury_label",
+          "label_source": "NHTSA complaint field as filed (SemBench Cars nhtsa_component_classification.csv): positive when numberOfInjuries > 0",
+          "negative_values": [
+            "0"
+          ],
+          "positive_values": [
+            "1"
+          ],
+          "prompt": "Does this vehicle complaint report that someone was injured?"
+        }
+      },
+      "text_column": "summary"
+    },
+    "task_canonical_sha256": "c961812cf88b57a1be779573b019a37c617a07ed2222e1665b6cc0ffd91a00ed"
+  },
+  "n_records": 600,
+  "pricing": {
+    "input_per_million": 0.042,
+    "output_per_million": 0.0
+  },
+  "pricing_source": "https://docs.typesafe.ai/models; checked 2026-11-09; Jev 1.14",
+  "python": "3.11.18",
+  "requested_model": "jev-1.14.0",
+  "resolved_models": [
+    "jev-1.14.0"
+  ],
+  "runs": {
+    "combined-crash-brakes": "combined:crash,brakes",
+    "combined-crash-injury": "combined:crash,injury",
+    "combined-crash-injury-airbags": "combined:crash,injury,airbags",
+    "combined-injury-airbags": "combined:injury,airbags",
+    "independent": "independent:crash,injury,brakes,airbags"
+  },
+  "sdk_max_retries": 0,
+  "selected_records_sha256": "5bbd5635817361b9e4cadbe0b7d028f868252ec6abddab287fc32307ca73f3e4",
+  "source_sample_sha256": "0509bd97c9301c0f1e1195984cc61da5ceb3e238389a90614f2a1350eebb6e26",
+  "started_at": "2026-12-04T16:52:50.708358+00:00",
+  "status": "complete",
+  "task_sha256": "386e295357f465a810f376f28a5714293d4db93f6d28e5e5f0c73ace12ac5ee4",
+  "threshold": 0.5,
+  "typesafe_sdk_version": "0.7.5"
+}

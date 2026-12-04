@@ -1,0 +1,80 @@
+{
+  "description": "Gold-label rules for the Milestone 6 SemBench Medical text predicates. Diagnosis predicates are positive exactly when the joined text_diagnosis is listed. Text predicates are positive when the regular expression matches the symptom text (case-insensitive). Every diagnosis in the source must appear in all_diagnoses.",
+  "all_diagnoses": [
+    "acne",
+    "allergy",
+    "arthritis",
+    "bronchial asthma",
+    "cervical spondylosis",
+    "chicken pox",
+    "common cold",
+    "dengue",
+    "diabetes",
+    "dimorphic hemorrhoids",
+    "drug reaction",
+    "fungal infection",
+    "gastroesophageal reflux disease",
+    "hypertension",
+    "impetigo",
+    "jaundice",
+    "malaria",
+    "migraine",
+    "peptic ulcer disease",
+    "pneumonia",
+    "psoriasis",
+    "typhoid",
+    "urinary tract infection",
+    "varicose veins"
+  ],
+  "predicates": {
+    "skin": {
+      "prompt": "Do these symptoms describe a skin condition?",
+      "rule": "diagnosis",
+      "positive_diagnoses": ["acne", "chicken pox", "fungal infection", "impetigo", "psoriasis"]
+    },
+    "infectious": {
+      "prompt": "Do these symptoms suggest an infectious disease?",
+      "rule": "diagnosis",
+      "positive_diagnoses": [
+        "chicken pox",
+        "common cold",
+        "dengue",
+        "fungal infection",
+        "impetigo",
+        "malaria",
+        "pneumonia",
+        "typhoid",
+        "urinary tract infection"
+      ]
+    },
+    "respiratory": {
+      "prompt": "Do these symptoms suggest a respiratory condition?",
+      "rule": "diagnosis",
+      "positive_diagnoses": ["allergy", "bronchial asthma", "common cold", "pneumonia"]
+    },
+    "fever": {
+      "prompt": "Does the patient report a fever or high temperature?",
+      "rule": "text_regex",
+      "pattern": "\\b(fevers?|feverish|temperatures?|febrile)\\b",
+      "exclude_sentence_pattern": "\\blow (body )?temperatures?\\b|\\btemperatures?\\b[^.!?]*\\b(consistently low|fluctuat\\w*|humidity)\\b|\\b(changes? in|fluctuat\\w*)\\b[^.!?]*\\btemperatures?\\b|\\btemperature changes\\b"
+    },
+    "skin_detailed": {
+      "prompt": "Do these symptoms describe a skin condition? Count it as a skin condition when the main signs are on the skin, such as rashes, pimples, blisters, red or scaly patches, peeling, itching skin lesions, or changes in skin color or texture. This includes skin infections caused by bacteria, fungi, or viruses, for example impetigo, ringworm or other fungal skin infections, and chickenpox. Do not count it when skin signs are only a minor part of another illness, such as flushing with a fever, or when the main complaint is an allergic or medication reaction rather than a skin disease.",
+      "rule": "diagnosis",
+      "positive_diagnoses": ["acne", "chicken pox", "fungal infection", "impetigo", "psoriasis"]
+    }
+  },
+  "borderline_decisions": {
+    "allergy": "Not skin (main complaints are sneezing, watery eyes and congestion); counted as respiratory.",
+    "drug reaction": "Not skin and not infectious: a medication reaction, even when it causes a rash.",
+    "jaundice": "Not infectious: the label names a symptom with many non-infectious causes; not classified as digestive here because no digestive predicate is used.",
+    "chicken pox": "Both skin and infectious (viral infection whose main sign is a rash).",
+    "fungal infection": "Both skin and infectious (fungal skin infection).",
+    "impetigo": "Both skin and infectious (bacterial skin infection).",
+    "common cold": "Both infectious and respiratory.",
+    "pneumonia": "Both infectious and respiratory.",
+    "bronchial asthma": "Respiratory, not infectious.",
+    "urinary tract infection": "Infectious only.",
+    "fever": "Labeled from the text, not the diagnosis: whether the patient reports a fever. A sentence counts when it matches pattern and does not match exclude_sentence_pattern, so 'low temperatures', 'changes in temperature' and 'fluctuating temperature' are not fevers. Chills, shivering or sweating alone do not count."
+  }
+}

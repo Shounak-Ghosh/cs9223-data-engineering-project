@@ -1,0 +1,2212 @@
+{
+  "queries": {
+    "crash AND brakes": {
+      "baselines": {
+        "combined:crash,brakes": {
+          "per_row": {
+            "calls": 1.0,
+            "input_tokens": 486.275,
+            "latency": 0.08477899588033325,
+            "usd": 2.0423550000000002e-05
+          },
+          "quality": {
+            "f1": 0.5,
+            "fn": 1,
+            "fp": 3,
+            "gold_selectivity": 0.075,
+            "n": 40,
+            "precision": 0.4,
+            "predicted_selectivity": 0.125,
+            "recall": 0.6666666666666666,
+            "tn": 34,
+            "tp": 2
+          },
+          "strategy": "combined",
+          "totals": {
+            "calls": 40.0,
+            "input_tokens": 19451.0,
+            "latency": 3.3911598352133296,
+            "usd": 0.0008169420000000001
+          }
+        },
+        "independent:crash,brakes": {
+          "per_row": {
+            "calls": 2.0,
+            "input_tokens": 930.55,
+            "latency": 0.22008107502624624,
+            "usd": 3.908310000000003e-05
+          },
+          "quality": {
+            "f1": 0.5,
+            "fn": 1,
+            "fp": 3,
+            "gold_selectivity": 0.075,
+            "n": 40,
+            "precision": 0.4,
+            "predicted_selectivity": 0.125,
+            "recall": 0.6666666666666666,
+            "tn": 34,
+            "tp": 2
+          },
+          "strategy": "independent",
+          "totals": {
+            "calls": 80.0,
+            "input_tokens": 37222.0,
+            "latency": 8.80324300104985,
+            "usd": 0.0015633240000000014
+          }
+        },
+        "sequential:brakes,crash": {
+          "per_row": {
+            "calls": 1.15,
+            "input_tokens": 529.175,
+            "latency": 0.13700538140110438,
+            "usd": 2.2225350000000002e-05
+          },
+          "quality": {
+            "f1": 0.5,
+            "fn": 1,
+            "fp": 3,
+            "gold_selectivity": 0.075,
+            "n": 40,
+            "precision": 0.4,
+            "predicted_selectivity": 0.125,
+            "recall": 0.6666666666666666,
+            "tn": 34,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 46.0,
+            "input_tokens": 21167.0,
+            "latency": 5.4802152560441755,
+            "usd": 0.000889014
+          }
+        },
+        "sequential:crash,brakes": {
+          "per_row": {
+            "calls": 1.5,
+            "input_tokens": 711.7,
+            "latency": 0.14493196972471195,
+            "usd": 2.9891400000000024e-05
+          },
+          "quality": {
+            "f1": 0.5,
+            "fn": 1,
+            "fp": 3,
+            "gold_selectivity": 0.075,
+            "n": 40,
+            "precision": 0.4,
+            "predicted_selectivity": 0.125,
+            "recall": 0.6666666666666666,
+            "tn": 34,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 60.0,
+            "input_tokens": 28468.0,
+            "latency": 5.7972787889884785,
+            "usd": 0.0011956560000000009
+          }
+        }
+      },
+      "gold_positives": 3,
+      "optimizer": {
+        "cheap-g5-k10": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 10.627862313487961,
+            "break_even_rows_vs_best_fixed_order": 121.11111111111126,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 21.145906346801723,
+            "chosen_cost_per_row": 490.565,
+            "overhead": 9581.75,
+            "ratio_vs_always_combined@100": 1.1049838054598735,
+            "ratio_vs_always_combined@1000": 1.018438332219423,
+            "ratio_vs_always_combined@10000": 1.0097837848953781,
+            "ratio_vs_always_separate@100": 0.5774284025576272,
+            "ratio_vs_always_separate@1000": 0.5322025683735425,
+            "ratio_vs_always_separate@10000": 0.527679984955134,
+            "ratio_vs_best_fixed_order@100": 1.0154032219965041,
+            "ratio_vs_best_fixed_order@1000": 0.9358739547408702,
+            "ratio_vs_best_fixed_order@10000": 0.9279210280153067,
+            "ratio_vs_oracle@100": 1.1049838054598735,
+            "ratio_vs_oracle@1000": 1.018438332219423,
+            "ratio_vs_oracle@10000": 1.0097837848953781,
+            "ratio_vs_worst_fixed_order@100": 0.7549894618519039,
+            "ratio_vs_worst_fixed_order@1000": 0.6958565406772517,
+            "ratio_vs_worst_fixed_order@10000": 0.6899432485597864
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:crash,brakes": 18,
+              "sequential:brakes,crash": 2
+            },
+            "f1": {
+              "max": 0.5,
+              "mean": 0.5,
+              "min": 0.5
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:crash,brakes",
+            "picked_oracle_plan": 0.9,
+            "plan_regret": {
+              "max": 0.08822168526039786,
+              "mean": 0.008822168526039786,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.4429078196493754,
+              "mean": 1.257670556783713,
+              "min": 1.202251812246157
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.7540164418892054,
+              "mean": 0.6572175057761539,
+              "min": 0.6282574821342217
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.3259318750885813,
+              "mean": 1.1557117210752588,
+              "min": 1.1047857514054897
+            },
+            "ratio_vs_oracle": {
+              "max": 1.4429078196493754,
+              "mean": 1.257670556783713,
+              "min": 1.202251812246157
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 0.9858788815512154,
+              "mean": 0.8593139665589434,
+              "min": 0.8214486440916117
+            },
+            "reference_plans": {
+              "always_combined": "combined:crash,brakes",
+              "always_separate": "independent:crash,brakes",
+              "best_fixed_order": "sequential:brakes,crash",
+              "worst_fixed_order": "sequential:crash,brakes"
+            },
+            "relative_prediction_error": {
+              "max": 0.09494736842105268,
+              "mean": -0.038389188246297036,
+              "min": -0.2063020214030915
+            },
+            "sample_fill_cost": {
+              "max": 2145.0,
+              "mean": 213.35,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 10745.0,
+              "mean": 9368.4,
+              "min": 8369.0
+            },
+            "total_cost": {
+              "max": 28066.0,
+              "mean": 24462.95,
+              "min": 23385.0
+            }
+          }
+        },
+        "cheap-g5-k20": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 12.01540961623692,
+            "break_even_rows_vs_best_fixed_order": 136.92307692307708,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 23.906663350442034,
+            "chosen_cost_per_row": 490.565,
+            "overhead": 15097.9,
+            "ratio_vs_always_combined@100": 1.1175384299007762,
+            "ratio_vs_always_combined@1000": 1.0196937946635136,
+            "ratio_vs_always_combined@10000": 1.0099093311397873,
+            "ratio_vs_always_separate@100": 0.5839890387405298,
+            "ratio_vs_always_separate@1000": 0.5328586319918328,
+            "ratio_vs_always_separate@10000": 0.5277455913169632,
+            "ratio_vs_best_fixed_order@100": 1.0269400481882176,
+            "ratio_vs_best_fixed_order@1000": 0.9370276373600417,
+            "ratio_vs_best_fixed_order@10000": 0.9280363962772241,
+            "ratio_vs_oracle@100": 1.1175384299007762,
+            "ratio_vs_oracle@1000": 1.0196937946635136,
+            "ratio_vs_oracle@10000": 1.0099093311397873,
+            "ratio_vs_worst_fixed_order@100": 0.7635675144021357,
+            "ratio_vs_worst_fixed_order@1000": 0.6967143459322749,
+            "ratio_vs_worst_fixed_order@10000": 0.6900290290852888
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:crash,brakes": 18,
+              "sequential:brakes,crash": 2
+            },
+            "f1": {
+              "max": 0.5,
+              "mean": 0.5,
+              "min": 0.5
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:crash,brakes",
+            "picked_oracle_plan": 0.9,
+            "plan_regret": {
+              "max": 0.08822168526039786,
+              "mean": 0.008822168526039786,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.754202868747108,
+              "mean": 1.2912857950748033,
+              "min": 1.2126368824224976
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.916689054860029,
+              "mean": 0.6747837300521197,
+              "min": 0.633684380205255
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.6119903623564984,
+              "mean": 1.1866017857986488,
+              "min": 1.11432890820617
+            },
+            "ratio_vs_oracle": {
+              "max": 1.754202868747108,
+              "mean": 1.2912857950748033,
+              "min": 1.2126368824224976
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.1985738372909933,
+              "mean": 0.8822818603344106,
+              "min": 0.8285443304763243
+            },
+            "reference_plans": {
+              "always_combined": "combined:crash,brakes",
+              "always_separate": "independent:crash,brakes",
+              "best_fixed_order": "sequential:brakes,crash",
+              "worst_fixed_order": "sequential:crash,brakes"
+            },
+            "relative_prediction_error": {
+              "max": 0.04747368421052634,
+              "mean": -0.04929946880543174,
+              "min": -0.3379881044737522
+            },
+            "sample_fill_cost": {
+              "max": 8175.0,
+              "mean": 791.05,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 15387.0,
+              "mean": 14306.85,
+              "min": 13471.0
+            },
+            "total_cost": {
+              "max": 34121.0,
+              "mean": 25116.8,
+              "min": 23587.0
+            }
+          }
+        },
+        "full-k10": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 20.361035035285298,
+            "break_even_rows_vs_best_fixed_order": 232.0266770266773,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 40.51167838650598,
+            "chosen_cost_per_row": 490.565,
+            "overhead": 13864.2,
+            "ratio_vs_always_combined@100": 1.1930502287800113,
+            "ratio_vs_always_combined@1000": 1.027244974551437,
+            "ratio_vs_always_combined@10000": 1.0106644491285794,
+            "ratio_vs_always_separate@100": 0.62344903551663,
+            "ratio_vs_always_separate@1000": 0.5368046316694428,
+            "ratio_vs_always_separate@10000": 0.5281401912847241,
+            "ratio_vs_best_fixed_order@100": 1.0963301365332832,
+            "ratio_vs_best_fixed_order@1000": 0.9439666461945481,
+            "ratio_vs_best_fixed_order@10000": 0.9287302971606746,
+            "ratio_vs_oracle@100": 1.1930502287800113,
+            "ratio_vs_oracle@1000": 1.027244974551437,
+            "ratio_vs_oracle@10000": 1.0106644491285794,
+            "ratio_vs_worst_fixed_order@100": 0.8151615849374737,
+            "ratio_vs_worst_fixed_order@1000": 0.7018737529858086,
+            "ratio_vs_worst_fixed_order@10000": 0.6905449697906421
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:crash,brakes": 18,
+              "sequential:brakes,crash": 2
+            },
+            "f1": {
+              "max": 0.5,
+              "mean": 0.5,
+              "min": 0.5
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:crash,brakes",
+            "picked_oracle_plan": 0.9,
+            "plan_regret": {
+              "max": 0.08822168526039786,
+              "mean": 0.008822168526039786,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.5526708138399055,
+              "mean": 1.4778366150840574,
+              "min": 1.4233201377821192
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.811374993283542,
+              "mean": 0.7722690881736607,
+              "min": 0.7437805598839397
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.4267964284027024,
+              "mean": 1.3580290074172061,
+              "min": 1.3079321585486843
+            },
+            "ratio_vs_oracle": {
+              "max": 1.5526708138399055,
+              "mean": 1.4778366150840574,
+              "min": 1.4233201377821192
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.0608753688351833,
+              "mean": 1.0097442742728677,
+              "min": 0.9724954334691583
+            },
+            "reference_plans": {
+              "always_combined": "combined:crash,brakes",
+              "always_separate": "independent:crash,brakes",
+              "best_fixed_order": "sequential:brakes,crash",
+              "worst_fixed_order": "sequential:crash,brakes"
+            },
+            "relative_prediction_error": {
+              "max": 0.09494736842105268,
+              "mean": -0.040535336158621926,
+              "min": -0.22467300832342446
+            },
+            "sample_fill_cost": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 15183.0,
+              "mean": 13864.2,
+              "min": 12561.0
+            },
+            "total_cost": {
+              "max": 30201.0,
+              "mean": 28745.4,
+              "min": 27685.0
+            }
+          }
+        },
+        "full-k20": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 41.28005337796576,
+            "break_even_rows_vs_best_fixed_order": 447.8260336155074,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 81.7410874238624,
+            "chosen_cost_per_row": 488.41999999999996,
+            "overhead": 28019.55,
+            "ratio_vs_always_combined@100": 1.3797367744588966,
+            "ratio_vs_always_combined@1000": 1.0419436532826074,
+            "ratio_vs_always_combined@10000": 1.0081643411649786,
+            "ratio_vs_always_separate@100": 0.7210053194347429,
+            "ratio_vs_always_separate@1000": 0.5444856805115253,
+            "ratio_vs_always_separate@10000": 0.5268337166192036,
+            "ratio_vs_best_fixed_order@100": 1.267882080597156,
+            "ratio_vs_best_fixed_order@1000": 0.9574737090754476,
+            "ratio_vs_best_fixed_order@10000": 0.9264328719232767,
+            "ratio_vs_oracle@100": 1.3797367744588966,
+            "ratio_vs_oracle@1000": 1.0419436532826074,
+            "ratio_vs_oracle@10000": 1.0081643411649786,
+            "ratio_vs_worst_fixed_order@100": 0.9427167345791765,
+            "ratio_vs_worst_fixed_order@1000": 0.7119167486300407,
+            "ratio_vs_worst_fixed_order@10000": 0.6888367500351271
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:crash,brakes": 19,
+              "sequential:brakes,crash": 1
+            },
+            "f1": {
+              "max": 0.5,
+              "mean": 0.5,
+              "min": 0.5
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:crash,brakes",
+            "picked_oracle_plan": 0.95,
+            "plan_regret": {
+              "max": 0.08822168526039786,
+              "mean": 0.004411084263019893,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 2.090329546038764,
+              "mean": 1.9513906740013367,
+              "min": 1.8934245025962675
+            },
+            "ratio_vs_always_separate": {
+              "max": 1.09233786470367,
+              "mean": 1.0197329536295738,
+              "min": 0.9894417280103165
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.920867387915151,
+              "mean": 1.793192233193178,
+              "min": 1.7399253555062124
+            },
+            "ratio_vs_oracle": {
+              "max": 2.090329546038764,
+              "mean": 1.9513906740013367,
+              "min": 1.8934245025962675
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.428235211465505,
+              "mean": 1.333304060699733,
+              "min": 1.2936981874385274
+            },
+            "reference_plans": {
+              "always_combined": "combined:crash,brakes",
+              "always_separate": "independent:crash,brakes",
+              "best_fixed_order": "sequential:brakes,crash",
+              "worst_fixed_order": "sequential:crash,brakes"
+            },
+            "relative_prediction_error": {
+              "max": 0.18060538116591918,
+              "mean": -0.03051922448488846,
+              "min": -0.1754159124213429
+            },
+            "sample_fill_cost": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 30753.0,
+              "mean": 28019.55,
+              "min": 26487.0
+            },
+            "total_cost": {
+              "max": 40659.0,
+              "mean": 37956.5,
+              "min": 36829.0
+            }
+          }
+        }
+      }
+    },
+    "crash AND injury": {
+      "baselines": {
+        "combined:crash,injury": {
+          "per_row": {
+            "calls": 1.0,
+            "input_tokens": 481.275,
+            "latency": 0.07773050308023813,
+            "usd": 2.0213550000000002e-05
+          },
+          "quality": {
+            "f1": 0.7999999999999999,
+            "fn": 2,
+            "fp": 1,
+            "gold_selectivity": 0.2,
+            "n": 40,
+            "precision": 0.8571428571428571,
+            "predicted_selectivity": 0.175,
+            "recall": 0.75,
+            "tn": 31,
+            "tp": 6
+          },
+          "strategy": "combined",
+          "totals": {
+            "calls": 40.0,
+            "input_tokens": 19251.0,
+            "latency": 3.109220123209525,
+            "usd": 0.0008085420000000001
+          }
+        },
+        "independent:crash,injury": {
+          "per_row": {
+            "calls": 2.0,
+            "input_tokens": 925.55,
+            "latency": 0.20182689782523083,
+            "usd": 3.8873100000000026e-05
+          },
+          "quality": {
+            "f1": 0.7999999999999999,
+            "fn": 2,
+            "fp": 1,
+            "gold_selectivity": 0.2,
+            "n": 40,
+            "precision": 0.8571428571428571,
+            "predicted_selectivity": 0.175,
+            "recall": 0.75,
+            "tn": 31,
+            "tp": 6
+          },
+          "strategy": "independent",
+          "totals": {
+            "calls": 80.0,
+            "input_tokens": 37022.0,
+            "latency": 8.073075913009234,
+            "usd": 0.001554924000000001
+          }
+        },
+        "sequential:crash,injury": {
+          "per_row": {
+            "calls": 1.5,
+            "input_tokens": 709.2,
+            "latency": 0.14718883637688124,
+            "usd": 2.9786400000000017e-05
+          },
+          "quality": {
+            "f1": 0.7999999999999999,
+            "fn": 2,
+            "fp": 1,
+            "gold_selectivity": 0.2,
+            "n": 40,
+            "precision": 0.8571428571428571,
+            "predicted_selectivity": 0.175,
+            "recall": 0.75,
+            "tn": 31,
+            "tp": 6
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 60.0,
+            "input_tokens": 28368.0,
+            "latency": 5.887553455075249,
+            "usd": 0.0011914560000000007
+          }
+        },
+        "sequential:injury,crash": {
+          "per_row": {
+            "calls": 1.2,
+            "input_tokens": 566.225,
+            "latency": 0.12121291872463189,
+            "usd": 2.378145e-05
+          },
+          "quality": {
+            "f1": 0.7999999999999999,
+            "fn": 2,
+            "fp": 1,
+            "gold_selectivity": 0.2,
+            "n": 40,
+            "precision": 0.8571428571428571,
+            "predicted_selectivity": 0.175,
+            "recall": 0.75,
+            "tn": 31,
+            "tp": 6
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 48.0,
+            "input_tokens": 22649.0,
+            "latency": 4.848516748985276,
+            "usd": 0.000951258
+          }
+        }
+      },
+      "gold_positives": 8,
+      "optimizer": {
+        "cheap-g5-k10": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 11.256889429771698,
+            "break_even_rows_vs_best_fixed_order": 70.77545615067683,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 22.802759143812068,
+            "chosen_cost_per_row": 498.265,
+            "overhead": 9792.55,
+            "ratio_vs_always_combined@100": 1.1352428445275569,
+            "ratio_vs_always_combined@1000": 1.0452961404602357,
+            "ratio_vs_always_combined@10000": 1.0363014700535036,
+            "ratio_vs_always_separate@100": 0.5903127869915185,
+            "ratio_vs_always_separate@1000": 0.5435415698773701,
+            "ratio_vs_always_separate@10000": 0.5388644481659554,
+            "ratio_vs_best_fixed_order@100": 0.9649238376970285,
+            "ratio_vs_best_fixed_order@1000": 0.8884717206057662,
+            "ratio_vs_best_fixed_order@10000": 0.8808265088966399,
+            "ratio_vs_oracle@100": 1.1352428445275569,
+            "ratio_vs_oracle@1000": 1.0452961404602357,
+            "ratio_vs_oracle@10000": 1.0363014700535036,
+            "ratio_vs_worst_fixed_order@100": 0.7703948110547094,
+            "ratio_vs_worst_fixed_order@1000": 0.7093554709531866,
+            "ratio_vs_worst_fixed_order@10000": 0.7032515369430343
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:crash,injury": 16,
+              "sequential:injury,crash": 4
+            },
+            "f1": {
+              "max": 0.7999999999999999,
+              "mean": 0.7999999999999999,
+              "min": 0.7999999999999999
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:crash,injury",
+            "picked_oracle_plan": 0.8,
+            "plan_regret": {
+              "max": 0.17651031115266735,
+              "mean": 0.03530206223053347,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.5667757519089918,
+              "mean": 1.3002337540906965,
+              "min": 1.2086644849618202
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.8147047701366755,
+              "mean": 0.676106099076225,
+              "min": 0.62849116741397
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.331714424477902,
+              "mean": 1.10516137577818,
+              "min": 1.0273301249503288
+            },
+            "ratio_vs_oracle": {
+              "max": 1.5667757519089918,
+              "mean": 1.3002337540906965,
+              "min": 1.2086644849618202
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.0632402707275803,
+              "mean": 0.8823604060913706,
+              "min": 0.8202199661590525
+            },
+            "reference_plans": {
+              "always_combined": "combined:crash,injury",
+              "always_separate": "independent:crash,injury",
+              "best_fixed_order": "sequential:injury,crash",
+              "worst_fixed_order": "sequential:crash,injury"
+            },
+            "relative_prediction_error": {
+              "max": 0.0901558073654391,
+              "mean": -0.07715914933714467,
+              "min": -0.3663140764849471
+            },
+            "sample_fill_cost": {
+              "max": 2656.0,
+              "mean": 499.15,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 10670.0,
+              "mean": 9293.4,
+              "min": 8294.0
+            },
+            "total_cost": {
+              "max": 30162.0,
+              "mean": 25030.8,
+              "min": 23268.0
+            }
+          }
+        },
+        "cheap-g5-k20": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 12.923939680093621,
+            "break_even_rows_vs_best_fixed_order": 77.23712910708717,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 25.917999837347363,
+            "chosen_cost_per_row": 494.0175,
+            "overhead": 15457.45,
+            "ratio_vs_always_combined@100": 1.1423583190483613,
+            "ratio_vs_always_combined@1000": 1.0380647239104461,
+            "ratio_vs_always_combined@10000": 1.0276353643966547,
+            "ratio_vs_always_separate@100": 0.5940127491761655,
+            "ratio_vs_always_separate@1000": 0.5397813192156015,
+            "ratio_vs_always_separate@10000": 0.5343581762195451,
+            "ratio_vs_best_fixed_order@100": 0.9709717868338559,
+            "ratio_vs_best_fixed_order@1000": 0.8823252240717029,
+            "ratio_vs_best_fixed_order@10000": 0.8734605677954876,
+            "ratio_vs_oracle@100": 1.1423583190483613,
+            "ratio_vs_oracle@1000": 1.0380647239104461,
+            "ratio_vs_oracle@10000": 1.0276353643966547,
+            "ratio_vs_worst_fixed_order@100": 0.7752234912577552,
+            "ratio_vs_worst_fixed_order@1000": 0.7044481105470953,
+            "ratio_vs_worst_fixed_order@10000": 0.6973705724760293
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:crash,injury": 17,
+              "sequential:injury,crash": 3
+            },
+            "f1": {
+              "max": 0.7999999999999999,
+              "mean": 0.7999999999999999,
+              "min": 0.7999999999999999
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:crash,injury",
+            "picked_oracle_plan": 0.85,
+            "plan_regret": {
+              "max": 0.17651031115266735,
+              "mean": 0.026476546672900104,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.794919744428861,
+              "mean": 1.3253804997143006,
+              "min": 1.2135473481897043
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.9333369347955269,
+              "mean": 0.6891821079358219,
+              "min": 0.6310301982604938
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.5256302706521259,
+              "mean": 1.1265353878758444,
+              "min": 1.0314804185615258
+            },
+            "ratio_vs_oracle": {
+              "max": 1.794919744428861,
+              "mean": 1.3253804997143006,
+              "min": 1.2135473481897043
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.218062605752961,
+              "mean": 0.8994254089114495,
+              "min": 0.8235335589396503
+            },
+            "reference_plans": {
+              "always_combined": "combined:crash,injury",
+              "always_separate": "independent:crash,injury",
+              "best_fixed_order": "sequential:injury,crash",
+              "worst_fixed_order": "sequential:crash,injury"
+            },
+            "relative_prediction_error": {
+              "max": 0.18265306122448968,
+              "mean": -0.0491275539315045,
+              "min": -0.3360118826587449
+            },
+            "sample_fill_cost": {
+              "max": 9843.0,
+              "mean": 1275.6,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 15262.0,
+              "mean": 14181.85,
+              "min": 13346.0
+            },
+            "total_cost": {
+              "max": 34554.0,
+              "mean": 25514.9,
+              "min": 23362.0
+            }
+          }
+        },
+        "full-k10": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 20.448112251105076,
+            "break_even_rows_vs_best_fixed_order": 122.20371845029943,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 41.00716833385614,
+            "chosen_cost_per_row": 494.0175,
+            "overhead": 13764.2,
+            "ratio_vs_always_combined@100": 1.2098233857981402,
+            "ratio_vs_always_combined@1000": 1.0448112305854242,
+            "ratio_vs_always_combined@10000": 1.0283100150641526,
+            "ratio_vs_always_separate@100": 0.6290937820755226,
+            "ratio_vs_always_separate@1000": 0.5432894225055372,
+            "ratio_vs_always_separate@10000": 0.5347089865485387,
+            "ratio_vs_best_fixed_order@100": 1.0283151574020928,
+            "ratio_vs_best_fixed_order@1000": 0.8880595611285267,
+            "ratio_vs_best_fixed_order@10000": 0.87403400150117,
+            "ratio_vs_oracle@100": 1.2098233857981402,
+            "ratio_vs_oracle@1000": 1.0448112305854242,
+            "ratio_vs_oracle@10000": 1.0283100150641526,
+            "ratio_vs_worst_fixed_order@100": 0.821006415679639,
+            "ratio_vs_worst_fixed_order@1000": 0.7090264029892838,
+            "ratio_vs_worst_fixed_order@10000": 0.6978284017202482
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:crash,injury": 17,
+              "sequential:injury,crash": 3
+            },
+            "f1": {
+              "max": 0.7999999999999999,
+              "mean": 0.7999999999999999,
+              "min": 0.7999999999999999
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:crash,injury",
+            "picked_oracle_plan": 0.85,
+            "plan_regret": {
+              "max": 0.17651031115266735,
+              "mean": 0.026476546672900104,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.7028206326944055,
+              "mean": 1.4982858033348916,
+              "min": 1.4251207729468598
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.8854464912754578,
+              "mean": 0.779090810869213,
+              "min": 0.7410458646210362
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.4473486688154003,
+              "mean": 1.2734999337719104,
+              "min": 1.2113117576934964
+            },
+            "ratio_vs_oracle": {
+              "max": 1.7028206326944055,
+              "mean": 1.4982858033348916,
+              "min": 1.4251207729468598
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.155562605752961,
+              "mean": 1.0167618443316413,
+              "min": 0.9671108291032149
+            },
+            "reference_plans": {
+              "always_combined": "combined:crash,injury",
+              "always_separate": "independent:crash,injury",
+              "best_fixed_order": "sequential:injury,crash",
+              "worst_fixed_order": "sequential:crash,injury"
+            },
+            "relative_prediction_error": {
+              "max": 0.0901558073654391,
+              "mean": -0.06123178055839235,
+              "min": -0.3142392188771359
+            },
+            "sample_fill_cost": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 15083.0,
+              "mean": 13764.2,
+              "min": 12461.0
+            },
+            "total_cost": {
+              "max": 32781.0,
+              "mean": 28843.5,
+              "min": 27435.0
+            }
+          }
+        },
+        "full-k20": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 40.9522255359856,
+            "break_even_rows_vs_best_fixed_order": 214.17363154796928,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 79.82472304486122,
+            "chosen_cost_per_row": 481.275,
+            "overhead": 27819.55,
+            "ratio_vs_always_combined@100": 1.3780385434522882,
+            "ratio_vs_always_combined@1000": 1.0378038543452288,
+            "ratio_vs_always_combined@10000": 1.0037803854345229,
+            "ratio_vs_always_separate@100": 0.7165636648479283,
+            "ratio_vs_always_separate@1000": 0.5396456701420776,
+            "ratio_vs_always_separate@10000": 0.5219538706714926,
+            "ratio_vs_best_fixed_order@100": 1.171293213828425,
+            "ratio_vs_best_fixed_order@1000": 0.8821034924279217,
+            "ratio_vs_best_fixed_order@10000": 0.8531845202878714,
+            "ratio_vs_oracle@100": 1.3780385434522882,
+            "ratio_vs_oracle@1000": 1.0378038543452288,
+            "ratio_vs_oracle@10000": 1.0037803854345229,
+            "ratio_vs_worst_fixed_order@100": 0.9351600394811055,
+            "ratio_vs_worst_fixed_order@1000": 0.7042710800902425,
+            "ratio_vs_worst_fixed_order@10000": 0.6811821841511562
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:crash,injury": 20
+            },
+            "f1": {
+              "max": 0.7999999999999999,
+              "mean": 0.7999999999999999,
+              "min": 0.7999999999999999
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:crash,injury",
+            "picked_oracle_plan": 1.0,
+            "plan_regret": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 2.045244402888162,
+              "mean": 1.9505843852267415,
+              "min": 1.8975118175679186
+            },
+            "ratio_vs_always_separate": {
+              "max": 1.0635027821295446,
+              "mean": 1.0142806979633732,
+              "min": 0.9866835935389768
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.7383990463155106,
+              "mean": 1.6579407479358912,
+              "min": 1.6128305885469558
+            },
+            "ratio_vs_oracle": {
+              "max": 2.045244402888162,
+              "mean": 1.9505843852267415,
+              "min": 1.8975118175679186
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.3879371122391426,
+              "mean": 1.3236992385786803,
+              "min": 1.2876833051325438
+            },
+            "reference_plans": {
+              "always_combined": "combined:crash,injury",
+              "always_separate": "independent:crash,injury",
+              "best_fixed_order": "sequential:injury,crash",
+              "worst_fixed_order": "sequential:crash,injury"
+            },
+            "relative_prediction_error": {
+              "max": 0.18265306122448968,
+              "mean": -0.019386030460156575,
+              "min": -0.12038664323374347
+            },
+            "sample_fill_cost": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 30553.0,
+              "mean": 27819.55,
+              "min": 26287.0
+            },
+            "total_cost": {
+              "max": 39373.0,
+              "mean": 37550.7,
+              "min": 36529.0
+            }
+          }
+        }
+      }
+    },
+    "crash AND injury AND airbags": {
+      "baselines": {
+        "combined:crash,injury,airbags": {
+          "per_row": {
+            "calls": 1.0,
+            "input_tokens": 498.275,
+            "latency": 0.09402179790195078,
+            "usd": 2.0927550000000003e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 2,
+            "fp": 0,
+            "gold_selectivity": 0.1,
+            "n": 40,
+            "precision": 1.0,
+            "predicted_selectivity": 0.05,
+            "recall": 0.5,
+            "tn": 36,
+            "tp": 2
+          },
+          "strategy": "combined",
+          "totals": {
+            "calls": 40.0,
+            "input_tokens": 19931.0,
+            "latency": 3.760871916078031,
+            "usd": 0.0008371020000000002
+          }
+        },
+        "independent:crash,injury,airbags": {
+          "per_row": {
+            "calls": 3.0,
+            "input_tokens": 1386.825,
+            "latency": 0.30415295405546205,
+            "usd": 5.8246649999999975e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 2,
+            "fp": 0,
+            "gold_selectivity": 0.1,
+            "n": 40,
+            "precision": 1.0,
+            "predicted_selectivity": 0.05,
+            "recall": 0.5,
+            "tn": 36,
+            "tp": 2
+          },
+          "strategy": "independent",
+          "totals": {
+            "calls": 120.0,
+            "input_tokens": 55473.0,
+            "latency": 12.166118162218481,
+            "usd": 0.002329865999999999
+          }
+        },
+        "sequential:airbags,crash,injury": {
+          "per_row": {
+            "calls": 1.2,
+            "input_tokens": 549.225,
+            "latency": 0.12100109372986481,
+            "usd": 2.3067450000000002e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 2,
+            "fp": 0,
+            "gold_selectivity": 0.1,
+            "n": 40,
+            "precision": 1.0,
+            "predicted_selectivity": 0.05,
+            "recall": 0.5,
+            "tn": 36,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 48.0,
+            "input_tokens": 21969.0,
+            "latency": 4.840043749194592,
+            "usd": 0.0009226980000000001
+          }
+        },
+        "sequential:airbags,injury,crash": {
+          "per_row": {
+            "calls": 1.15,
+            "input_tokens": 527.75,
+            "latency": 0.11671784477948677,
+            "usd": 2.2165500000000003e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 2,
+            "fp": 0,
+            "gold_selectivity": 0.1,
+            "n": 40,
+            "precision": 1.0,
+            "predicted_selectivity": 0.05,
+            "recall": 0.5,
+            "tn": 36,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 46.0,
+            "input_tokens": 21110.0,
+            "latency": 4.668713791179471,
+            "usd": 0.0008866200000000002
+          }
+        },
+        "sequential:crash,airbags,injury": {
+          "per_row": {
+            "calls": 1.6,
+            "input_tokens": 753.025,
+            "latency": 0.16317419153056106,
+            "usd": 3.162705000000002e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 2,
+            "fp": 0,
+            "gold_selectivity": 0.1,
+            "n": 40,
+            "precision": 1.0,
+            "predicted_selectivity": 0.05,
+            "recall": 0.5,
+            "tn": 36,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 64.0,
+            "input_tokens": 30121.0,
+            "latency": 6.526967661222443,
+            "usd": 0.0012650820000000007
+          }
+        },
+        "sequential:crash,injury,airbags": {
+          "per_row": {
+            "calls": 1.675,
+            "input_tokens": 802.35,
+            "latency": 0.18022063427924878,
+            "usd": 3.3698700000000023e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 2,
+            "fp": 0,
+            "gold_selectivity": 0.1,
+            "n": 40,
+            "precision": 1.0,
+            "predicted_selectivity": 0.05,
+            "recall": 0.5,
+            "tn": 36,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 67.0,
+            "input_tokens": 32094.0,
+            "latency": 7.208825371169951,
+            "usd": 0.001347948000000001
+          }
+        },
+        "sequential:injury,airbags,crash": {
+          "per_row": {
+            "calls": 1.25,
+            "input_tokens": 588.275,
+            "latency": 0.1437067197781289,
+            "usd": 2.470755000000001e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 2,
+            "fp": 0,
+            "gold_selectivity": 0.1,
+            "n": 40,
+            "precision": 1.0,
+            "predicted_selectivity": 0.05,
+            "recall": 0.5,
+            "tn": 36,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 50.0,
+            "input_tokens": 23531.0,
+            "latency": 5.748268791125156,
+            "usd": 0.0009883020000000004
+          }
+        },
+        "sequential:injury,crash,airbags": {
+          "per_row": {
+            "calls": 1.375,
+            "input_tokens": 659.375,
+            "latency": 0.15424471662699943,
+            "usd": 2.7693750000000006e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 2,
+            "fp": 0,
+            "gold_selectivity": 0.1,
+            "n": 40,
+            "precision": 1.0,
+            "predicted_selectivity": 0.05,
+            "recall": 0.5,
+            "tn": 36,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 55.0,
+            "input_tokens": 26375.0,
+            "latency": 6.169788665079977,
+            "usd": 0.0011077500000000002
+          }
+        }
+      },
+      "gold_positives": 4,
+      "optimizer": {
+        "cheap-g5-k10": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 8.765825997418531,
+            "break_even_rows_vs_best_fixed_order": 2662.687224669625,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 27.232710069835548,
+            "chosen_cost_per_row": 524.9125,
+            "overhead": 12804.5,
+            "ratio_vs_always_combined@100": 1.2050900607094477,
+            "ratio_vs_always_combined@1000": 1.068622497616778,
+            "ratio_vs_always_combined@10000": 1.054975741307511,
+            "ratio_vs_always_separate@100": 0.43297910695293207,
+            "ratio_vs_always_separate@1000": 0.3839474158599679,
+            "ratio_vs_always_separate@10000": 0.3790442467506715,
+            "ratio_vs_best_fixed_order@100": 1.1377854097584084,
+            "ratio_vs_best_fixed_order@1000": 1.0089396020843202,
+            "ratio_vs_best_fixed_order@10000": 0.9960550213169114,
+            "ratio_vs_oracle@100": 1.2050900607094477,
+            "ratio_vs_oracle@1000": 1.068622497616778,
+            "ratio_vs_oracle@10000": 1.054975741307511,
+            "ratio_vs_worst_fixed_order@100": 0.7483844332273946,
+            "ratio_vs_worst_fixed_order@1000": 0.6636354147192621,
+            "ratio_vs_worst_fixed_order@10000": 0.6551605128684489
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:crash,injury,airbags": 11,
+              "sequential:airbags,crash,injury": 4,
+              "sequential:airbags,injury,crash": 2,
+              "sequential:injury,airbags,crash": 3
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:crash,injury,airbags",
+            "picked_oracle_plan": 0.55,
+            "plan_regret": {
+              "max": 0.1806231498670412,
+              "mean": 0.05345943505092567,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.6838593146354925,
+              "mean": 1.4568461191109328,
+              "min": 1.3019416988610706
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.6049970255800119,
+              "mean": 0.5234330214699043,
+              "min": 0.4677771167955582
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.5898152534343912,
+              "mean": 1.3754808147797253,
+              "min": 1.229227854097584
+            },
+            "ratio_vs_oracle": {
+              "max": 1.6838593146354925,
+              "mean": 1.4568461191109328,
+              "min": 1.3019416988610706
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.045709478407179,
+              "mean": 0.9047298560478594,
+              "min": 0.8085311896304606
+            },
+            "reference_plans": {
+              "always_combined": "combined:crash,injury,airbags",
+              "always_separate": "independent:crash,injury,airbags",
+              "best_fixed_order": "sequential:airbags,injury,crash",
+              "worst_fixed_order": "sequential:crash,injury,airbags"
+            },
+            "relative_prediction_error": {
+              "max": 0.08701298701298701,
+              "mean": -0.1178877905388963,
+              "min": -0.39524770927162606
+            },
+            "sample_fill_cost": {
+              "max": 2734.0,
+              "mean": 1057.6,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 13602.0,
+              "mean": 11746.9,
+              "min": 10440.0
+            },
+            "total_cost": {
+              "max": 33561.0,
+              "mean": 29036.4,
+              "min": 25949.0
+            }
+          }
+        },
+        "cheap-g5-k20": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 10.556307887665934,
+            "break_even_rows_vs_best_fixed_order": 612.7749647215063,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 31.85688331528048,
+            "chosen_cost_per_row": 512.69125,
+            "overhead": 19481.45,
+            "ratio_vs_always_combined@100": 1.214123726857659,
+            "ratio_vs_always_combined@1000": 1.0474514575284732,
+            "ratio_vs_always_combined@10000": 1.0307842305955546,
+            "ratio_vs_always_separate@100": 0.43622483009752494,
+            "ratio_vs_always_separate@1000": 0.3763408324770609,
+            "ratio_vs_always_separate@10000": 0.3703524327150145,
+            "ratio_vs_best_fixed_order@100": 1.1463145428706774,
+            "ratio_vs_best_fixed_order@1000": 0.9889509711037423,
+            "ratio_vs_best_fixed_order@10000": 0.9732146139270488,
+            "ratio_vs_oracle@100": 1.214123726857659,
+            "ratio_vs_oracle@1000": 1.0474514575284732,
+            "ratio_vs_oracle@10000": 1.0307842305955546,
+            "ratio_vs_worst_fixed_order@100": 0.75399451610893,
+            "ratio_vs_worst_fixed_order@1000": 0.6504877858789805,
+            "ratio_vs_worst_fixed_order@10000": 0.6401371128559855
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:crash,injury,airbags": 13,
+              "sequential:airbags,crash,injury": 1,
+              "sequential:airbags,injury,crash": 5,
+              "sequential:injury,airbags,crash": 1
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:crash,injury,airbags",
+            "picked_oracle_plan": 0.65,
+            "plan_regret": {
+              "max": 0.1806231498670412,
+              "mean": 0.028932316491897026,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.8884150318599167,
+              "mean": 1.511213687220912,
+              "min": 1.322111283929557
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.6784922394678492,
+              "mean": 0.5429668487372236,
+              "min": 0.47502388549384383
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.7829464708668876,
+              "mean": 1.4268119374703931,
+              "min": 1.2482709616295595
+            },
+            "ratio_vs_oracle": {
+              "max": 1.8884150318599167,
+              "mean": 1.511213687220912,
+              "min": 1.322111283929557
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.1727425687044308,
+              "mean": 0.9384931762946345,
+              "min": 0.821056895369851
+            },
+            "reference_plans": {
+              "always_combined": "combined:crash,injury,airbags",
+              "always_separate": "independent:crash,injury,airbags",
+              "best_fixed_order": "sequential:airbags,injury,crash",
+              "worst_fixed_order": "sequential:crash,injury,airbags"
+            },
+            "relative_prediction_error": {
+              "max": 0.17587336244541474,
+              "mean": -0.0832021658488837,
+              "min": -0.3529940119760479
+            },
+            "sample_fill_cost": {
+              "max": 8977.0,
+              "mean": 2636.1,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 18320.0,
+              "mean": 16845.35,
+              "min": 15847.0
+            },
+            "total_cost": {
+              "max": 37638.0,
+              "mean": 30120.0,
+              "min": 26351.0
+            }
+          }
+        },
+        "full-k10": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 15.308226426034643,
+            "break_even_rows_vs_best_fixed_order": 4077.3667953668523,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 47.51149502856886,
+            "chosen_cost_per_row": 524.5125,
+            "overhead": 18445.6,
+            "ratio_vs_always_combined@100": 1.3175801515227537,
+            "ratio_vs_always_combined@1000": 1.0791490140986404,
+            "ratio_vs_always_combined@10000": 1.0553059003562288,
+            "ratio_vs_always_separate@100": 0.47339588628702256,
+            "ratio_vs_always_separate@1000": 0.38772950804896084,
+            "ratio_vs_always_separate@10000": 0.37916287022515455,
+            "ratio_vs_best_fixed_order@100": 1.2439928943628613,
+            "ratio_vs_best_fixed_order@1000": 1.0188782093794413,
+            "ratio_vs_best_fixed_order@10000": 0.9963667408810989,
+            "ratio_vs_oracle@100": 1.3175801515227537,
+            "ratio_vs_oracle@1000": 1.0791490140986404,
+            "ratio_vs_oracle@10000": 1.0553059003562288,
+            "ratio_vs_worst_fixed_order@100": 0.8182429737645667,
+            "ratio_vs_worst_fixed_order@1000": 0.6701725867763446,
+            "ratio_vs_worst_fixed_order@10000": 0.6553655480775222
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:crash,injury,airbags": 12,
+              "sequential:airbags,crash,injury": 5,
+              "sequential:injury,airbags,crash": 3
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:crash,injury,airbags",
+            "picked_oracle_plan": 0.6,
+            "plan_regret": {
+              "max": 0.1806231498670412,
+              "mean": 0.052656665495961055,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.9459134012342583,
+              "mean": 1.7406402087200843,
+              "min": 1.6151723445888315
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.6991509382943053,
+              "mean": 0.6253979413408325,
+              "min": 0.580318353072666
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.837233538607295,
+              "mean": 1.6434249171009,
+              "min": 1.524964471814306
+            },
+            "ratio_vs_oracle": {
+              "max": 1.9459134012342583,
+              "mean": 1.7406402087200843,
+              "min": 1.6151723445888315
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.2084501776032903,
+              "mean": 1.0809715211566024,
+              "min": 1.0030535302548762
+            },
+            "reference_plans": {
+              "always_combined": "combined:crash,injury,airbags",
+              "always_separate": "independent:crash,injury,airbags",
+              "best_fixed_order": "sequential:airbags,injury,crash",
+              "worst_fixed_order": "sequential:crash,injury,airbags"
+            },
+            "relative_prediction_error": {
+              "max": 0.08701298701298701,
+              "mean": -0.11555794000969821,
+              "min": -0.34555055132784596
+            },
+            "sample_fill_cost": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 20204.0,
+              "mean": 18445.6,
+              "min": 16708.0
+            },
+            "total_cost": {
+              "max": 38784.0,
+              "mean": 34692.7,
+              "min": 32192.0
+            }
+          }
+        },
+        "full-k20": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 30.862040509700584,
+            "break_even_rows_vs_best_fixed_order": 1391.8891170431198,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 92.19940152339498,
+            "chosen_cost_per_row": 508.27,
+            "overhead": 37279.4,
+            "ratio_vs_always_combined@100": 1.5642165470874516,
+            "ratio_vs_always_combined@1000": 1.074474938537956,
+            "ratio_vs_always_combined@10000": 1.0255007776830063,
+            "ratio_vs_always_separate@100": 0.562010347376201,
+            "ratio_vs_always_separate@1000": 0.3860501505236782,
+            "ratio_vs_always_separate@10000": 0.3684541308384259,
+            "ratio_vs_best_fixed_order@100": 1.476854571293226,
+            "ratio_vs_best_fixed_order@1000": 1.01446518237802,
+            "ratio_vs_best_fixed_order@10000": 0.9682262434864993,
+            "ratio_vs_oracle@100": 1.5642165470874516,
+            "ratio_vs_oracle@1000": 1.074474938537956,
+            "ratio_vs_oracle@10000": 1.0255007776830063,
+            "ratio_vs_worst_fixed_order@100": 0.9714089861033215,
+            "ratio_vs_worst_fixed_order@1000": 0.6672698946843647,
+            "ratio_vs_worst_fixed_order@10000": 0.636855985542469
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:crash,injury,airbags": 16,
+              "sequential:airbags,crash,injury": 1,
+              "sequential:airbags,injury,crash": 2,
+              "sequential:injury,airbags,crash": 1
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:crash,injury,airbags",
+            "picked_oracle_plan": 0.8,
+            "plan_regret": {
+              "max": 0.1806231498670412,
+              "mean": 0.02005920425467863,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 2.5336410616627365,
+              "mean": 2.3994832170989917,
+              "min": 2.321408860568963
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.9103167306617633,
+              "mean": 0.8621149027454797,
+              "min": 0.8340634182395039
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 2.392136428233065,
+              "mean": 2.2654713405968736,
+              "min": 2.191757460918996
+            },
+            "ratio_vs_oracle": {
+              "max": 2.5336410616627365,
+              "mean": 2.3994832170989917,
+              "min": 2.321408860568963
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.573440518476974,
+              "mean": 1.4901258802268338,
+              "min": 1.4416401819654765
+            },
+            "reference_plans": {
+              "always_combined": "combined:crash,injury,airbags",
+              "always_separate": "independent:crash,injury,airbags",
+              "best_fixed_order": "sequential:airbags,injury,crash",
+              "worst_fixed_order": "sequential:crash,injury,airbags"
+            },
+            "relative_prediction_error": {
+              "max": 0.17587336244541474,
+              "mean": -0.058653904073737835,
+              "min": -0.35561377245508985
+            },
+            "sample_fill_cost": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 40924.0,
+              "mean": 37279.4,
+              "min": 35236.0
+            },
+            "total_cost": {
+              "max": 50498.0,
+              "mean": 47824.1,
+              "min": 46268.0
+            }
+          }
+        }
+      }
+    },
+    "injury AND airbags": {
+      "baselines": {
+        "combined:injury,airbags": {
+          "per_row": {
+            "calls": 1.0,
+            "input_tokens": 478.275,
+            "latency": 0.0775225083969417,
+            "usd": 2.0087550000000004e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 2,
+            "fp": 0,
+            "gold_selectivity": 0.1,
+            "n": 40,
+            "precision": 1.0,
+            "predicted_selectivity": 0.05,
+            "recall": 0.5,
+            "tn": 36,
+            "tp": 2
+          },
+          "strategy": "combined",
+          "totals": {
+            "calls": 40.0,
+            "input_tokens": 19131.0,
+            "latency": 3.100900335877668,
+            "usd": 0.0008035020000000002
+          }
+        },
+        "independent:injury,airbags": {
+          "per_row": {
+            "calls": 2.0,
+            "input_tokens": 922.55,
+            "latency": 0.20653905205545015,
+            "usd": 3.874710000000001e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 2,
+            "fp": 0,
+            "gold_selectivity": 0.1,
+            "n": 40,
+            "precision": 1.0,
+            "predicted_selectivity": 0.05,
+            "recall": 0.5,
+            "tn": 36,
+            "tp": 2
+          },
+          "strategy": "independent",
+          "totals": {
+            "calls": 80.0,
+            "input_tokens": 36902.0,
+            "latency": 8.261562082218006,
+            "usd": 0.0015498840000000003
+          }
+        },
+        "sequential:airbags,injury": {
+          "per_row": {
+            "calls": 1.1,
+            "input_tokens": 505.1,
+            "latency": 0.1118510989297647,
+            "usd": 2.1214200000000004e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 2,
+            "fp": 0,
+            "gold_selectivity": 0.1,
+            "n": 40,
+            "precision": 1.0,
+            "predicted_selectivity": 0.05,
+            "recall": 0.5,
+            "tn": 36,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 44.0,
+            "input_tokens": 20204.0,
+            "latency": 4.474043957190588,
+            "usd": 0.0008485680000000002
+          }
+        },
+        "sequential:injury,airbags": {
+          "per_row": {
+            "calls": 1.2,
+            "input_tokens": 565.625,
+            "latency": 0.13883997392840683,
+            "usd": 2.3756250000000005e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 2,
+            "fp": 0,
+            "gold_selectivity": 0.1,
+            "n": 40,
+            "precision": 1.0,
+            "predicted_selectivity": 0.05,
+            "recall": 0.5,
+            "tn": 36,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 48.0,
+            "input_tokens": 22625.0,
+            "latency": 5.553598957136273,
+            "usd": 0.0009502500000000002
+          }
+        }
+      },
+      "gold_positives": 4,
+      "optimizer": {
+        "cheap-g5-k10": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 11.673070563825835,
+            "break_even_rows_vs_best_fixed_order": 514.1010439489615,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 71.00357784937432,
+            "chosen_cost_per_row": 495.40125,
+            "overhead": 9940.15,
+            "ratio_vs_always_combined@100": 1.140060895928075,
+            "ratio_vs_always_combined@1000": 1.0462336260519576,
+            "ratio_vs_always_combined@10000": 1.036850899064346,
+            "ratio_vs_always_separate@100": 0.5910385615955775,
+            "ratio_vs_always_separate@1000": 0.5423959541488267,
+            "ratio_vs_always_separate@10000": 0.5375316934041515,
+            "ratio_vs_best_fixed_order@100": 1.0795142051078994,
+            "ratio_vs_best_fixed_order@1000": 0.9906699415957236,
+            "ratio_vs_best_fixed_order@10000": 0.9817855152445061,
+            "ratio_vs_oracle@100": 1.140060895928075,
+            "ratio_vs_oracle@1000": 1.0462336260519576,
+            "ratio_vs_oracle@10000": 1.036850899064346,
+            "ratio_vs_worst_fixed_order@100": 0.9640002209944752,
+            "ratio_vs_worst_fixed_order@1000": 0.8846627845303867,
+            "ratio_vs_worst_fixed_order@10000": 0.876729040883978
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:injury,airbags": 14,
+              "sequential:airbags,injury": 3,
+              "sequential:injury,airbags": 3
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:injury,airbags",
+            "picked_oracle_plan": 0.7,
+            "plan_regret": {
+              "max": 0.18263551304166015,
+              "mean": 0.035808373843500094,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.5729967069154775,
+              "mean": 1.31335528723015,
+              "min": 1.2091892739532695
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.8154842555959027,
+              "mean": 0.6808790851444366,
+              "min": 0.6268765920546312
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.4894575331617501,
+              "mean": 1.2436052266877846,
+              "min": 1.1449712928133042
+            },
+            "ratio_vs_oracle": {
+              "max": 1.5729967069154775,
+              "mean": 1.31335528723015,
+              "min": 1.2091892739532695
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.3300773480662984,
+              "mean": 1.110532596685083,
+              "min": 1.0224530386740331
+            },
+            "reference_plans": {
+              "always_combined": "combined:injury,airbags",
+              "always_separate": "independent:injury,airbags",
+              "best_fixed_order": "sequential:airbags,injury",
+              "worst_fixed_order": "sequential:injury,airbags"
+            },
+            "relative_prediction_error": {
+              "max": 0.09073414112615824,
+              "mean": -0.0840073184662962,
+              "min": -0.3654880234642334
+            },
+            "sample_fill_cost": {
+              "max": 2604.0,
+              "mean": 691.75,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 10625.0,
+              "mean": 9248.4,
+              "min": 8249.0
+            },
+            "total_cost": {
+              "max": 30093.0,
+              "mean": 25125.8,
+              "min": 23133.0
+            }
+          }
+        },
+        "cheap-g5-k20": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 15.161125788722627,
+            "break_even_rows_vs_best_fixed_order": 352.2140860071888,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 83.39837962233219,
+            "chosen_cost_per_row": 486.3225,
+            "overhead": 16340.15,
+            "ratio_vs_always_combined@100": 1.1551084627045112,
+            "ratio_vs_always_combined@1000": 1.0306543306675031,
+            "ratio_vs_always_combined@10000": 1.0182089174638023,
+            "ratio_vs_always_separate@100": 0.5988396292883855,
+            "ratio_vs_always_separate@1000": 0.5343192238903041,
+            "ratio_vs_always_separate@10000": 0.527867183350496,
+            "ratio_vs_best_fixed_order@100": 1.0937626212631164,
+            "ratio_vs_best_fixed_order@1000": 0.9759180360324688,
+            "ratio_vs_best_fixed_order@10000": 0.9641335775094041,
+            "ratio_vs_oracle@100": 1.1551084627045112,
+            "ratio_vs_oracle@1000": 1.0306543306675031,
+            "ratio_vs_oracle@10000": 1.0182089174638023,
+            "ratio_vs_worst_fixed_order@100": 0.9767239779005525,
+            "ratio_vs_worst_fixed_order@1000": 0.8714894143646409,
+            "ratio_vs_worst_fixed_order@10000": 0.8609659580110498
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:injury,airbags": 14,
+              "sequential:airbags,injury": 6
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:injury,airbags",
+            "picked_oracle_plan": 0.7,
+            "plan_regret": {
+              "max": 0.056086979248340496,
+              "mean": 0.01682609377450215,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.667712090324604,
+              "mean": 1.3714442527834405,
+              "min": 1.2231979509696305
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.8645872852419924,
+              "mean": 0.7109939840659043,
+              "min": 0.6341390710530594
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.579142744011087,
+              "mean": 1.2986091862997426,
+              "min": 1.1582359928726984
+            },
+            "ratio_vs_oracle": {
+              "max": 1.667712090324604,
+              "mean": 1.3714442527834405,
+              "min": 1.2231979509696305
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.4101657458563537,
+              "mean": 1.1596508287292817,
+              "min": 1.0342983425414365
+            },
+            "reference_plans": {
+              "always_combined": "combined:injury,airbags",
+              "always_separate": "independent:injury,airbags",
+              "best_fixed_order": "sequential:airbags,injury",
+              "worst_fixed_order": "sequential:injury,airbags"
+            },
+            "relative_prediction_error": {
+              "max": 0.183904109589041,
+              "mean": -0.054355552168550404,
+              "min": -0.2545062526951272
+            },
+            "sample_fill_cost": {
+              "max": 8521.0,
+              "mean": 2233.3,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 15187.0,
+              "mean": 14106.85,
+              "min": 13271.0
+            },
+            "total_cost": {
+              "max": 31905.0,
+              "mean": 26237.1,
+              "min": 23401.0
+            }
+          }
+        },
+        "full-k10": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 20.55136892509122,
+            "break_even_rows_vs_best_fixed_order": 1243.3083912346317,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 129.1560712897674,
+            "chosen_cost_per_row": 498.08375,
+            "overhead": 13704.2,
+            "ratio_vs_always_combined@100": 1.2238092624536094,
+            "ratio_vs_always_combined@1000": 1.0596562908368616,
+            "ratio_vs_always_combined@10000": 1.0432409936751867,
+            "ratio_vs_always_separate@100": 0.6344559915451737,
+            "ratio_vs_always_separate@1000": 0.5493546284754215,
+            "ratio_vs_always_separate@10000": 0.5408444921684461,
+            "ratio_vs_best_fixed_order@100": 1.1588148386458128,
+            "ratio_vs_best_fixed_order@1000": 1.0033797515343497,
+            "ratio_vs_best_fixed_order@10000": 0.9878362428232033,
+            "ratio_vs_oracle@100": 1.2238092624536094,
+            "ratio_vs_oracle@1000": 1.0596562908368616,
+            "ratio_vs_oracle@10000": 1.0432409936751867,
+            "ratio_vs_worst_fixed_order@100": 1.0348152486187845,
+            "ratio_vs_worst_fixed_order@1000": 0.8960125745856354,
+            "ratio_vs_worst_fixed_order@10000": 0.8821323071823204
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:injury,airbags": 12,
+              "sequential:airbags,injury": 5,
+              "sequential:injury,airbags": 3
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:injury,airbags",
+            "picked_oracle_plan": 0.6,
+            "plan_regret": {
+              "max": 0.18263551304166015,
+              "mean": 0.041417071768334146,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.7091108671789244,
+              "mean": 1.5166039412471903,
+              "min": 1.4262192253410695
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.8860495366104818,
+              "mean": 0.7862487128068939,
+              "min": 0.7393908189258035
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.6183429023955653,
+              "mean": 1.4360596911502672,
+              "min": 1.3504751534349633
+            },
+            "ratio_vs_oracle": {
+              "max": 1.7091108671789244,
+              "mean": 1.5166039412471903,
+              "min": 1.4262192253410695
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.445171270718232,
+              "mean": 1.282393370165746,
+              "min": 1.2059668508287293
+            },
+            "reference_plans": {
+              "always_combined": "combined:injury,airbags",
+              "always_separate": "independent:injury,airbags",
+              "best_fixed_order": "sequential:airbags,injury",
+              "worst_fixed_order": "sequential:injury,airbags"
+            },
+            "relative_prediction_error": {
+              "max": 0.09073414112615824,
+              "mean": -0.08883929696259196,
+              "min": -0.3133452827114226
+            },
+            "sample_fill_cost": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 15023.0,
+              "mean": 13704.2,
+              "min": 12401.0
+            },
+            "total_cost": {
+              "max": 32697.0,
+              "mean": 29014.15,
+              "min": 27285.0
+            }
+          }
+        },
+        "full-k20": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 40.880210640981865,
+            "break_even_rows_vs_best_fixed_order": 710.5400500318818,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 210.52770793669242,
+            "chosen_cost_per_row": 479.61625,
+            "overhead": 27699.55,
+            "ratio_vs_always_combined@100": 1.38139877685432,
+            "ratio_vs_always_combined@1000": 1.0406637917516073,
+            "ratio_vs_always_combined@10000": 1.006590293241336,
+            "ratio_vs_always_separate@100": 0.7161546799631455,
+            "ratio_vs_always_separate@1000": 0.5395084006286922,
+            "ratio_vs_always_separate@10000": 0.5218437726952468,
+            "ratio_vs_best_fixed_order@100": 1.3080350425658285,
+            "ratio_vs_best_fixed_order@1000": 0.9853959117006533,
+            "ratio_vs_best_fixed_order@10000": 0.9531319986141358,
+            "ratio_vs_oracle@100": 1.38139877685432,
+            "ratio_vs_oracle@1000": 1.0406637917516073,
+            "ratio_vs_oracle@10000": 1.006590293241336,
+            "ratio_vs_worst_fixed_order@100": 1.1680680662983425,
+            "ratio_vs_worst_fixed_order@1000": 0.8799531049723757,
+            "ratio_vs_worst_fixed_order@10000": 0.851141608839779
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:injury,airbags": 19,
+              "sequential:airbags,injury": 1
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:injury,airbags",
+            "picked_oracle_plan": 0.95,
+            "plan_regret": {
+              "max": 0.056086979248340496,
+              "mean": 0.002804348962417025,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 2.048664471276985,
+              "mean": 1.9571036537556845,
+              "min": 1.912968480476713
+            },
+            "ratio_vs_always_separate": {
+              "max": 1.0620833559156686,
+              "mean": 1.0146157389843369,
+              "min": 0.9917348653189529
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.939863393387448,
+              "mean": 1.8531652148089488,
+              "min": 1.8113739853494357
+            },
+            "ratio_vs_oracle": {
+              "max": 2.048664471276985,
+              "mean": 1.9571036537556845,
+              "min": 1.912968480476713
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.7322872928176796,
+              "mean": 1.6548662983425415,
+              "min": 1.6175469613259668
+            },
+            "reference_plans": {
+              "always_combined": "combined:injury,airbags",
+              "always_separate": "independent:injury,airbags",
+              "best_fixed_order": "sequential:airbags,injury",
+              "worst_fixed_order": "sequential:injury,airbags"
+            },
+            "relative_prediction_error": {
+              "max": 0.183904109589041,
+              "mean": -0.026312847974247967,
+              "min": -0.25752479517033205
+            },
+            "sample_fill_cost": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 30433.0,
+              "mean": 27699.55,
+              "min": 26167.0
+            },
+            "total_cost": {
+              "max": 39193.0,
+              "mean": 37441.35,
+              "min": 36597.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

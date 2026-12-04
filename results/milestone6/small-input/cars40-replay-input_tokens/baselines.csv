@@ -1,0 +1,21 @@
+dataset,query,plan,total_calls,total_usd,total_input_tokens,total_latency,f1,precision,recall
+sembench-cars-40,crash AND injury,"sequential:crash,injury",60.0,0.0011914560000000007,28368.0,5.887553455075249,0.7999999999999999,0.8571428571428571,0.75
+sembench-cars-40,crash AND injury,"sequential:injury,crash",48.0,0.000951258,22649.0,4.848516748985276,0.7999999999999999,0.8571428571428571,0.75
+sembench-cars-40,crash AND injury,"combined:crash,injury",40.0,0.0008085420000000001,19251.0,3.109220123209525,0.7999999999999999,0.8571428571428571,0.75
+sembench-cars-40,crash AND injury,"independent:crash,injury",80.0,0.001554924000000001,37022.0,8.073075913009234,0.7999999999999999,0.8571428571428571,0.75
+sembench-cars-40,crash AND brakes,"sequential:crash,brakes",60.0,0.0011956560000000009,28468.0,5.7972787889884785,0.5,0.4,0.6666666666666666
+sembench-cars-40,crash AND brakes,"sequential:brakes,crash",46.0,0.000889014,21167.0,5.4802152560441755,0.5,0.4,0.6666666666666666
+sembench-cars-40,crash AND brakes,"combined:crash,brakes",40.0,0.0008169420000000001,19451.0,3.3911598352133296,0.5,0.4,0.6666666666666666
+sembench-cars-40,crash AND brakes,"independent:crash,brakes",80.0,0.0015633240000000014,37222.0,8.80324300104985,0.5,0.4,0.6666666666666666
+sembench-cars-40,injury AND airbags,"sequential:injury,airbags",48.0,0.0009502500000000002,22625.0,5.553598957136273,0.6666666666666666,1.0,0.5
+sembench-cars-40,injury AND airbags,"sequential:airbags,injury",44.0,0.0008485680000000002,20204.0,4.474043957190588,0.6666666666666666,1.0,0.5
+sembench-cars-40,injury AND airbags,"combined:injury,airbags",40.0,0.0008035020000000002,19131.0,3.100900335877668,0.6666666666666666,1.0,0.5
+sembench-cars-40,injury AND airbags,"independent:injury,airbags",80.0,0.0015498840000000003,36902.0,8.261562082218006,0.6666666666666666,1.0,0.5
+sembench-cars-40,crash AND injury AND airbags,"sequential:crash,injury,airbags",67.0,0.001347948000000001,32094.0,7.208825371169951,0.6666666666666666,1.0,0.5
+sembench-cars-40,crash AND injury AND airbags,"sequential:crash,airbags,injury",64.0,0.0012650820000000007,30121.0,6.526967661222443,0.6666666666666666,1.0,0.5
+sembench-cars-40,crash AND injury AND airbags,"sequential:injury,crash,airbags",55.0,0.0011077500000000002,26375.0,6.169788665079977,0.6666666666666666,1.0,0.5
+sembench-cars-40,crash AND injury AND airbags,"sequential:injury,airbags,crash",50.0,0.0009883020000000004,23531.0,5.748268791125156,0.6666666666666666,1.0,0.5
+sembench-cars-40,crash AND injury AND airbags,"sequential:airbags,crash,injury",48.0,0.0009226980000000001,21969.0,4.840043749194592,0.6666666666666666,1.0,0.5
+sembench-cars-40,crash AND injury AND airbags,"sequential:airbags,injury,crash",46.0,0.0008866200000000002,21110.0,4.668713791179471,0.6666666666666666,1.0,0.5
+sembench-cars-40,crash AND injury AND airbags,"combined:crash,injury,airbags",40.0,0.0008371020000000002,19931.0,3.760871916078031,0.6666666666666666,1.0,0.5
+sembench-cars-40,crash AND injury AND airbags,"independent:crash,injury,airbags",120.0,0.002329865999999999,55473.0,12.166118162218481,0.6666666666666666,1.0,0.5

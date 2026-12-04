@@ -11,6 +11,7 @@ results/*
 !results/milestone3/
 !results/milestone4/
 !results/milestone5/
+!results/milestone6/
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

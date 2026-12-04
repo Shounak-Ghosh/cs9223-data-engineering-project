@@ -1,0 +1,1 @@
+{"execution_position":1,"filter_order":["crash","injury"],"model_calls":40,"n_records":40,"plan":"combined:crash,injury","repeat":1,"runtime_seconds":5.312756667030044,"stages":[{"filter":"crash","input_rows":40,"passed_rows":20},{"filter":"injury","input_rows":40,"passed_rows":8}],"strategy":"combined"}

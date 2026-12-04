@@ -1,0 +1,1 @@
+{"execution_position":1,"filter_order":["crash","brakes"],"model_calls":600,"n_records":600,"plan":"combined:crash,brakes","repeat":1,"runtime_seconds":47.998985457990784,"stages":[{"filter":"crash","input_rows":600,"passed_rows":281},{"filter":"brakes","input_rows":600,"passed_rows":78}],"strategy":"combined"}

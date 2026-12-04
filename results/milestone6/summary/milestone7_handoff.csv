@@ -1,0 +1,196 @@
+objective,dataset,query,seed,chosen,oracle_plan,prediction_error
+input_tokens,sembench-movie,acting_quality AND positive,17,"sequential:acting_quality,positive","combined:acting_quality,positive",-0.12070017772710506
+latency,sembench-movie,acting_quality AND positive,1,"sequential:acting_quality,positive","combined:acting_quality,positive",-0.16479191454832642
+latency,sembench-movie,acting_quality AND positive,4,"sequential:acting_quality,positive","combined:acting_quality,positive",-0.16387991482856923
+latency,sembench-movie,acting_quality AND positive,6,"sequential:acting_quality,positive","combined:acting_quality,positive",-0.23507676893063312
+latency,sembench-movie,acting_quality AND positive,8,"combined:acting_quality,positive","combined:acting_quality,positive",-0.1338905834287426
+latency,sembench-movie,acting_quality AND positive,14,"sequential:acting_quality,positive","combined:acting_quality,positive",-0.2790445521124483
+latency,sembench-movie,acting_quality AND positive,17,"sequential:acting_quality,positive","combined:acting_quality,positive",-0.16504934811756522
+latency,sembench-movie,acting_quality AND positive,18,"sequential:acting_quality,positive","combined:acting_quality,positive",-0.24517664287833218
+input_tokens,goemotions,gratitude AND admiration,1,"sequential:gratitude,admiration","combined:gratitude,admiration",-0.10084489574451583
+input_tokens,goemotions,gratitude AND admiration,3,"sequential:gratitude,admiration","combined:gratitude,admiration",-0.04664446620959839
+input_tokens,goemotions,gratitude AND admiration,4,"sequential:gratitude,admiration","combined:gratitude,admiration",-0.050084217948215826
+input_tokens,goemotions,gratitude AND admiration,5,"sequential:gratitude,admiration","combined:gratitude,admiration",-0.04626223091976511
+input_tokens,goemotions,gratitude AND admiration,6,"sequential:gratitude,admiration","combined:gratitude,admiration",-0.04460431654676256
+input_tokens,goemotions,gratitude AND admiration,7,"sequential:gratitude,admiration","combined:gratitude,admiration",-0.11320681791829323
+input_tokens,goemotions,gratitude AND admiration,8,"sequential:gratitude,admiration","combined:gratitude,admiration",-0.07881983483890986
+input_tokens,goemotions,gratitude AND admiration,9,"sequential:gratitude,admiration","combined:gratitude,admiration",-0.04194205168363352
+input_tokens,goemotions,gratitude AND admiration,10,"sequential:gratitude,admiration","combined:gratitude,admiration",-0.04973586382312656
+input_tokens,goemotions,gratitude AND admiration,13,"sequential:gratitude,admiration","combined:gratitude,admiration",-0.04085179675878792
+input_tokens,goemotions,gratitude AND admiration,19,"sequential:gratitude,admiration","combined:gratitude,admiration",-0.047078647282417174
+input_tokens,goemotions,admiration AND optimism,0,"sequential:optimism,admiration","combined:admiration,optimism",-0.05382070026933439
+input_tokens,goemotions,admiration AND optimism,5,"sequential:optimism,admiration","combined:admiration,optimism",-0.0560435766619356
+input_tokens,goemotions,admiration AND optimism,6,"sequential:optimism,admiration","combined:admiration,optimism",-0.053683604985618416
+input_tokens,goemotions,admiration AND optimism,10,"sequential:optimism,admiration","combined:admiration,optimism",-0.058977015463719695
+input_tokens,goemotions,admiration AND optimism,13,"sequential:optimism,admiration","combined:admiration,optimism",-0.049721550101778034
+input_tokens,goemotions,admiration AND optimism,15,"sequential:optimism,admiration","combined:admiration,optimism",-0.06760844529750476
+input_tokens,goemotions,admiration AND optimism,17,"sequential:optimism,admiration","combined:admiration,optimism",-0.05788644139468724
+input_tokens,goemotions,admiration AND optimism,19,"sequential:optimism,admiration","combined:admiration,optimism",-0.11107733231996963
+input_tokens,goemotions,gratitude AND optimism,0,"sequential:optimism,gratitude","combined:gratitude,optimism",-0.05347297089172942
+input_tokens,goemotions,gratitude AND optimism,1,"sequential:gratitude,optimism","combined:gratitude,optimism",-0.10115842082832893
+input_tokens,goemotions,gratitude AND optimism,3,"sequential:gratitude,optimism","combined:gratitude,optimism",-0.046786511573258194
+input_tokens,goemotions,gratitude AND optimism,4,"sequential:gratitude,optimism","combined:gratitude,optimism",-0.050225163488271884
+input_tokens,goemotions,gratitude AND optimism,5,"sequential:gratitude,optimism","combined:gratitude,optimism",-0.046404256984114656
+input_tokens,goemotions,gratitude AND optimism,6,"sequential:gratitude,optimism","combined:gratitude,optimism",-0.04474671669793617
+input_tokens,goemotions,gratitude AND optimism,7,"sequential:gratitude,optimism","combined:gratitude,optimism",-0.11351518429796759
+input_tokens,goemotions,gratitude AND optimism,8,"sequential:gratitude,optimism","combined:gratitude,optimism",-0.07914115184869386
+input_tokens,goemotions,gratitude AND optimism,9,"sequential:gratitude,optimism","combined:gratitude,optimism",-0.042085486143729645
+input_tokens,goemotions,gratitude AND optimism,10,"sequential:gratitude,optimism","combined:gratitude,optimism",-0.04987677502640531
+input_tokens,goemotions,gratitude AND optimism,13,"sequential:gratitude,optimism","combined:gratitude,optimism",-0.04099553885888696
+input_tokens,goemotions,gratitude AND optimism,17,"sequential:optimism,gratitude","combined:gratitude,optimism",-0.05754183496826315
+input_tokens,goemotions,gratitude AND optimism,19,"sequential:optimism,gratitude","combined:gratitude,optimism",-0.1104012169613996
+input_tokens,goemotions,gratitude AND admiration AND optimism,0,"sequential:optimism,admiration,gratitude","sequential:gratitude,optimism,admiration",-0.10300200620098487
+input_tokens,goemotions,gratitude AND admiration AND optimism,1,"sequential:gratitude,admiration,optimism","sequential:gratitude,optimism,admiration",-0.13030439346228817
+input_tokens,goemotions,gratitude AND admiration AND optimism,2,"sequential:optimism,gratitude,admiration","sequential:gratitude,optimism,admiration",-0.032219398399271904
+input_tokens,goemotions,gratitude AND admiration AND optimism,3,"sequential:gratitude,admiration,optimism","sequential:gratitude,optimism,admiration",-0.07820750786014619
+input_tokens,goemotions,gratitude AND admiration AND optimism,4,"sequential:gratitude,admiration,optimism","sequential:gratitude,optimism,admiration",-0.08152861417263202
+input_tokens,goemotions,gratitude AND admiration AND optimism,5,"sequential:gratitude,admiration,optimism","sequential:gratitude,optimism,admiration",-0.07780805328489249
+input_tokens,goemotions,gratitude AND admiration AND optimism,6,"sequential:gratitude,admiration,optimism","sequential:gratitude,optimism,admiration",-0.07617391304347831
+input_tokens,goemotions,gratitude AND admiration AND optimism,7,"sequential:gratitude,admiration,optimism","sequential:gratitude,optimism,admiration",-0.14218417018731067
+input_tokens,goemotions,gratitude AND admiration AND optimism,8,"sequential:gratitude,admiration,optimism","sequential:gratitude,optimism,admiration",-0.10901113736078294
+input_tokens,goemotions,gratitude AND admiration AND optimism,10,"sequential:gratitude,admiration,optimism","sequential:gratitude,optimism,admiration",-0.08116084604033447
+input_tokens,goemotions,gratitude AND admiration AND optimism,11,"combined:gratitude,admiration,optimism","sequential:gratitude,optimism,admiration",-0.0010383417298005515
+input_tokens,goemotions,gratitude AND admiration AND optimism,12,"sequential:gratitude,admiration,optimism","sequential:gratitude,optimism,admiration",-0.017381653974206768
+input_tokens,goemotions,gratitude AND admiration AND optimism,14,"sequential:optimism,gratitude,admiration","sequential:gratitude,optimism,admiration",-0.028955054048928508
+input_tokens,goemotions,gratitude AND admiration AND optimism,15,"sequential:optimism,gratitude,admiration","sequential:gratitude,optimism,admiration",-0.0876681445855565
+input_tokens,goemotions,gratitude AND admiration AND optimism,16,"combined:gratitude,admiration,optimism","sequential:gratitude,optimism,admiration",-0.0019993848046755414
+input_tokens,goemotions,gratitude AND admiration AND optimism,17,"sequential:optimism,admiration,gratitude","sequential:gratitude,optimism,admiration",-0.10681536555142501
+input_tokens,goemotions,gratitude AND admiration AND optimism,18,"sequential:gratitude,admiration,optimism","sequential:gratitude,optimism,admiration",-0.041894937917860475
+input_tokens,goemotions,gratitude AND admiration AND optimism,19,"sequential:optimism,admiration,gratitude","sequential:gratitude,optimism,admiration",-0.15674116798846438
+latency,goemotions,gratitude AND admiration,2,"sequential:gratitude,admiration","combined:gratitude,admiration",-0.12279643551952657
+latency,goemotions,gratitude AND admiration,3,"sequential:gratitude,admiration","combined:gratitude,admiration",-0.20017534105294488
+latency,goemotions,gratitude AND admiration,5,"sequential:gratitude,admiration","combined:gratitude,admiration",-0.0727939777606752
+latency,goemotions,gratitude AND admiration,7,"sequential:gratitude,admiration","combined:gratitude,admiration",-0.14448035063920195
+latency,goemotions,gratitude AND admiration,8,"sequential:gratitude,admiration","combined:gratitude,admiration",-0.10129501314572897
+latency,goemotions,gratitude AND admiration,13,"sequential:gratitude,admiration","combined:gratitude,admiration",-0.14451429593655452
+latency,goemotions,admiration AND optimism,5,"sequential:optimism,admiration","combined:admiration,optimism",-0.12279977966054112
+latency,goemotions,admiration AND optimism,6,"combined:admiration,optimism","combined:admiration,optimism",-0.12020622252919344
+latency,goemotions,admiration AND optimism,7,"sequential:optimism,admiration","combined:admiration,optimism",-0.10087675019453868
+latency,goemotions,admiration AND optimism,11,"combined:admiration,optimism","combined:admiration,optimism",-0.11370697788571327
+latency,goemotions,admiration AND optimism,12,"sequential:optimism,admiration","combined:admiration,optimism",0.08381583633761513
+latency,goemotions,admiration AND optimism,13,"sequential:optimism,admiration","combined:admiration,optimism",-0.1132629529646193
+latency,goemotions,admiration AND optimism,14,"sequential:optimism,admiration","combined:admiration,optimism",-0.05804754884104846
+latency,goemotions,admiration AND optimism,17,"sequential:optimism,admiration","combined:admiration,optimism",-0.1134770882237518
+latency,goemotions,admiration AND optimism,18,"sequential:optimism,admiration","combined:admiration,optimism",-0.08517785121281884
+latency,goemotions,admiration AND optimism,19,"sequential:optimism,admiration","combined:admiration,optimism",-0.07569748167883483
+latency,goemotions,gratitude AND optimism,0,"sequential:optimism,gratitude","combined:gratitude,optimism",0.04782541605030799
+latency,goemotions,gratitude AND optimism,2,"sequential:gratitude,optimism","combined:gratitude,optimism",-0.11730822933119123
+latency,goemotions,gratitude AND optimism,3,"sequential:gratitude,optimism","combined:gratitude,optimism",-0.19798859668368296
+latency,goemotions,gratitude AND optimism,4,"sequential:optimism,gratitude","combined:gratitude,optimism",-0.04271204184264732
+latency,goemotions,gratitude AND optimism,5,"sequential:optimism,gratitude","combined:gratitude,optimism",-0.13257999869503234
+latency,goemotions,gratitude AND optimism,7,"sequential:optimism,gratitude","combined:gratitude,optimism",-0.13388525621218184
+latency,goemotions,gratitude AND optimism,9,"sequential:gratitude,optimism","combined:gratitude,optimism",-0.02610357731468227
+latency,goemotions,gratitude AND optimism,11,"combined:gratitude,optimism","combined:gratitude,optimism",-0.13608069538641865
+latency,goemotions,gratitude AND optimism,13,"sequential:optimism,gratitude","combined:gratitude,optimism",-0.12203196038449216
+latency,goemotions,gratitude AND optimism,14,"sequential:optimism,gratitude","combined:gratitude,optimism",-0.04168073607528999
+latency,goemotions,gratitude AND optimism,15,"combined:gratitude,optimism","combined:gratitude,optimism",-0.10119638857517876
+latency,goemotions,gratitude AND optimism,16,"combined:gratitude,optimism","combined:gratitude,optimism",0.10574997527049579
+latency,goemotions,gratitude AND optimism,17,"sequential:optimism,gratitude","combined:gratitude,optimism",-0.11401458168924017
+latency,goemotions,gratitude AND optimism,18,"sequential:optimism,gratitude","combined:gratitude,optimism",-0.11942952030595178
+latency,goemotions,gratitude AND admiration AND optimism,3,"sequential:gratitude,admiration,optimism","combined:gratitude,admiration,optimism",-0.2262128309714555
+latency,goemotions,gratitude AND admiration AND optimism,4,"sequential:optimism,gratitude,admiration","combined:gratitude,admiration,optimism",0.006013456236397374
+latency,goemotions,gratitude AND admiration AND optimism,5,"sequential:optimism,gratitude,admiration","combined:gratitude,admiration,optimism",-0.15223151611567431
+latency,goemotions,gratitude AND admiration AND optimism,7,"sequential:optimism,gratitude,admiration","combined:gratitude,admiration,optimism",-0.15374991379731373
+latency,goemotions,gratitude AND admiration AND optimism,11,"sequential:gratitude,optimism,admiration","combined:gratitude,admiration,optimism",-0.08311145907153483
+latency,goemotions,gratitude AND admiration AND optimism,13,"sequential:optimism,admiration,gratitude","combined:gratitude,admiration,optimism",-0.1652587020182571
+latency,goemotions,gratitude AND admiration AND optimism,14,"sequential:optimism,gratitude,admiration","combined:gratitude,admiration,optimism",-0.0639874919057195
+latency,goemotions,gratitude AND admiration AND optimism,16,"sequential:optimism,admiration,gratitude","combined:gratitude,admiration,optimism",0.1261262160220431
+latency,goemotions,gratitude AND admiration AND optimism,17,"sequential:optimism,admiration,gratitude","combined:gratitude,admiration,optimism",-0.16576384375529518
+latency,goemotions,gratitude AND admiration AND optimism,18,"sequential:optimism,gratitude,admiration","combined:gratitude,admiration,optimism",-0.06713103050942049
+latency,goemotions,gratitude AND admiration AND optimism,19,"combined:gratitude,admiration,optimism","combined:gratitude,admiration,optimism",-0.18851902950873867
+input_tokens,sembench-medical,infectious AND respiratory,0,"sequential:respiratory,infectious","combined:infectious,respiratory",-0.02832481376743945
+input_tokens,sembench-medical,skin_detailed AND fever,4,"combined:skin_detailed,fever","sequential:fever,skin_detailed",0.003987620072090525
+input_tokens,sembench-medical,skin_detailed AND fever,5,"sequential:fever,skin_detailed","sequential:fever,skin_detailed",-0.17774760937422585
+input_tokens,sembench-medical,skin_detailed AND fever,6,"combined:skin_detailed,fever","sequential:fever,skin_detailed",-0.002579498365877453
+input_tokens,sembench-medical,skin_detailed AND fever,7,"sequential:fever,skin_detailed","sequential:fever,skin_detailed",-0.10183450568720576
+input_tokens,sembench-medical,skin_detailed AND fever,9,"combined:skin_detailed,fever","sequential:fever,skin_detailed",-0.0034851949973204732
+input_tokens,sembench-medical,skin_detailed AND fever,10,"sequential:fever,skin_detailed","sequential:fever,skin_detailed",-0.1116168087494992
+input_tokens,sembench-medical,skin_detailed AND fever,13,"combined:skin_detailed,fever","sequential:fever,skin_detailed",-0.004504071023558098
+input_tokens,sembench-medical,skin_detailed AND fever,14,"sequential:fever,skin_detailed","sequential:fever,skin_detailed",-0.10343183152682778
+input_tokens,sembench-medical,skin_detailed AND fever,15,"combined:skin_detailed,fever","sequential:fever,skin_detailed",-0.0016737743895535173
+input_tokens,sembench-medical,skin_detailed AND fever,16,"combined:skin_detailed,fever","sequential:fever,skin_detailed",-0.003145561964928989
+input_tokens,sembench-medical,skin_detailed AND fever,18,"sequential:fever,skin_detailed","sequential:fever,skin_detailed",-0.10235863092286146
+latency,sembench-medical,skin AND fever,0,"combined:skin,fever","combined:skin,fever",0.10765779931635167
+latency,sembench-medical,skin AND fever,3,"sequential:fever,skin","combined:skin,fever",-0.3725003525043522
+latency,sembench-medical,skin AND fever,6,"sequential:skin,fever","combined:skin,fever",-0.2351113908090965
+latency,sembench-medical,skin AND fever,7,"combined:skin,fever","combined:skin,fever",-0.16084601528526044
+latency,sembench-medical,skin AND fever,9,"combined:skin,fever","combined:skin,fever",-0.12639451861388318
+latency,sembench-medical,skin AND fever,10,"sequential:skin,fever","combined:skin,fever",-0.36187263441152995
+latency,sembench-medical,skin AND fever,11,"sequential:fever,skin","combined:skin,fever",-0.4181106649350823
+latency,sembench-medical,skin AND fever,12,"combined:skin,fever","combined:skin,fever",0.12253909612293912
+latency,sembench-medical,skin AND fever,14,"sequential:fever,skin","combined:skin,fever",-0.30503443383941675
+latency,sembench-medical,skin AND fever,16,"combined:skin,fever","combined:skin,fever",-0.1467555708981394
+latency,sembench-medical,infectious AND respiratory,0,"sequential:respiratory,infectious","combined:infectious,respiratory",-0.2840705555600471
+latency,sembench-medical,infectious AND respiratory,3,"combined:infectious,respiratory","combined:infectious,respiratory",-0.18155085510500402
+latency,sembench-medical,infectious AND respiratory,4,"sequential:respiratory,infectious","combined:infectious,respiratory",-0.1963646275237283
+latency,sembench-medical,infectious AND respiratory,5,"combined:infectious,respiratory","combined:infectious,respiratory",-0.10986611315112593
+latency,sembench-medical,infectious AND respiratory,7,"combined:infectious,respiratory","combined:infectious,respiratory",-0.10678763474851438
+latency,sembench-medical,infectious AND respiratory,11,"sequential:respiratory,infectious","combined:infectious,respiratory",-0.34469922713177925
+latency,sembench-medical,infectious AND respiratory,12,"sequential:respiratory,infectious","combined:infectious,respiratory",-0.10884423731722448
+latency,sembench-medical,infectious AND respiratory,13,"combined:infectious,respiratory","combined:infectious,respiratory",0.5850000366631791
+latency,sembench-medical,infectious AND respiratory,14,"combined:infectious,respiratory","combined:infectious,respiratory",-0.1475527739219059
+latency,sembench-medical,infectious AND respiratory,16,"sequential:respiratory,infectious","combined:infectious,respiratory",-0.3455152574118052
+latency,sembench-medical,infectious AND respiratory,17,"sequential:respiratory,infectious","combined:infectious,respiratory",-0.14437491632149113
+latency,sembench-medical,infectious AND respiratory,18,"sequential:respiratory,infectious","combined:infectious,respiratory",-0.3371873905316677
+latency,sembench-medical,infectious AND fever AND skin,9,"combined:infectious,fever,skin","combined:infectious,fever,skin",-0.1551185420278136
+latency,sembench-medical,infectious AND fever AND skin,11,"combined:infectious,fever,skin","combined:infectious,fever,skin",-0.10198331485473788
+latency,sembench-medical,infectious AND fever AND skin,15,"combined:infectious,fever,skin","combined:infectious,fever,skin",0.23182094953679067
+latency,sembench-medical,skin_detailed AND fever,1,"combined:skin_detailed,fever","combined:skin_detailed,fever",0.2425594301513021
+latency,sembench-medical,skin_detailed AND fever,10,"combined:skin_detailed,fever","combined:skin_detailed,fever",0.17198274334742414
+latency,sembench-medical,skin_detailed AND fever,11,"combined:skin_detailed,fever","combined:skin_detailed,fever",-0.10181320606840694
+latency,sembench-medical,skin_detailed AND fever,15,"combined:skin_detailed,fever","combined:skin_detailed,fever",0.16021172819458696
+latency,sembench-medical,skin_detailed AND fever,16,"combined:skin_detailed,fever","combined:skin_detailed,fever",0.15691539544856803
+input_tokens,sembench-cars,crash AND injury,1,"sequential:injury,crash","combined:crash,injury",-0.22608988293934118
+input_tokens,sembench-cars,crash AND injury,6,"combined:crash,injury","combined:crash,injury",0.2325915113565047
+input_tokens,sembench-cars,crash AND injury,16,"sequential:injury,crash","combined:crash,injury",-0.1957167903883026
+input_tokens,sembench-cars,crash AND brakes,1,"sequential:brakes,crash","combined:crash,brakes",-0.17936964572373126
+input_tokens,sembench-cars,crash AND brakes,2,"sequential:brakes,crash","combined:crash,brakes",-0.10219435736677107
+input_tokens,sembench-cars,crash AND brakes,4,"sequential:brakes,crash","combined:crash,brakes",-0.12312376835547634
+input_tokens,sembench-cars,crash AND brakes,6,"combined:crash,brakes","combined:crash,brakes",0.2302373955592163
+input_tokens,sembench-cars,crash AND brakes,8,"sequential:brakes,crash","combined:crash,brakes",-0.2064193226302361
+input_tokens,sembench-cars,crash AND brakes,16,"sequential:brakes,crash","combined:crash,brakes",-0.06925616302472215
+input_tokens,sembench-cars,injury AND airbags,1,"sequential:injury,airbags","combined:injury,airbags",-0.22557178235851127
+input_tokens,sembench-cars,injury AND airbags,4,"sequential:airbags,injury","combined:injury,airbags",-0.10928010082310569
+input_tokens,sembench-cars,injury AND airbags,6,"combined:injury,airbags","combined:injury,airbags",0.23402723086637867
+input_tokens,sembench-cars,injury AND airbags,8,"sequential:airbags,injury","combined:injury,airbags",-0.15568543894286224
+input_tokens,sembench-cars,injury AND airbags,14,"sequential:airbags,injury","combined:injury,airbags",-0.13442120007669878
+input_tokens,sembench-cars,injury AND airbags,16,"sequential:airbags,injury","combined:injury,airbags",-0.1343051264596532
+input_tokens,sembench-cars,injury AND airbags,17,"sequential:airbags,injury","combined:injury,airbags",-0.1366358025698684
+input_tokens,sembench-cars,crash AND injury AND airbags,1,"sequential:injury,airbags,crash","combined:crash,injury,airbags",-0.23219889800992888
+input_tokens,sembench-cars,crash AND injury AND airbags,4,"sequential:airbags,injury,crash","combined:crash,injury,airbags",-0.12235186991069602
+input_tokens,sembench-cars,crash AND injury AND airbags,6,"combined:crash,injury,airbags","combined:crash,injury,airbags",0.22477733179776882
+input_tokens,sembench-cars,crash AND injury AND airbags,14,"sequential:airbags,crash,injury","combined:crash,injury,airbags",-0.21244540645394028
+input_tokens,sembench-cars,crash AND injury AND airbags,15,"sequential:injury,airbags,crash","combined:crash,injury,airbags",-0.15635518512582147
+input_tokens,sembench-cars,crash AND injury AND airbags,16,"sequential:airbags,injury,crash","combined:crash,injury,airbags",-0.14617108357871722
+input_tokens,sembench-cars,crash AND injury AND airbags,17,"sequential:airbags,injury,crash","combined:crash,injury,airbags",-0.18478373382624758
+latency,sembench-cars,crash AND injury,5,"combined:crash,injury","combined:crash,injury",0.12256519577893887
+latency,sembench-cars,crash AND injury,10,"combined:crash,injury","combined:crash,injury",0.2367112969660301
+latency,sembench-cars,crash AND injury,12,"sequential:injury,crash","combined:crash,injury",-0.42618529843024555
+latency,sembench-cars,crash AND injury,14,"combined:crash,injury","combined:crash,injury",0.1141771116026824
+latency,sembench-cars,crash AND injury,16,"sequential:injury,crash","combined:crash,injury",-0.37510387609248996
+latency,sembench-cars,crash AND brakes,2,"combined:crash,brakes","combined:crash,brakes",0.16885642681681023
+latency,sembench-cars,crash AND brakes,5,"sequential:brakes,crash","combined:crash,brakes",-0.3275422453444564
+latency,sembench-cars,crash AND brakes,12,"combined:crash,brakes","combined:crash,brakes",0.10810858055982031
+latency,sembench-cars,crash AND brakes,18,"combined:crash,brakes","combined:crash,brakes",-0.10756481591069522
+latency,sembench-cars,injury AND airbags,0,"sequential:airbags,injury","combined:injury,airbags",-0.25746847638653825
+latency,sembench-cars,injury AND airbags,1,"sequential:injury,airbags","combined:injury,airbags",-0.33075009500470387
+latency,sembench-cars,injury AND airbags,5,"sequential:airbags,injury","combined:injury,airbags",-0.3536500671359778
+latency,sembench-cars,injury AND airbags,11,"sequential:injury,airbags","combined:injury,airbags",-0.3884001560948679
+latency,sembench-cars,injury AND airbags,12,"sequential:injury,airbags","combined:injury,airbags",-0.42158983617537926
+latency,sembench-cars,injury AND airbags,14,"sequential:airbags,injury","combined:injury,airbags",-0.39393734740989617
+latency,sembench-cars,injury AND airbags,15,"sequential:injury,airbags","combined:injury,airbags",-0.37192257541784
+latency,sembench-cars,injury AND airbags,16,"sequential:injury,airbags","combined:injury,airbags",-0.37944241318347127
+latency,sembench-cars,crash AND injury AND airbags,1,"sequential:injury,airbags,crash","combined:crash,injury,airbags",-0.33370515962435554
+latency,sembench-cars,crash AND injury AND airbags,3,"combined:crash,injury,airbags","combined:crash,injury,airbags",-0.16046050653223065
+latency,sembench-cars,crash AND injury AND airbags,4,"combined:crash,injury,airbags","combined:crash,injury,airbags",-0.10840853526679772
+latency,sembench-cars,crash AND injury AND airbags,5,"sequential:airbags,crash,injury","combined:crash,injury,airbags",-0.3552149542943548
+latency,sembench-cars,crash AND injury AND airbags,7,"combined:crash,injury,airbags","combined:crash,injury,airbags",-0.13516058682159537
+latency,sembench-cars,crash AND injury AND airbags,9,"combined:crash,injury,airbags","combined:crash,injury,airbags",0.1720853114629668
+latency,sembench-cars,crash AND injury AND airbags,11,"sequential:injury,airbags,crash","combined:crash,injury,airbags",-0.39385234608419983
+latency,sembench-cars,crash AND injury AND airbags,12,"sequential:injury,airbags,crash","combined:crash,injury,airbags",-0.42039578816204004
+latency,sembench-cars,crash AND injury AND airbags,13,"combined:crash,injury,airbags","combined:crash,injury,airbags",0.23875881501600005
+latency,sembench-cars,crash AND injury AND airbags,14,"sequential:airbags,crash,injury","combined:crash,injury,airbags",-0.45170469660634993
+latency,sembench-cars,crash AND injury AND airbags,15,"sequential:injury,airbags,crash","combined:crash,injury,airbags",-0.41133055960673903
+latency,sembench-cars,crash AND injury AND airbags,16,"sequential:injury,airbags,crash","combined:crash,injury,airbags",-0.3891858137705013
+latency,sembench-cars,crash AND injury AND airbags,17,"combined:crash,injury,airbags","combined:crash,injury,airbags",-0.144636606479718
+latency,sembench-cars,crash AND injury AND airbags,19,"combined:crash,injury,airbags","combined:crash,injury,airbags",-0.1158256588587322

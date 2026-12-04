@@ -1,0 +1,30 @@
+{
+  "description": "Milestone 6 SemBench Cars complaint predicates. Gold labels come directly from fields filed with each NHTSA complaint (no mapping by the team): crash and fire flags, number of injuries, and the single component_class NHTSA assigned.",
+  "predicates": {
+    "crash": {
+      "prompt": "Does this vehicle complaint describe a crash, accident, or collision?",
+      "column": "crash",
+      "positive_values": ["True"]
+    },
+    "injury": {
+      "prompt": "Does this vehicle complaint report that someone was injured?",
+      "column": "numberOfInjuries",
+      "rule": "greater_than_zero"
+    },
+    "airbags": {
+      "prompt": "Is this vehicle complaint mainly about the airbags?",
+      "column": "component_class",
+      "positive_values": ["AIR BAGS"]
+    },
+    "brakes": {
+      "prompt": "Is this vehicle complaint mainly about the service brakes (the regular braking system)?",
+      "column": "component_class",
+      "positive_values": ["SERVICE BRAKES"]
+    }
+  },
+  "caveats": {
+    "crash": "Self-reported flag filed with the complaint; a narrative can mention a crash the flag does not record, or the reverse.",
+    "injury": "numberOfInjuries > 0 as filed; the narrative is often redacted or vague about injuries.",
+    "components": "NHTSA complaints can involve several components, but this dataset keeps one component_class per complaint, so 'mainly about' is the closest question."
+  }
+}

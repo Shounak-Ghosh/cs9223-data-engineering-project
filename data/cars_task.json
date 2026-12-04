@@ -1,0 +1,60 @@
+{
+  "dataset": {
+    "name": "SemBench",
+    "revision": "c4b2bcff3a5907148f504cfb6faea4c6d3f90e8f",
+    "scenario": "cars_text_complaints",
+    "source_url": "https://github.com/SemBench/SemBench"
+  },
+  "id_column": "odiNumber",
+  "predicates": {
+    "airbags": {
+      "kind": "semantic",
+      "label_column": "airbags_label",
+      "label_source": "NHTSA complaint field as filed (SemBench Cars nhtsa_component_classification.csv): positive when component_class in ['AIR BAGS']",
+      "negative_values": [
+        "0"
+      ],
+      "positive_values": [
+        "1"
+      ],
+      "prompt": "Is this vehicle complaint mainly about the airbags?"
+    },
+    "brakes": {
+      "kind": "semantic",
+      "label_column": "brakes_label",
+      "label_source": "NHTSA complaint field as filed (SemBench Cars nhtsa_component_classification.csv): positive when component_class in ['SERVICE BRAKES']",
+      "negative_values": [
+        "0"
+      ],
+      "positive_values": [
+        "1"
+      ],
+      "prompt": "Is this vehicle complaint mainly about the service brakes (the regular braking system)?"
+    },
+    "crash": {
+      "kind": "semantic",
+      "label_column": "crash_label",
+      "label_source": "NHTSA complaint field as filed (SemBench Cars nhtsa_component_classification.csv): positive when crash in ['True']",
+      "negative_values": [
+        "0"
+      ],
+      "positive_values": [
+        "1"
+      ],
+      "prompt": "Does this vehicle complaint describe a crash, accident, or collision?"
+    },
+    "injury": {
+      "kind": "semantic",
+      "label_column": "injury_label",
+      "label_source": "NHTSA complaint field as filed (SemBench Cars nhtsa_component_classification.csv): positive when numberOfInjuries > 0",
+      "negative_values": [
+        "0"
+      ],
+      "positive_values": [
+        "1"
+      ],
+      "prompt": "Does this vehicle complaint report that someone was injured?"
+    }
+  },
+  "text_column": "summary"
+}
