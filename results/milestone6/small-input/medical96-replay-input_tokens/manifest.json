@@ -1,0 +1,65 @@
+{
+  "agreement_threshold": 0.95,
+  "api_calls_made": 0,
+  "calls_files": {
+    "results/milestone6/medical-collect/combined-infectious-fever-skin/calls.jsonl": "4011000082dbdc2605f9a024b4befe44b1d12c266ee0bb8d77b074bbcc8da3f8",
+    "results/milestone6/medical-collect/combined-infectious-respiratory/calls.jsonl": "49814f791769309ec0f20a3cb698866a5bef44a6437af17a400e79e9d232150e",
+    "results/milestone6/medical-collect/combined-skin-fever/calls.jsonl": "ddcffc8f50a6c39cdf98a13b49d756904a87f92be24a40651b6acad2dd32cc3d",
+    "results/milestone6/medical-collect/combined-skin_detailed-fever/calls.jsonl": "e6e77e01989b96ba834e0b40a9804e6f6b94568d5f37cee97b732ce41842157a",
+    "results/milestone6/medical-collect/independent/calls.jsonl": "be5b2b63fbcb19097d30b521cef594f9edd2ae8137e2fa5ce81afdf86d3d74db"
+  },
+  "created_at": "2026-12-04T17:01:31.559839+00:00",
+  "dataset": "sembench-medical-96",
+  "guard_rows": [
+    5
+  ],
+  "input_file": "data/sembench_medical_pilot.jsonl",
+  "input_sha256": "a1b0efb29c1849bf553e05ff49404a0745d14407daba96f60d390804bb3a4dcd",
+  "k": [
+    10,
+    20
+  ],
+  "modes": [
+    "full",
+    "cheap"
+  ],
+  "objective": "input_tokens",
+  "pricing": {
+    "input_per_million": 0.042,
+    "output_per_million": 0.0
+  },
+  "queries": [
+    "skin,fever",
+    "infectious,respiratory",
+    "infectious,fever,skin",
+    "skin_detailed,fever"
+  ],
+  "repeat_check": {
+    "repeated_requests": 0,
+    "same_decisions": 0,
+    "same_input_tokens": 0
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "threshold": 0.5
+}

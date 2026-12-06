@@ -1,0 +1,2202 @@
+{
+  "queries": {
+    "infectious AND fever AND skin": {
+      "baselines": {
+        "combined:infectious,fever,skin": {
+          "per_row": {
+            "calls": 1.0,
+            "input_tokens": 344.5520833333333,
+            "latency": 0.06339788591200583,
+            "usd": 1.44711875e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 1,
+            "fp": 1,
+            "gold_selectivity": 0.03125,
+            "n": 96,
+            "precision": 0.6666666666666666,
+            "predicted_selectivity": 0.03125,
+            "recall": 0.6666666666666666,
+            "tn": 92,
+            "tp": 2
+          },
+          "strategy": "combined",
+          "totals": {
+            "calls": 96.0,
+            "input_tokens": 33077.0,
+            "latency": 6.0861970475525595,
+            "usd": 0.001389234
+          }
+        },
+        "independent:infectious,fever,skin": {
+          "per_row": {
+            "calls": 3.0,
+            "input_tokens": 939.65625,
+            "latency": 0.2841833151693815,
+            "usd": 3.9465562499999916e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 1,
+            "fp": 1,
+            "gold_selectivity": 0.03125,
+            "n": 96,
+            "precision": 0.6666666666666666,
+            "predicted_selectivity": 0.03125,
+            "recall": 0.6666666666666666,
+            "tn": 92,
+            "tp": 2
+          },
+          "strategy": "independent",
+          "totals": {
+            "calls": 288.0,
+            "input_tokens": 90207.0,
+            "latency": 27.281598256260622,
+            "usd": 0.003788693999999992
+          }
+        },
+        "sequential:fever,infectious,skin": {
+          "per_row": {
+            "calls": 1.4166666666666667,
+            "input_tokens": 444.96875,
+            "latency": 0.13355776172405362,
+            "usd": 1.8688687499999995e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 1,
+            "fp": 1,
+            "gold_selectivity": 0.03125,
+            "n": 96,
+            "precision": 0.6666666666666666,
+            "predicted_selectivity": 0.03125,
+            "recall": 0.6666666666666666,
+            "tn": 92,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 136.0,
+            "input_tokens": 42717.0,
+            "latency": 12.821545125509147,
+            "usd": 0.0017941139999999996
+          }
+        },
+        "sequential:fever,skin,infectious": {
+          "per_row": {
+            "calls": 1.2395833333333333,
+            "input_tokens": 389.6145833333333,
+            "latency": 0.1162778546198145,
+            "usd": 1.6363812499999995e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 1,
+            "fp": 1,
+            "gold_selectivity": 0.03125,
+            "n": 96,
+            "precision": 0.6666666666666666,
+            "predicted_selectivity": 0.03125,
+            "recall": 0.6666666666666666,
+            "tn": 92,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 119.0,
+            "input_tokens": 37403.0,
+            "latency": 11.162674043502193,
+            "usd": 0.0015709259999999996
+          }
+        },
+        "sequential:infectious,fever,skin": {
+          "per_row": {
+            "calls": 1.7395833333333333,
+            "input_tokens": 545.96875,
+            "latency": 0.16003239803649194,
+            "usd": 2.2930687499999976e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 1,
+            "fp": 1,
+            "gold_selectivity": 0.03125,
+            "n": 96,
+            "precision": 0.6666666666666666,
+            "predicted_selectivity": 0.03125,
+            "recall": 0.6666666666666666,
+            "tn": 92,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 167.0,
+            "input_tokens": 52413.0,
+            "latency": 15.363110211503226,
+            "usd": 0.0022013459999999977
+          }
+        },
+        "sequential:infectious,skin,fever": {
+          "per_row": {
+            "calls": 1.6770833333333333,
+            "input_tokens": 525.78125,
+            "latency": 0.15461771053317838,
+            "usd": 2.208281249999998e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 1,
+            "fp": 1,
+            "gold_selectivity": 0.03125,
+            "n": 96,
+            "precision": 0.6666666666666666,
+            "predicted_selectivity": 0.03125,
+            "recall": 0.6666666666666666,
+            "tn": 92,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 161.0,
+            "input_tokens": 50475.0,
+            "latency": 14.843300211185124,
+            "usd": 0.002119949999999998
+          }
+        },
+        "sequential:skin,fever,infectious": {
+          "per_row": {
+            "calls": 1.2604166666666667,
+            "input_tokens": 394.59375,
+            "latency": 0.12858902475939735,
+            "usd": 1.6572937499999998e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 1,
+            "fp": 1,
+            "gold_selectivity": 0.03125,
+            "n": 96,
+            "precision": 0.6666666666666666,
+            "predicted_selectivity": 0.03125,
+            "recall": 0.6666666666666666,
+            "tn": 92,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 121.0,
+            "input_tokens": 37881.0,
+            "latency": 12.344546376902144,
+            "usd": 0.0015910019999999998
+          }
+        },
+        "sequential:skin,infectious,fever": {
+          "per_row": {
+            "calls": 1.375,
+            "input_tokens": 430.3645833333333,
+            "latency": 0.13345202996909697,
+            "usd": 1.80753125e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 1,
+            "fp": 1,
+            "gold_selectivity": 0.03125,
+            "n": 96,
+            "precision": 0.6666666666666666,
+            "predicted_selectivity": 0.03125,
+            "recall": 0.6666666666666666,
+            "tn": 92,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 132.0,
+            "input_tokens": 41315.0,
+            "latency": 12.811394877033308,
+            "usd": 0.00173523
+          }
+        }
+      },
+      "gold_positives": 3,
+      "optimizer": {
+        "cheap-g5-k10": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 8.302265187457639,
+            "break_even_rows_vs_best_fixed_order": 142.69613733905572,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 25.47475919439579,
+            "chosen_cost_per_row": 355.63541666666663,
+            "overhead": 8405.05,
+            "ratio_vs_always_combined@100": 1.1728919793209784,
+            "ratio_vs_always_combined@1000": 1.046239828279469,
+            "ratio_vs_always_combined@10000": 1.033574613175318,
+            "ratio_vs_always_separate@100": 0.43007469486846917,
+            "ratio_vs_always_separate@1000": 0.38363402840134353,
+            "ratio_vs_always_separate@10000": 0.37898996175463096,
+            "ratio_vs_best_fixed_order@100": 1.0372362644707644,
+            "ratio_vs_best_fixed_order@1000": 0.9252325963158035,
+            "ratio_vs_best_fixed_order@10000": 0.9140322295003074,
+            "ratio_vs_oracle@100": 1.1728919793209784,
+            "ratio_vs_oracle@1000": 1.046239828279469,
+            "ratio_vs_oracle@10000": 1.033574613175318,
+            "ratio_vs_worst_fixed_order@100": 0.7401932345028904,
+            "ratio_vs_worst_fixed_order@1000": 0.660265102169309,
+            "ratio_vs_worst_fixed_order@10000": 0.6522722889359509
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:infectious,fever,skin": 17,
+              "sequential:skin,fever,infectious": 1,
+              "sequential:skin,infectious,fever": 2
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:infectious,fever,skin",
+            "picked_oracle_plan": 0.85,
+            "plan_regret": {
+              "max": 0.24905523475526792,
+              "mean": 0.03216736705263475,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.4488315143453154,
+              "mean": 1.1826027148774072,
+              "min": 1.1398857211959972
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.531255889232543,
+              "mean": 0.4336354163202412,
+              "min": 0.4179719977385347
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.2812608614282277,
+              "mean": 1.0458238643959041,
+              "min": 1.0080474828222334
+            },
+            "ratio_vs_oracle": {
+              "max": 1.4488315143453154,
+              "mean": 1.1826027148774072,
+              "min": 1.1398857211959972
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 0.9143342300574285,
+              "mean": 0.7463215232862076,
+              "min": 0.7193635166847919
+            },
+            "reference_plans": {
+              "always_combined": "combined:infectious,fever,skin",
+              "always_separate": "independent:infectious,fever,skin",
+              "best_fixed_order": "sequential:fever,skin,infectious",
+              "worst_fixed_order": "sequential:infectious,fever,skin"
+            },
+            "relative_prediction_error": {
+              "max": 0.019634100977308982,
+              "mean": -0.03336438511131153,
+              "min": -0.22188422247446074
+            },
+            "sample_fill_cost": {
+              "max": 1900.0,
+              "mean": 251.9,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 8349.0,
+              "mean": 8153.15,
+              "min": 8045.0
+            },
+            "total_cost": {
+              "max": 47923.0,
+              "mean": 39116.95,
+              "min": 37704.0
+            }
+          }
+        },
+        "cheap-g5-k20": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 8.255820902868352,
+            "break_even_rows_vs_best_fixed_order": 114.95227372852324,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 24.595565517024685,
+            "chosen_cost_per_row": 347.0541666666667,
+            "overhead": 11833.5,
+            "ratio_vs_always_combined@100": 1.1492553738247122,
+            "ratio_vs_always_combined@1000": 1.0214611966018683,
+            "ratio_vs_always_combined@10000": 1.008681778879584,
+            "ratio_vs_always_separate@100": 0.4214076512909198,
+            "ratio_vs_always_separate@1000": 0.3745482279645704,
+            "ratio_vs_always_separate@10000": 0.36986228563193546,
+            "ratio_vs_best_fixed_order@100": 1.016333449188568,
+            "ratio_vs_best_fixed_order@1000": 0.903319840654493,
+            "ratio_vs_best_fixed_order@10000": 0.8920184798010856,
+            "ratio_vs_oracle@100": 1.1492553738247122,
+            "ratio_vs_oracle@1000": 1.0214611966018683,
+            "ratio_vs_oracle@10000": 1.008681778879584,
+            "ratio_vs_worst_fixed_order@100": 0.7252765535267969,
+            "ratio_vs_worst_fixed_order@1000": 0.6446277068666171,
+            "ratio_vs_worst_fixed_order@10000": 0.6365628222005991
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:infectious,fever,skin": 19,
+              "sequential:skin,fever,infectious": 1
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:infectious,fever,skin",
+            "picked_oracle_plan": 0.95,
+            "plan_regret": {
+              "max": 0.14523687154215925,
+              "mean": 0.007261843577107963,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.4495570940532696,
+              "mean": 1.1569247513377876,
+              "min": 1.1382531668531004
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.5315219439733059,
+              "mean": 0.42421984990078376,
+              "min": 0.41737337457181817
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.28190252118814,
+              "mean": 1.0231157928508408,
+              "min": 1.0066037483624308
+            },
+            "ratio_vs_oracle": {
+              "max": 1.4495570940532696,
+              "mean": 1.1569247513377876,
+              "min": 1.1382531668531004
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 0.9147921317230459,
+              "mean": 0.7301165741323717,
+              "min": 0.718333237937153
+            },
+            "reference_plans": {
+              "always_combined": "combined:infectious,fever,skin",
+              "always_separate": "independent:infectious,fever,skin",
+              "best_fixed_order": "sequential:fever,skin,infectious",
+              "worst_fixed_order": "sequential:infectious,fever,skin"
+            },
+            "relative_prediction_error": {
+              "max": 0.017469625541374535,
+              "mean": -0.009498418432699681,
+              "min": -0.15538098775800252
+            },
+            "sample_fill_cost": {
+              "max": 5359.0,
+              "mean": 267.95,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 11711.0,
+              "mean": 11565.55,
+              "min": 11423.0
+            },
+            "total_cost": {
+              "max": 47947.0,
+              "mean": 38267.6,
+              "min": 37650.0
+            }
+          }
+        },
+        "full-k10": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 15.922487452038308,
+            "break_even_rows_vs_best_fixed_order": 294.15765437818527,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 49.295444714338004,
+            "chosen_cost_per_row": 358.1375,
+            "overhead": 12840.6,
+            "ratio_vs_always_combined@100": 1.30816144148502,
+            "ratio_vs_always_combined@1000": 1.0663024337152704,
+            "ratio_vs_always_combined@10000": 1.0421165329382955,
+            "ratio_vs_always_separate@100": 0.4796751471615285,
+            "ratio_vs_always_separate@1000": 0.3909905617080714,
+            "ratio_vs_always_separate@10000": 0.38212210316272577,
+            "ratio_vs_best_fixed_order@100": 1.156860572681336,
+            "ratio_vs_best_fixed_order@1000": 0.9429747774242707,
+            "ratio_vs_best_fixed_order@10000": 0.9215861978985643,
+            "ratio_vs_oracle@100": 1.30816144148502,
+            "ratio_vs_oracle@1000": 1.0663024337152704,
+            "ratio_vs_oracle@10000": 1.0421165329382955,
+            "ratio_vs_worst_fixed_order@100": 0.8255596130730926,
+            "ratio_vs_worst_fixed_order@1000": 0.6729262892793773,
+            "ratio_vs_worst_fixed_order@10000": 0.6576629569000058
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:infectious,fever,skin": 16,
+              "sequential:skin,fever,infectious": 2,
+              "sequential:skin,infectious,fever": 2
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:infectious,fever,skin",
+            "picked_oracle_plan": 0.8,
+            "plan_regret": {
+              "max": 0.24905523475526792,
+              "mean": 0.039429210629742716,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.5341778274934244,
+              "mean": 1.3239456419868791,
+              "min": 1.2796807449285001
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.5625505781147805,
+              "mean": 0.48546287982085645,
+              "min": 0.46923187779218906
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.3567360906879127,
+              "mean": 1.1708191856268213,
+              "min": 1.1316739298986713
+            },
+            "ratio_vs_oracle": {
+              "max": 1.5341778274934244,
+              "mean": 1.3239456419868791,
+              "min": 1.2796807449285001
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 0.9681949134756644,
+              "mean": 0.8355207677484594,
+              "min": 0.8075859042603935
+            },
+            "reference_plans": {
+              "always_combined": "combined:infectious,fever,skin",
+              "always_separate": "independent:infectious,fever,skin",
+              "best_fixed_order": "sequential:fever,skin,infectious",
+              "worst_fixed_order": "sequential:infectious,fever,skin"
+            },
+            "relative_prediction_error": {
+              "max": 0.019634100977308982,
+              "mean": -0.04054367719584871,
+              "min": -0.22038592508513064
+            },
+            "sample_fill_cost": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 13084.0,
+              "mean": 12840.6,
+              "min": 12648.0
+            },
+            "total_cost": {
+              "max": 50746.0,
+              "mean": 43792.15,
+              "min": 42328.0
+            }
+          }
+        },
+        "full-k20": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 31.57754114094266,
+            "break_even_rows_vs_best_fixed_order": 439.67888785549974,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 94.07513694110746,
+            "chosen_cost_per_row": 347.0541666666667,
+            "overhead": 25654.0,
+            "ratio_vs_always_combined@100": 1.5503703479759352,
+            "ratio_vs_always_combined@1000": 1.0615726940169907,
+            "ratio_vs_always_combined@10000": 1.0126929286210964,
+            "ratio_vs_always_separate@100": 0.5684880330794728,
+            "ratio_vs_always_separate@1000": 0.3892562661434257,
+            "ratio_vs_always_separate@10000": 0.37133308944982096,
+            "ratio_vs_best_fixed_order@100": 1.3710557976632893,
+            "ratio_vs_best_fixed_order@1000": 0.9387920755019651,
+            "ratio_vs_best_fixed_order@10000": 0.8955657032858328,
+            "ratio_vs_oracle@100": 1.5503703479759352,
+            "ratio_vs_oracle@1000": 1.0615726940169907,
+            "ratio_vs_oracle@10000": 1.0126929286210964,
+            "ratio_vs_worst_fixed_order@100": 0.9784137523133574,
+            "ratio_vs_worst_fixed_order@1000": 0.6699414267452731,
+            "ratio_vs_worst_fixed_order@10000": 0.6390941941884647
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:infectious,fever,skin": 19,
+              "sequential:skin,fever,infectious": 1
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:infectious,fever,skin",
+            "picked_oracle_plan": 0.95,
+            "plan_regret": {
+              "max": 0.14523687154215925,
+              "mean": 0.007261843577107963,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.7171750763370317,
+              "mean": 1.574752849411978,
+              "min": 1.5615382289808628
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.6296518008580265,
+              "mean": 0.5774285809305264,
+              "min": 0.5725830589643819
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.5185680293024624,
+              "mean": 1.3926182391786754,
+              "min": 1.3809320108012726
+            },
+            "ratio_vs_oracle": {
+              "max": 1.7171750763370317,
+              "mean": 1.574752849411978,
+              "min": 1.5615382289808628
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.0836815293915631,
+              "mean": 0.9938011562017057,
+              "min": 0.9854616221166504
+            },
+            "reference_plans": {
+              "always_combined": "combined:infectious,fever,skin",
+              "always_separate": "independent:infectious,fever,skin",
+              "best_fixed_order": "sequential:fever,skin,infectious",
+              "worst_fixed_order": "sequential:infectious,fever,skin"
+            },
+            "relative_prediction_error": {
+              "max": 0.017469625541374535,
+              "mean": -0.009241885598951826,
+              "min": -0.1502503310830454
+            },
+            "sample_fill_cost": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 26064.0,
+              "mean": 25654.0,
+              "min": 25392.0
+            },
+            "total_cost": {
+              "max": 56799.0,
+              "mean": 52088.1,
+              "min": 51651.0
+            }
+          }
+        }
+      }
+    },
+    "infectious AND respiratory": {
+      "baselines": {
+        "combined:infectious,respiratory": {
+          "per_row": {
+            "calls": 1.0,
+            "input_tokens": 327.5520833333333,
+            "latency": 0.08877221573069012,
+            "usd": 1.3757187499999998e-05
+          },
+          "quality": {
+            "f1": 0.6153846153846153,
+            "fn": 0,
+            "fp": 10,
+            "gold_selectivity": 0.08333333333333333,
+            "n": 96,
+            "precision": 0.4444444444444444,
+            "predicted_selectivity": 0.1875,
+            "recall": 1.0,
+            "tn": 78,
+            "tp": 8
+          },
+          "strategy": "combined",
+          "totals": {
+            "calls": 96.0,
+            "input_tokens": 31445.0,
+            "latency": 8.522132710146252,
+            "usd": 0.0013206899999999998
+          }
+        },
+        "independent:infectious,respiratory": {
+          "per_row": {
+            "calls": 2.0,
+            "input_tokens": 625.1041666666666,
+            "latency": 0.19776963366469621,
+            "usd": 2.625437499999996e-05
+          },
+          "quality": {
+            "f1": 0.6399999999999999,
+            "fn": 0,
+            "fp": 9,
+            "gold_selectivity": 0.08333333333333333,
+            "n": 96,
+            "precision": 0.47058823529411764,
+            "predicted_selectivity": 0.17708333333333334,
+            "recall": 1.0,
+            "tn": 79,
+            "tp": 8
+          },
+          "strategy": "independent",
+          "totals": {
+            "calls": 192.0,
+            "input_tokens": 60010.0,
+            "latency": 18.985884831810836,
+            "usd": 0.0025204199999999963
+          }
+        },
+        "sequential:infectious,respiratory": {
+          "per_row": {
+            "calls": 1.53125,
+            "input_tokens": 479.6979166666667,
+            "latency": 0.15024019577200912,
+            "usd": 2.014731249999999e-05
+          },
+          "quality": {
+            "f1": 0.6399999999999999,
+            "fn": 0,
+            "fp": 9,
+            "gold_selectivity": 0.08333333333333333,
+            "n": 96,
+            "precision": 0.47058823529411764,
+            "predicted_selectivity": 0.17708333333333334,
+            "recall": 1.0,
+            "tn": 79,
+            "tp": 8
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 147.0,
+            "input_tokens": 46051.0,
+            "latency": 14.423058794112876,
+            "usd": 0.0019341419999999992
+          }
+        },
+        "sequential:respiratory,infectious": {
+          "per_row": {
+            "calls": 1.1770833333333333,
+            "input_tokens": 368.6041666666667,
+            "latency": 0.12044191055853541,
+            "usd": 1.5481374999999995e-05
+          },
+          "quality": {
+            "f1": 0.6399999999999999,
+            "fn": 0,
+            "fp": 9,
+            "gold_selectivity": 0.08333333333333333,
+            "n": 96,
+            "precision": 0.47058823529411764,
+            "predicted_selectivity": 0.17708333333333334,
+            "recall": 1.0,
+            "tn": 79,
+            "tp": 8
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 113.0,
+            "input_tokens": 35386.0,
+            "latency": 11.562423413619399,
+            "usd": 0.0014862119999999996
+          }
+        }
+      },
+      "gold_positives": 8,
+      "optimizer": {
+        "cheap-g5-k10": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 10.793938229586558,
+            "break_even_rows_vs_best_fixed_order": 81.78578773754978,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 21.250812862838714,
+            "chosen_cost_per_row": 329.60468749999995,
+            "overhead": 6485.65,
+            "ratio_vs_always_combined@100": 1.1036434727301636,
+            "ratio_vs_always_combined@1000": 1.0160041946255367,
+            "ratio_vs_always_combined@10000": 1.007240266815074,
+            "ratio_vs_always_separate@100": 0.5783047658723546,
+            "ratio_vs_always_separate@1000": 0.5323821346442259,
+            "ratio_vs_always_separate@10000": 0.5277898715214131,
+            "ratio_vs_best_fixed_order@100": 0.9807287910473066,
+            "ratio_vs_best_fixed_order@1000": 0.9028500508675746,
+            "ratio_vs_best_fixed_order@10000": 0.8950621768496013,
+            "ratio_vs_oracle@100": 1.1036434727301636,
+            "ratio_vs_oracle@1000": 1.0160041946255367,
+            "ratio_vs_oracle@10000": 1.007240266815074,
+            "ratio_vs_worst_fixed_order@100": 0.7536007687129485,
+            "ratio_vs_worst_fixed_order@1000": 0.6937580486851533,
+            "ratio_vs_worst_fixed_order@10000": 0.6877737766823737
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 0.9901041666666667,
+              "min": 0.9895833333333334
+            },
+            "chosen_counts": {
+              "combined:infectious,respiratory": 19,
+              "sequential:respiratory,infectious": 1
+            },
+            "f1": {
+              "max": 0.6399999999999999,
+              "mean": 0.6166153846153846,
+              "min": 0.6153846153846153
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:infectious,respiratory",
+            "picked_oracle_plan": 0.95,
+            "plan_regret": {
+              "max": 0.12532994116711715,
+              "mean": 0.006266497058355858,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.2782954364763874,
+              "mean": 1.108603911591668,
+              "min": 1.0978851963746223
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.669821696383936,
+              "mean": 0.5809040159973338,
+              "min": 0.5752874520913182
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.1359294636296842,
+              "mean": 0.9851367772565421,
+              "min": 0.9756118238851523
+            },
+            "ratio_vs_oracle": {
+              "max": 1.2782954364763874,
+              "mean": 1.108603911591668,
+              "min": 1.0978851963746223
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 0.872858352695924,
+              "mean": 0.7569879047143384,
+              "min": 0.7496688454105231
+            },
+            "reference_plans": {
+              "always_combined": "combined:infectious,respiratory",
+              "always_separate": "independent:infectious,respiratory",
+              "best_fixed_order": "sequential:respiratory,infectious",
+              "worst_fixed_order": "sequential:infectious,respiratory"
+            },
+            "relative_prediction_error": {
+              "max": 0.020655306129709484,
+              "mean": -0.008765961884429074,
+              "min": -0.17653620898019895
+            },
+            "sample_fill_cost": {
+              "max": 1570.0,
+              "mean": 78.5,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 6558.0,
+              "mean": 6407.15,
+              "min": 6319.0
+            },
+            "total_cost": {
+              "max": 40196.0,
+              "mean": 34860.05,
+              "min": 34523.0
+            }
+          }
+        },
+        "cheap-g5-k20": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 12.118221285084967,
+            "break_even_rows_vs_best_fixed_order": 96.24776565451515,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 24.020799470865967,
+            "chosen_cost_per_row": 331.65729166666665,
+            "overhead": 10189.2,
+            "ratio_vs_always_combined@100": 1.1210975353792336,
+            "ratio_vs_always_combined@1000": 1.023389448242964,
+            "ratio_vs_always_combined@10000": 1.013618639529337,
+            "ratio_vs_always_separate@100": 0.5874506248958508,
+            "ratio_vs_always_separate@1000": 0.5362519780036661,
+            "ratio_vs_always_separate@10000": 0.5311321133144477,
+            "ratio_vs_best_fixed_order@100": 0.9962389645622561,
+            "ratio_vs_best_fixed_order@1000": 0.9094127960210252,
+            "ratio_vs_best_fixed_order@10000": 0.900730179166902,
+            "ratio_vs_oracle@100": 1.1210975353792336,
+            "ratio_vs_oracle@1000": 1.023389448242964,
+            "ratio_vs_oracle@10000": 1.013618639529337,
+            "ratio_vs_worst_fixed_order@100": 0.765518924670474,
+            "ratio_vs_worst_fixed_order@1000": 0.698800920718334,
+            "ratio_vs_worst_fixed_order@10000": 0.6921291203231199
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 0.9906250000000001,
+              "min": 0.9895833333333334
+            },
+            "chosen_counts": {
+              "combined:infectious,respiratory": 18,
+              "sequential:respiratory,infectious": 2
+            },
+            "f1": {
+              "max": 0.6399999999999999,
+              "mean": 0.6178461538461537,
+              "min": 0.6153846153846153
+            },
+            "guard_rejected_combined": 0.05,
+            "n_seeds": 20,
+            "oracle_plan": "combined:infectious,respiratory",
+            "picked_oracle_plan": 0.9,
+            "plan_regret": {
+              "max": 0.12532994116711715,
+              "mean": 0.012532994116711715,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.382827158530768,
+              "mean": 1.1273954523771665,
+              "min": 1.0967403402766736
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.7245959006832194,
+              "mean": 0.5907507082152974,
+              "min": 0.5746875520746543
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.2288193070705928,
+              "mean": 1.001835471655457,
+              "min": 0.9745944723902108
+            },
+            "ratio_vs_oracle": {
+              "max": 1.382827158530768,
+              "mean": 1.1273954523771665,
+              "min": 1.0967403402766736
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 0.9442357386375975,
+              "mean": 0.7698193307420034,
+              "min": 0.7488871034288072
+            },
+            "reference_plans": {
+              "always_combined": "combined:infectious,respiratory",
+              "always_separate": "independent:infectious,respiratory",
+              "best_fixed_order": "sequential:respiratory,infectious",
+              "worst_fixed_order": "sequential:infectious,respiratory"
+            },
+            "relative_prediction_error": {
+              "max": 0.01837977337795891,
+              "mean": -0.00784919512532362,
+              "min": -0.15146986448549546
+            },
+            "sample_fill_cost": {
+              "max": 5621.0,
+              "mean": 531.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 9770.0,
+              "mean": 9658.2,
+              "min": 9552.0
+            },
+            "total_cost": {
+              "max": 43483.0,
+              "mean": 35450.95,
+              "min": 34487.0
+            }
+          }
+        },
+        "full-k10": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 21.158436542673474,
+            "break_even_rows_vs_best_fixed_order": 168.0487749866079,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 41.940359839289606,
+            "chosen_cost_per_row": 331.65729166666665,
+            "overhead": 9525.45,
+            "ratio_vs_always_combined@100": 1.202086881857211,
+            "ratio_vs_always_combined@1000": 1.0314883828907617,
+            "ratio_vs_always_combined@10000": 1.014428532994117,
+            "ratio_vs_always_separate@100": 0.6298887185469089,
+            "ratio_vs_always_separate@1000": 0.5404957873687719,
+            "ratio_vs_always_separate@10000": 0.5315564942509583,
+            "ratio_vs_best_fixed_order@100": 1.0682083874978803,
+            "ratio_vs_best_fixed_order@1000": 0.9166097383145877,
+            "ratio_vs_best_fixed_order@10000": 0.9014498733962584,
+            "ratio_vs_oracle@100": 1.202086881857211,
+            "ratio_vs_oracle@1000": 1.0314883828907617,
+            "ratio_vs_oracle@10000": 1.014428532994117,
+            "ratio_vs_worst_fixed_order@100": 0.8208208725109116,
+            "ratio_vs_worst_fixed_order@1000": 0.7043311155023778,
+            "ratio_vs_worst_fixed_order@10000": 0.6926821398015244
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 0.9906250000000001,
+              "min": 0.9895833333333334
+            },
+            "chosen_counts": {
+              "combined:infectious,respiratory": 18,
+              "sequential:respiratory,infectious": 2
+            },
+            "f1": {
+              "max": 0.6399999999999999,
+              "mean": 0.6178461538461537,
+              "min": 0.6153846153846153
+            },
+            "guard_rejected_combined": 0.05,
+            "n_seeds": 20,
+            "oracle_plan": "combined:infectious,respiratory",
+            "picked_oracle_plan": 0.9,
+            "plan_regret": {
+              "max": 0.12532994116711715,
+              "mean": 0.012532994116711715,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.3282238829702655,
+              "mean": 1.2107823183335984,
+              "min": 1.195706789632692
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.6959840026662223,
+              "mean": 0.6344450924845859,
+              "min": 0.6265455757373771
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.180297292714633,
+              "mean": 1.0759353981800712,
+              "min": 1.062538857175154
+            },
+            "ratio_vs_oracle": {
+              "max": 1.3282238829702655,
+              "mean": 1.2107823183335984,
+              "min": 1.195706789632692
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 0.9069509891207574,
+              "mean": 0.8267583765824846,
+              "min": 0.8164643547371393
+            },
+            "reference_plans": {
+              "always_combined": "combined:infectious,respiratory",
+              "always_separate": "independent:infectious,respiratory",
+              "best_fixed_order": "sequential:respiratory,infectious",
+              "worst_fixed_order": "sequential:infectious,respiratory"
+            },
+            "relative_prediction_error": {
+              "max": 0.020655306129709484,
+              "mean": -0.0074529866507858315,
+              "min": -0.16987388057388988
+            },
+            "sample_fill_cost": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 9708.0,
+              "mean": 9525.45,
+              "min": 9381.0
+            },
+            "total_cost": {
+              "max": 41766.0,
+              "mean": 38073.05,
+              "min": 37599.0
+            }
+          }
+        },
+        "full-k20": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 41.940416593733595,
+            "break_even_rows_vs_best_fixed_order": 303.99086526262346,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 82.02300424483087,
+            "chosen_cost_per_row": 327.5520833333333,
+            "overhead": 19030.5,
+            "ratio_vs_always_combined@100": 1.3809915725870567,
+            "ratio_vs_always_combined@1000": 1.0380991572587057,
+            "ratio_vs_always_combined@10000": 1.0038099157258706,
+            "ratio_vs_always_separate@100": 0.7236340609898351,
+            "ratio_vs_always_separate@1000": 0.5439598066988834,
+            "ratio_vs_always_separate@10000": 0.5259923812697884,
+            "ratio_vs_best_fixed_order@100": 1.2271881535070364,
+            "ratio_vs_best_fixed_order@1000": 0.922484259311592,
+            "ratio_vs_best_fixed_order@10000": 0.8920138698920476,
+            "ratio_vs_oracle@100": 1.3809915725870567,
+            "ratio_vs_oracle@1000": 1.0380991572587057,
+            "ratio_vs_oracle@10000": 1.0038099157258706,
+            "ratio_vs_worst_fixed_order@100": 0.9429823456602461,
+            "ratio_vs_worst_fixed_order@1000": 0.708845149942455,
+            "ratio_vs_worst_fixed_order@10000": 0.6854314303706759
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 0.9916666666666667,
+              "min": 0.9895833333333334
+            },
+            "chosen_counts": {
+              "combined:infectious,respiratory": 20
+            },
+            "f1": {
+              "max": 0.6399999999999999,
+              "mean": 0.6203076923076922,
+              "min": 0.6153846153846153
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:infectious,respiratory",
+            "picked_oracle_plan": 1.0,
+            "plan_regret": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.4036253776435046,
+              "mean": 1.3971060581968517,
+              "min": 1.392940054062649
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.7354940843192801,
+              "mean": 0.7320779870021663,
+              "min": 0.7298950174970839
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.24730119256203,
+              "mean": 1.2415079409936134,
+              "min": 1.2378059119425762
+            },
+            "ratio_vs_oracle": {
+              "max": 1.4036253776435046,
+              "mean": 1.3971060581968517,
+              "min": 1.392940054062649
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 0.95843738463877,
+              "mean": 0.9539857983539989,
+              "min": 0.9511411261427548
+            },
+            "reference_plans": {
+              "always_combined": "combined:infectious,respiratory",
+              "always_separate": "independent:infectious,respiratory",
+              "best_fixed_order": "sequential:respiratory,infectious",
+              "worst_fixed_order": "sequential:infectious,respiratory"
+            },
+            "relative_prediction_error": {
+              "max": 0.01837977337795891,
+              "mean": -0.0014423895766667765,
+              "min": -0.01404253614771499
+            },
+            "sample_fill_cost": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 19338.0,
+              "mean": 19030.5,
+              "min": 18834.0
+            },
+            "total_cost": {
+              "max": 44137.0,
+              "mean": 43932.0,
+              "min": 43801.0
+            }
+          }
+        }
+      }
+    },
+    "skin AND fever": {
+      "baselines": {
+        "combined:skin,fever": {
+          "per_row": {
+            "calls": 1.0,
+            "input_tokens": 329.5520833333333,
+            "latency": 0.09009449389426057,
+            "usd": 1.3841187500000001e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 1,
+            "fp": 1,
+            "gold_selectivity": 0.03125,
+            "n": 96,
+            "precision": 0.6666666666666666,
+            "predicted_selectivity": 0.03125,
+            "recall": 0.6666666666666666,
+            "tn": 92,
+            "tp": 2
+          },
+          "strategy": "combined",
+          "totals": {
+            "calls": 96.0,
+            "input_tokens": 31637.0,
+            "latency": 8.649071413849015,
+            "usd": 0.0013287540000000001
+          }
+        },
+        "independent:skin,fever": {
+          "per_row": {
+            "calls": 2.0,
+            "input_tokens": 627.1041666666666,
+            "latency": 0.19207621531374267,
+            "usd": 2.6338374999999966e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 1,
+            "fp": 1,
+            "gold_selectivity": 0.03125,
+            "n": 96,
+            "precision": 0.6666666666666666,
+            "predicted_selectivity": 0.03125,
+            "recall": 0.6666666666666666,
+            "tn": 92,
+            "tp": 2
+          },
+          "strategy": "independent",
+          "totals": {
+            "calls": 192.0,
+            "input_tokens": 60202.0,
+            "latency": 18.439316670119297,
+            "usd": 0.0025284839999999966
+          }
+        },
+        "sequential:fever,skin": {
+          "per_row": {
+            "calls": 1.2083333333333333,
+            "input_tokens": 379.7604166666667,
+            "latency": 0.11316728083814571,
+            "usd": 1.5949937499999997e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 1,
+            "fp": 1,
+            "gold_selectivity": 0.03125,
+            "n": 96,
+            "precision": 0.6666666666666666,
+            "predicted_selectivity": 0.03125,
+            "recall": 0.6666666666666666,
+            "tn": 92,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 116.0,
+            "input_tokens": 36457.0,
+            "latency": 10.864058960461989,
+            "usd": 0.0015311939999999996
+          }
+        },
+        "sequential:skin,fever": {
+          "per_row": {
+            "calls": 1.2291666666666667,
+            "input_tokens": 384.7395833333333,
+            "latency": 0.12547845097772856,
+            "usd": 1.6159062499999997e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 1,
+            "fp": 1,
+            "gold_selectivity": 0.03125,
+            "n": 96,
+            "precision": 0.6666666666666666,
+            "predicted_selectivity": 0.03125,
+            "recall": 0.6666666666666666,
+            "tn": 92,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 118.0,
+            "input_tokens": 36935.0,
+            "latency": 12.04593129386194,
+            "usd": 0.0015512699999999998
+          }
+        }
+      },
+      "gold_positives": 3,
+      "optimizer": {
+        "cheap-g5-k10": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 10.83044229525691,
+            "break_even_rows_vs_best_fixed_order": 67.28778731531682,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 60.89737934871152,
+            "chosen_cost_per_row": 332.3114583333333,
+            "overhead": 6515.85,
+            "ratio_vs_always_combined@100": 1.1052541644277272,
+            "ratio_vs_always_combined@1000": 1.0180612131365172,
+            "ratio_vs_always_combined@10000": 1.0093419180073964,
+            "ratio_vs_always_separate@100": 0.5808266502773994,
+            "ratio_vs_always_separate@1000": 0.5350055247333975,
+            "ratio_vs_always_separate@10000": 0.5304234121789974,
+            "ratio_vs_best_fixed_order@100": 0.9591279041062072,
+            "ratio_vs_best_fixed_order@1000": 0.8834627808102694,
+            "ratio_vs_best_fixed_order@10000": 0.8758962684806757,
+            "ratio_vs_oracle@100": 1.1052541644277272,
+            "ratio_vs_oracle@1000": 1.0180612131365172,
+            "ratio_vs_oracle@10000": 1.0093419180073964,
+            "ratio_vs_worst_fixed_order@100": 0.946715202382564,
+            "ratio_vs_worst_fixed_order@1000": 0.8720293109516717,
+            "ratio_vs_worst_fixed_order@10000": 0.8645607218085826
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:skin,fever": 19,
+              "sequential:skin,fever": 1
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:skin,fever",
+            "picked_oracle_plan": 0.95,
+            "plan_regret": {
+              "max": 0.16746214874988152,
+              "mean": 0.008373107437494077,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.3236716502828967,
+              "mean": 1.1104434680911592,
+              "min": 1.097607232038436
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.6956081193315836,
+              "mean": 0.5835537025347995,
+              "min": 0.5768080794657985
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.1486682941547577,
+              "mean": 0.963631127081219,
+              "min": 0.9524919768494391
+            },
+            "ratio_vs_oracle": {
+              "max": 1.3236716502828967,
+              "mean": 1.1104434680911592,
+              "min": 1.097607232038436
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.1338026262352783,
+              "mean": 0.9511601462027887,
+              "min": 0.9401651550020306
+            },
+            "reference_plans": {
+              "always_combined": "combined:skin,fever",
+              "always_separate": "independent:skin,fever",
+              "best_fixed_order": "sequential:fever,skin",
+              "worst_fixed_order": "sequential:skin,fever"
+            },
+            "relative_prediction_error": {
+              "max": 0.020529684240302815,
+              "mean": -0.010241174216525853,
+              "min": -0.1880593478840288
+            },
+            "sample_fill_cost": {
+              "max": 1574.0,
+              "mean": 78.7,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 6588.0,
+              "mean": 6437.15,
+              "min": 6349.0
+            },
+            "total_cost": {
+              "max": 41877.0,
+              "mean": 35131.1,
+              "min": 34725.0
+            }
+          }
+        },
+        "cheap-g5-k20": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 10.476009102047966,
+            "break_even_rows_vs_best_fixed_order": 62.08448132780081,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 56.483050207625546,
+            "chosen_cost_per_row": 329.5520833333333,
+            "overhead": 9708.2,
+            "ratio_vs_always_combined@100": 1.0945877295571642,
+            "ratio_vs_always_combined@1000": 1.0094587729557163,
+            "ratio_vs_always_combined@10000": 1.0009458772955717,
+            "ratio_vs_always_separate@100": 0.5752212883292914,
+            "ratio_vs_always_separate@1000": 0.5304848211022889,
+            "ratio_vs_always_separate@10000": 0.5260111743795888,
+            "ratio_vs_best_fixed_order@100": 0.9498716844501741,
+            "ratio_vs_best_fixed_order@1000": 0.8759976739720766,
+            "ratio_vs_best_fixed_order@10000": 0.8686102729242668,
+            "ratio_vs_oracle@100": 1.0945877295571642,
+            "ratio_vs_oracle@1000": 1.0094587729557163,
+            "ratio_vs_oracle@10000": 1.0009458772955717,
+            "ratio_vs_worst_fixed_order@100": 0.9375787735210507,
+            "ratio_vs_worst_fixed_order@1000": 0.8646608149451739,
+            "ratio_vs_worst_fixed_order@10000": 0.8573690190875863
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:skin,fever": 20
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:skin,fever",
+            "picked_oracle_plan": 1.0,
+            "plan_regret": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.1008945222366218,
+              "mean": 1.0987672661756804,
+              "min": 1.0964693238929102
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.5785355968240258,
+              "mean": 0.5774176937643267,
+              "min": 0.5762100926879505
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 0.9553446526044381,
+              "mean": 0.953498642236059,
+              "min": 0.9515045121650163
+            },
+            "ratio_vs_oracle": {
+              "max": 1.1008945222366218,
+              "mean": 1.0987672661756804,
+              "min": 1.0964693238929102
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 0.9429809124136997,
+              "mean": 0.9411587924732638,
+              "min": 0.9391904697441451
+            },
+            "reference_plans": {
+              "always_combined": "combined:skin,fever",
+              "always_separate": "independent:skin,fever",
+              "best_fixed_order": "sequential:fever,skin",
+              "worst_fixed_order": "sequential:skin,fever"
+            },
+            "relative_prediction_error": {
+              "max": 0.018267804897599414,
+              "mean": -0.0014337069958897746,
+              "min": -0.013957562004856887
+            },
+            "sample_fill_cost": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 9820.0,
+              "mean": 9708.2,
+              "min": 9602.0
+            },
+            "total_cost": {
+              "max": 34829.0,
+              "mean": 34761.7,
+              "min": 34689.0
+            }
+          }
+        },
+        "full-k10": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 21.17533860304381,
+            "break_even_rows_vs_best_fixed_order": 131.5589558955894,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 119.06463213526452,
+            "chosen_cost_per_row": 332.3114583333333,
+            "overhead": 9565.45,
+            "ratio_vs_always_combined@100": 1.1977918892436072,
+            "ratio_vs_always_combined@1000": 1.0273149856181052,
+            "ratio_vs_always_combined@10000": 1.0102672952555551,
+            "ratio_vs_always_separate@100": 0.6294565296833992,
+            "ratio_vs_always_separate@1000": 0.5398685126739975,
+            "ratio_vs_always_separate@10000": 0.5309097109730574,
+            "ratio_vs_best_fixed_order@100": 1.0394311654826232,
+            "ratio_vs_best_fixed_order@1000": 0.8914931069479111,
+            "ratio_vs_best_fixed_order@10000": 0.8766993010944398,
+            "ratio_vs_oracle@100": 1.1977918892436072,
+            "ratio_vs_oracle@1000": 1.0273149856181052,
+            "ratio_vs_oracle@10000": 1.0102672952555551,
+            "ratio_vs_worst_fixed_order@100": 1.0259792067144986,
+            "ratio_vs_worst_fixed_order@1000": 0.8799557113848653,
+            "ratio_vs_worst_fixed_order@10000": 0.865353361851902
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:skin,fever": 19,
+              "sequential:skin,fever": 1
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:skin,fever",
+            "picked_oracle_plan": 0.95,
+            "plan_regret": {
+              "max": 0.16746214874988152,
+              "mean": 0.008373107437494077,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.3737396086860323,
+              "mean": 1.2068369314410343,
+              "min": 1.1951512469576762
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.7219195375568918,
+              "mean": 0.6342098269160493,
+              "min": 0.6280688349224278
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.1921167402693584,
+              "mean": 1.0472803576816523,
+              "min": 1.037139643964122
+            },
+            "ratio_vs_oracle": {
+              "max": 1.3737396086860323,
+              "mean": 1.2068369314410343,
+              "min": 1.1951512469576762
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.176688777582239,
+              "mean": 1.0337268173818872,
+              "min": 1.0237173412752132
+            },
+            "reference_plans": {
+              "always_combined": "combined:skin,fever",
+              "always_separate": "independent:skin,fever",
+              "best_fixed_order": "sequential:fever,skin",
+              "worst_fixed_order": "sequential:skin,fever"
+            },
+            "relative_prediction_error": {
+              "max": 0.020529684240302815,
+              "mean": -0.010495860744793098,
+              "min": -0.19315307844937368
+            },
+            "sample_fill_cost": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 9748.0,
+              "mean": 9565.45,
+              "min": 9421.0
+            },
+            "total_cost": {
+              "max": 43461.0,
+              "mean": 38180.7,
+              "min": 37811.0
+            }
+          }
+        },
+        "full-k20": {
+          "projection": {
+            "break_even_rows_vs_always_combined": Infinity,
+            "break_even_rows_vs_always_separate": 42.074846840539124,
+            "break_even_rows_vs_best_fixed_order": 249.3502074688795,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 226.85315213288035,
+            "chosen_cost_per_row": 329.5520833333333,
+            "overhead": 19110.5,
+            "ratio_vs_always_combined@100": 1.3798931630685591,
+            "ratio_vs_always_combined@1000": 1.0379893163068559,
+            "ratio_vs_always_combined@10000": 1.0037989316306857,
+            "ratio_vs_always_separate@100": 0.7251533171655427,
+            "ratio_vs_always_separate@1000": 0.545478023985914,
+            "ratio_vs_always_separate@10000": 0.5275104946679513,
+            "ratio_vs_best_fixed_order@100": 1.1974567298461198,
+            "ratio_vs_best_fixed_order@1000": 0.9007561785116711,
+            "ratio_vs_best_fixed_order@10000": 0.8710861233782263,
+            "ratio_vs_oracle@100": 1.3798931630685591,
+            "ratio_vs_oracle@1000": 1.0379893163068559,
+            "ratio_vs_oracle@10000": 1.0037989316306857,
+            "ratio_vs_worst_fixed_order@100": 1.1819596588601597,
+            "ratio_vs_worst_fixed_order@1000": 0.8890989034790848,
+            "ratio_vs_worst_fixed_order@10000": 0.8598128279409775
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:skin,fever": 20
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "combined:skin,fever",
+            "picked_oracle_plan": 1.0,
+            "plan_regret": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.402440180800961,
+              "mean": 1.3959604260833833,
+              "min": 1.3918197047760534
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.7370020929537224,
+              "mean": 0.7335968904687552,
+              "min": 0.7314208830271419
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.2170227939764655,
+              "mean": 1.2113997311901692,
+              "min": 1.2078064569218532
+            },
+            "ratio_vs_oracle": {
+              "max": 1.402440180800961,
+              "mean": 1.3959604260833833,
+              "min": 1.3918197047760534
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.2012725057533504,
+              "mean": 1.1957222147015028,
+              "min": 1.1921754433464193
+            },
+            "reference_plans": {
+              "always_combined": "combined:skin,fever",
+              "always_separate": "independent:skin,fever",
+              "best_fixed_order": "sequential:fever,skin",
+              "worst_fixed_order": "sequential:skin,fever"
+            },
+            "relative_prediction_error": {
+              "max": 0.018267804897599414,
+              "mean": -0.0014337069958897746,
+              "min": -0.013957562004856887
+            },
+            "sample_fill_cost": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 19418.0,
+              "mean": 19110.5,
+              "min": 18914.0
+            },
+            "total_cost": {
+              "max": 44369.0,
+              "mean": 44164.0,
+              "min": 44033.0
+            }
+          }
+        }
+      }
+    },
+    "skin_detailed AND fever": {
+      "baselines": {
+        "combined:skin_detailed,fever": {
+          "per_row": {
+            "calls": 1.0,
+            "input_tokens": 448.5520833333333,
+            "latency": 0.0625733247319052,
+            "usd": 1.88391875e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 1,
+            "fp": 1,
+            "gold_selectivity": 0.03125,
+            "n": 96,
+            "precision": 0.6666666666666666,
+            "predicted_selectivity": 0.03125,
+            "recall": 0.6666666666666666,
+            "tn": 92,
+            "tp": 2
+          },
+          "strategy": "combined",
+          "totals": {
+            "calls": 96.0,
+            "input_tokens": 43061.0,
+            "latency": 6.0070391742629,
+            "usd": 0.0018085619999999999
+          }
+        },
+        "independent:skin_detailed,fever": {
+          "per_row": {
+            "calls": 2.0,
+            "input_tokens": 746.1041666666666,
+            "latency": 0.18941267500910422,
+            "usd": 3.1336374999999965e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 1,
+            "fp": 1,
+            "gold_selectivity": 0.03125,
+            "n": 96,
+            "precision": 0.6666666666666666,
+            "predicted_selectivity": 0.03125,
+            "recall": 0.6666666666666666,
+            "tn": 92,
+            "tp": 2
+          },
+          "strategy": "independent",
+          "totals": {
+            "calls": 192.0,
+            "input_tokens": 71626.0,
+            "latency": 18.183616800874006,
+            "usd": 0.0030082919999999966
+          }
+        },
+        "sequential:fever,skin_detailed": {
+          "per_row": {
+            "calls": 1.2083333333333333,
+            "input_tokens": 404.5520833333333,
+            "latency": 0.11912292540121901,
+            "usd": 1.69911875e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 1,
+            "fp": 1,
+            "gold_selectivity": 0.03125,
+            "n": 96,
+            "precision": 0.6666666666666666,
+            "predicted_selectivity": 0.03125,
+            "recall": 0.6666666666666666,
+            "tn": 92,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 116.0,
+            "input_tokens": 38837.0,
+            "latency": 11.435800838517025,
+            "usd": 0.0016311540000000001
+          }
+        },
+        "sequential:skin_detailed,fever": {
+          "per_row": {
+            "calls": 1.21875,
+            "input_tokens": 500.5520833333333,
+            "latency": 0.1221848746414859,
+            "usd": 2.1023187499999998e-05
+          },
+          "quality": {
+            "f1": 0.6666666666666666,
+            "fn": 1,
+            "fp": 1,
+            "gold_selectivity": 0.03125,
+            "n": 96,
+            "precision": 0.6666666666666666,
+            "predicted_selectivity": 0.03125,
+            "recall": 0.6666666666666666,
+            "tn": 92,
+            "tp": 2
+          },
+          "strategy": "sequential",
+          "totals": {
+            "calls": 117.0,
+            "input_tokens": 48053.0,
+            "latency": 11.729747965582646,
+            "usd": 0.0020182259999999997
+          }
+        }
+      },
+      "gold_positives": 3,
+      "optimizer": {
+        "cheap-g5-k10": {
+          "projection": {
+            "break_even_rows_vs_always_combined": 176.203869047619,
+            "break_even_rows_vs_always_separate": 16.5282312558293,
+            "break_even_rows_vs_best_fixed_order": Infinity,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 65.5444343800322,
+            "chosen_cost_per_row": 417.7520833333333,
+            "overhead": 9604.6,
+            "ratio_vs_always_combined@100": 1.052325677527229,
+            "ratio_vs_always_combined@1000": 0.9434337242516428,
+            "ratio_vs_always_combined@10000": 0.9325445289240845,
+            "ratio_vs_always_separate@100": 0.6326500991260158,
+            "ratio_vs_always_separate@1000": 0.5671850947979783,
+            "ratio_vs_always_separate@10000": 0.5606385943651746,
+            "ratio_vs_best_fixed_order@100": 1.1667789994077813,
+            "ratio_vs_best_fixed_order@1000": 1.0460437108942502,
+            "ratio_vs_best_fixed_order@10000": 1.0339701820428973,
+            "ratio_vs_oracle@100": 1.1667789994077813,
+            "ratio_vs_oracle@1000": 1.0460437108942502,
+            "ratio_vs_oracle@10000": 1.0339701820428973,
+            "ratio_vs_worst_fixed_order@100": 0.9430045158470856,
+            "ratio_vs_worst_fixed_order@1000": 0.8454248350779346,
+            "ratio_vs_worst_fixed_order@10000": 0.8356668670010197
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:skin_detailed,fever": 6,
+              "sequential:fever,skin_detailed": 14
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "sequential:fever,skin_detailed",
+            "picked_oracle_plan": 0.7,
+            "plan_regret": {
+              "max": 0.10876226279063772,
+              "mean": 0.03262867883719132,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.088873923039409,
+              "mean": 1.05840435661039,
+              "min": 1.0353916537005643
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.654622623069835,
+              "mean": 0.6363045542121576,
+              "min": 0.6224694943177058
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.207302314802894,
+              "mean": 1.173518809382805,
+              "min": 1.1480031928315781
+            },
+            "ratio_vs_oracle": {
+              "max": 1.207302314802894,
+              "mean": 1.173518809382805,
+              "min": 1.1480031928315781
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 0.9757559361538302,
+              "mean": 0.9484517095706824,
+              "min": 0.9278296880527751
+            },
+            "reference_plans": {
+              "always_combined": "combined:skin_detailed,fever",
+              "always_separate": "independent:skin_detailed,fever",
+              "best_fixed_order": "sequential:fever,skin_detailed",
+              "worst_fixed_order": "sequential:skin_detailed,fever"
+            },
+            "relative_prediction_error": {
+              "max": 0.10827090427544465,
+              "mean": -0.012101338809068973,
+              "min": -0.13004821600771452
+            },
+            "sample_fill_cost": {
+              "max": 2472.0,
+              "mean": 1382.45,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 8373.0,
+              "mean": 8222.15,
+              "min": 8134.0
+            },
+            "total_cost": {
+              "max": 46888.0,
+              "mean": 45575.95,
+              "min": 44585.0
+            }
+          }
+        },
+        "cheap-g5-k20": {
+          "projection": {
+            "break_even_rows_vs_always_combined": 243.84708931419448,
+            "break_even_rows_vs_always_separate": 30.036085923543023,
+            "break_even_rows_vs_best_fixed_order": Infinity,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 108.66533404406536,
+            "chosen_cost_per_row": 406.7520833333333,
+            "overhead": 18327.85,
+            "ratio_vs_always_combined@100": 1.1340492789298902,
+            "ratio_vs_always_combined@1000": 0.929535068855809,
+            "ratio_vs_always_combined@10000": 0.9090836478484011,
+            "ratio_vs_always_separate@100": 0.6817816993829057,
+            "ratio_vs_always_separate@1000": 0.5588293301315165,
+            "ratio_vs_always_separate@10000": 0.5465340932063776,
+            "ratio_vs_best_fixed_order@100": 1.2573910446223961,
+            "ratio_vs_best_fixed_order@1000": 1.0306334062878182,
+            "ratio_vs_best_fixed_order@10000": 1.0079576424543606,
+            "ratio_vs_oracle@100": 1.2573910446223961,
+            "ratio_vs_oracle@1000": 1.0306334062878182,
+            "ratio_vs_oracle@10000": 1.0079576424543606,
+            "ratio_vs_worst_fixed_order@100": 1.0162382369467047,
+            "ratio_vs_worst_fixed_order@1000": 0.8329700455746779,
+            "ratio_vs_worst_fixed_order@10000": 0.8146432264374753
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:skin_detailed,fever": 1,
+              "sequential:fever,skin_detailed": 19
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "sequential:fever,skin_detailed",
+            "picked_oracle_plan": 0.95,
+            "plan_regret": {
+              "max": 0.10876226279063772,
+              "mean": 0.005438113139531886,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.1613060542021783,
+              "mean": 1.1443580037621048,
+              "min": 1.0879450082441189
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.6981682629212855,
+              "mean": 0.6879792254209365,
+              "min": 0.6540641666433976
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.2876123284496743,
+              "mean": 1.2688209696938486,
+              "min": 1.2062723691325283
+            },
+            "ratio_vs_oracle": {
+              "max": 1.2876123284496743,
+              "mean": 1.2688209696938486,
+              "min": 1.2062723691325283
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.0406634341248204,
+              "mean": 1.0254760368759495,
+              "min": 0.9749235219445196
+            },
+            "reference_plans": {
+              "always_combined": "combined:skin_detailed,fever",
+              "always_separate": "independent:skin_detailed,fever",
+              "best_fixed_order": "sequential:fever,skin_detailed",
+              "worst_fixed_order": "sequential:skin_detailed,fever"
+            },
+            "relative_prediction_error": {
+              "max": 0.12882240993622915,
+              "mean": -0.0073233094917408755,
+              "min": -0.14158894427967436
+            },
+            "sample_fill_cost": {
+              "max": 6882.0,
+              "mean": 5644.65,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 12795.0,
+              "mean": 12683.2,
+              "min": 12577.0
+            },
+            "total_cost": {
+              "max": 50007.0,
+              "mean": 49277.2,
+              "min": 46848.0
+            }
+          }
+        },
+        "full-k10": {
+          "projection": {
+            "break_even_rows_vs_always_combined": 236.05845959595962,
+            "break_even_rows_vs_always_separate": 23.5664198153342,
+            "break_even_rows_vs_best_fixed_order": Infinity,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 91.64622549019609,
+            "chosen_cost_per_row": 415.5520833333333,
+            "overhead": 11945.45,
+            "ratio_vs_always_combined@100": 1.1000982791853418,
+            "ratio_vs_always_combined@1000": 0.9437967813102344,
+            "ratio_vs_always_combined@10000": 0.9281666315227237,
+            "ratio_vs_always_separate@100": 0.6613706196074052,
+            "ratio_vs_always_separate@1000": 0.5674033619076871,
+            "ratio_vs_always_separate@10000": 0.5580066361377154,
+            "ratio_vs_best_fixed_order@100": 1.2197474573216263,
+            "ratio_vs_best_fixed_order@1000": 1.0464462548600562,
+            "ratio_vs_best_fixed_order@10000": 1.0291161346138993,
+            "ratio_vs_oracle@100": 1.2197474573216263,
+            "ratio_vs_oracle@1000": 1.0464462548600562,
+            "ratio_vs_oracle@10000": 1.0291161346138993,
+            "ratio_vs_worst_fixed_order@100": 0.9858142467691924,
+            "ratio_vs_worst_fixed_order@1000": 0.8457501758475018,
+            "ratio_vs_worst_fixed_order@10000": 0.8317437687553327
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "combined:skin_detailed,fever": 5,
+              "sequential:fever,skin_detailed": 15
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "sequential:fever,skin_detailed",
+            "picked_oracle_plan": 0.75,
+            "plan_regret": {
+              "max": 0.10876226279063772,
+              "mean": 0.02719056569765943,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.173428392280718,
+              "mean": 1.1078969369034626,
+              "min": 1.0743131836232322
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.7054561192862927,
+              "mean": 0.6660591126127384,
+              "min": 0.6458688185854299
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.301053119447949,
+              "mean": 1.2283943146998997,
+              "min": 1.1911579164199089
+            },
+            "ratio_vs_oracle": {
+              "max": 1.301053119447949,
+              "mean": 1.2283943146998997,
+              "min": 1.1911579164199089
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.0515264395563233,
+              "mean": 0.9928027386427486,
+              "min": 0.9627078434228872
+            },
+            "reference_plans": {
+              "always_combined": "combined:skin_detailed,fever",
+              "always_separate": "independent:skin_detailed,fever",
+              "best_fixed_order": "sequential:fever,skin_detailed",
+              "worst_fixed_order": "sequential:skin_detailed,fever"
+            },
+            "relative_prediction_error": {
+              "max": 0.13226735038750662,
+              "mean": -0.006701889743649921,
+              "min": -0.12843836859719782
+            },
+            "sample_fill_cost": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 12128.0,
+              "mean": 11945.45,
+              "min": 11801.0
+            },
+            "total_cost": {
+              "max": 50529.0,
+              "mean": 47707.15,
+              "min": 46261.0
+            }
+          }
+        },
+        "full-k20": {
+          "projection": {
+            "break_even_rows_vs_always_combined": 358.62405303030306,
+            "break_even_rows_vs_always_separate": 46.19927414681754,
+            "break_even_rows_vs_best_fixed_order": Infinity,
+            "break_even_rows_vs_oracle": Infinity,
+            "break_even_rows_vs_worst_fixed_order": 164.36935763888889,
+            "chosen_cost_per_row": 404.5520833333333,
+            "overhead": 23870.5,
+            "ratio_vs_always_combined@100": 1.253693132997376,
+            "ratio_vs_always_combined@1000": 0.9370852511553377,
+            "ratio_vs_always_combined@10000": 0.905424462971134,
+            "ratio_vs_always_separate@100": 0.7537106637254629,
+            "ratio_vs_always_separate@1000": 0.563368441627342,
+            "ratio_vs_always_separate@10000": 0.54433421941753,
+            "ratio_vs_best_fixed_order@100": 1.3900476349872546,
+            "ratio_vs_best_fixed_order@1000": 1.0390047634987254,
+            "ratio_vs_best_fixed_order@10000": 1.0039004763498727,
+            "ratio_vs_oracle@100": 1.3900476349872546,
+            "ratio_vs_oracle@1000": 1.0390047634987254,
+            "ratio_vs_oracle@10000": 1.0039004763498727,
+            "ratio_vs_worst_fixed_order@100": 1.1234528541402202,
+            "ratio_vs_worst_fixed_order@1000": 0.8397358749713857,
+            "ratio_vs_worst_fixed_order@10000": 0.8113641770545024
+          },
+          "summary": {
+            "agreement_with_independent_answers": {
+              "max": 1.0,
+              "mean": 1.0,
+              "min": 1.0
+            },
+            "chosen_counts": {
+              "sequential:fever,skin_detailed": 20
+            },
+            "f1": {
+              "max": 0.6666666666666666,
+              "mean": 0.6666666666666666,
+              "min": 0.6666666666666666
+            },
+            "guard_rejected_combined": 0.0,
+            "n_seeds": 20,
+            "oracle_plan": "sequential:fever,skin_detailed",
+            "picked_oracle_plan": 1.0,
+            "plan_regret": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "ratio_vs_always_combined": {
+              "max": 1.2904948793571909,
+              "mean": 1.2682473700099859,
+              "min": 1.2500638628921763
+            },
+            "ratio_vs_always_separate": {
+              "max": 0.7758355904280568,
+              "mean": 0.7624605590148829,
+              "min": 0.7515287744673722
+            },
+            "ratio_vs_best_fixed_order": {
+              "max": 1.4308520225558101,
+              "mean": 1.4061848237505472,
+              "min": 1.386023637253135
+            },
+            "ratio_vs_oracle": {
+              "max": 1.4308520225558101,
+              "mean": 1.4061848237505472,
+              "min": 1.386023637253135
+            },
+            "ratio_vs_worst_fixed_order": {
+              "max": 1.1564314402846856,
+              "mean": 1.136495119971698,
+              "min": 1.1202006118244439
+            },
+            "reference_plans": {
+              "always_combined": "combined:skin_detailed,fever",
+              "always_separate": "independent:skin_detailed,fever",
+              "best_fixed_order": "sequential:fever,skin_detailed",
+              "worst_fixed_order": "sequential:skin_detailed,fever"
+            },
+            "relative_prediction_error": {
+              "max": 0.13486486486486482,
+              "mean": 0.0018856805786942412,
+              "min": -0.14462232599230146
+            },
+            "sample_fill_cost": {
+              "max": 0.0,
+              "mean": 0.0,
+              "min": 0.0
+            },
+            "sampling_cost": {
+              "max": 24178.0,
+              "mean": 23870.5,
+              "min": 23674.0
+            },
+            "total_cost": {
+              "max": 55570.0,
+              "mean": 54612.0,
+              "min": 53829.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

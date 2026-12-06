@@ -1,0 +1,72 @@
+{
+  "dataset": {
+    "name": "SemBench",
+    "revision": "c4b2bcff3a5907148f504cfb6faea4c6d3f90e8f",
+    "scenario": "medical_text_symptoms",
+    "source_url": "https://github.com/SemBench/SemBench"
+  },
+  "id_column": "symptom_id",
+  "predicates": {
+    "fever": {
+      "kind": "semantic",
+      "label_column": "fever_label",
+      "label_source": "Derived from the symptom text via data/medical/categories.json: positive when it matches /\\b(fevers?|feverish|temperatures?|febrile)\\b/i",
+      "negative_values": [
+        "0"
+      ],
+      "positive_values": [
+        "1"
+      ],
+      "prompt": "Does the patient report a fever or high temperature?"
+    },
+    "infectious": {
+      "kind": "semantic",
+      "label_column": "infectious_label",
+      "label_source": "Derived from SemBench text_diagnosis (patient_data_with_labels.csv) via data/medical/categories.json: positive for chicken pox, common cold, dengue, fungal infection, impetigo, malaria, pneumonia, typhoid, urinary tract infection",
+      "negative_values": [
+        "0"
+      ],
+      "positive_values": [
+        "1"
+      ],
+      "prompt": "Do these symptoms suggest an infectious disease?"
+    },
+    "respiratory": {
+      "kind": "semantic",
+      "label_column": "respiratory_label",
+      "label_source": "Derived from SemBench text_diagnosis (patient_data_with_labels.csv) via data/medical/categories.json: positive for allergy, bronchial asthma, common cold, pneumonia",
+      "negative_values": [
+        "0"
+      ],
+      "positive_values": [
+        "1"
+      ],
+      "prompt": "Do these symptoms suggest a respiratory condition?"
+    },
+    "skin": {
+      "kind": "semantic",
+      "label_column": "skin_label",
+      "label_source": "Derived from SemBench text_diagnosis (patient_data_with_labels.csv) via data/medical/categories.json: positive for acne, chicken pox, fungal infection, impetigo, psoriasis",
+      "negative_values": [
+        "0"
+      ],
+      "positive_values": [
+        "1"
+      ],
+      "prompt": "Do these symptoms describe a skin condition?"
+    },
+    "skin_detailed": {
+      "kind": "semantic",
+      "label_column": "skin_detailed_label",
+      "label_source": "Derived from SemBench text_diagnosis (patient_data_with_labels.csv) via data/medical/categories.json: positive for acne, chicken pox, fungal infection, impetigo, psoriasis",
+      "negative_values": [
+        "0"
+      ],
+      "positive_values": [
+        "1"
+      ],
+      "prompt": "Do these symptoms describe a skin condition? Count it as a skin condition when the main signs are on the skin, such as rashes, pimples, blisters, red or scaly patches, peeling, itching skin lesions, or changes in skin color or texture. This includes skin infections caused by bacteria, fungi, or viruses, for example impetigo, ringworm or other fungal skin infections, and chickenpox. Do not count it when skin signs are only a minor part of another illness, such as flushing with a fever, or when the main complaint is an allergic or medication reaction rather than a skin disease."
+    }
+  },
+  "text_column": "symptoms"
+}

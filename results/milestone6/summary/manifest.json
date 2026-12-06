@@ -1,0 +1,15 @@
+{
+  "api_calls_made": 0,
+  "created_at": "2026-12-04T17:02:27.799887+00:00",
+  "reports": {
+    "results/milestone6/cars-replay-input_tokens": "9d050964f377b4b5b665ddb8a6d8dceddbe9691dea17849ad40de27c4a1cc9ba",
+    "results/milestone6/cars-replay-latency": "b0844ae15efb9c82448ce3eec80cfc6335f6279447b9d0ef51cb076c3f4fe9f2",
+    "results/milestone6/goemotions-replay-input_tokens": "29643f80dfc715357098cab99f1b554f5ea3e8f348f870cc2de7391562fa1f72",
+    "results/milestone6/goemotions-replay-latency": "7d29509e58ea94ebabb72a499da6255fbc6b0cbe53a85b4f8ebac7ce19c42c80",
+    "results/milestone6/medical-replay-input_tokens": "5b39b9b411f552a61cb280d7a5738e864b39631faf6174146a7fd830cb3ce607",
+    "results/milestone6/medical-replay-latency": "f5744dab6a2b740913ce7bb6fba644e414e2dd72ad9bd40ed6564b64953bc06e",
+    "results/milestone6/movie-replay-input_tokens": "49bbaebe8c1b711db82b1f7e3d58df5b19daf1c210e42a5d59e4d7761a931e2b",
+    "results/milestone6/movie-replay-latency": "f06ddcefda6d45bbee9b7a23a5c7149bfba9d2eead87b2935baa703a2990ef0b"
+  },
+  "setting": "cheap-g5-k20"
+}

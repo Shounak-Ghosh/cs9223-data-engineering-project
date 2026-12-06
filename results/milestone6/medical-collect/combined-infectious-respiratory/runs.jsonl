@@ -1,0 +1,1 @@
+{"execution_position":1,"filter_order":["infectious","respiratory"],"model_calls":1200,"n_records":1200,"plan":"combined:infectious,respiratory","repeat":1,"runtime_seconds":111.47414941695752,"stages":[{"filter":"infectious","input_rows":1200,"passed_rows":657},{"filter":"respiratory","input_rows":1200,"passed_rows":247}],"strategy":"combined"}

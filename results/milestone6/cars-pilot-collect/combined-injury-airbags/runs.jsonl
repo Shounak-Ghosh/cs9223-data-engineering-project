@@ -1,0 +1,1 @@
+{"execution_position":1,"filter_order":["injury","airbags"],"model_calls":40,"n_records":40,"plan":"combined:injury,airbags","repeat":1,"runtime_seconds":5.12751408299664,"stages":[{"filter":"injury","input_rows":40,"passed_rows":8},{"filter":"airbags","input_rows":40,"passed_rows":4}],"strategy":"combined"}

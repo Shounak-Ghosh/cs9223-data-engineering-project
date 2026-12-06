@@ -1,0 +1,176 @@
+{
+  "call_bounds": {
+    "combined_calls": 4800,
+    "one_question_calls": 6000,
+    "queries": [
+      "skin,fever",
+      "infectious,respiratory",
+      "infectious,fever,skin",
+      "skin_detailed,fever"
+    ],
+    "records": 1200,
+    "total_calls": 10800
+  },
+  "filters": {
+    "fever": "Does the patient report a fever or high temperature?",
+    "infectious": "Do these symptoms suggest an infectious disease?",
+    "respiratory": "Do these symptoms suggest a respiratory condition?",
+    "skin": "Do these symptoms describe a skin condition?",
+    "skin_detailed": "Do these symptoms describe a skin condition? Count it as a skin condition when the main signs are on the skin, such as rashes, pimples, blisters, red or scaly patches, peeling, itching skin lesions, or changes in skin color or texture. This includes skin infections caused by bacteria, fungi, or viruses, for example impetigo, ringworm or other fungal skin infections, and chickenpox. Do not count it when skin signs are only a minor part of another illness, such as flushing with a fever, or when the main complaint is an allergic or medication reaction rather than a skin disease."
+  },
+  "finished_at": "2026-12-04T16:40:42.114026+00:00",
+  "input_file": "data/sembench_medical.jsonl",
+  "input_manifest": {
+    "categories_file": "data/medical/categories.json",
+    "categories_sha256": "179cfdf15b36e623fd8341fe724a8fd84996e384e3bacf5eb6c0452812829ff8",
+    "dataset": {
+      "name": "SemBench",
+      "revision": "c4b2bcff3a5907148f504cfb6faea4c6d3f90e8f",
+      "scenario": "medical_text_symptoms",
+      "source_url": "https://github.com/SemBench/SemBench"
+    },
+    "dataset_repo": "https://github.com/SemBench/SemBench",
+    "diagnosis_counts": {
+      "acne": 50,
+      "allergy": 50,
+      "arthritis": 50,
+      "bronchial asthma": 50,
+      "cervical spondylosis": 50,
+      "chicken pox": 50,
+      "common cold": 50,
+      "dengue": 50,
+      "diabetes": 50,
+      "dimorphic hemorrhoids": 50,
+      "drug reaction": 50,
+      "fungal infection": 50,
+      "gastroesophageal reflux disease": 50,
+      "hypertension": 50,
+      "impetigo": 50,
+      "jaundice": 50,
+      "malaria": 50,
+      "migraine": 50,
+      "peptic ulcer disease": 50,
+      "pneumonia": 50,
+      "psoriasis": 50,
+      "typhoid": 50,
+      "urinary tract infection": 50,
+      "varicose veins": 50
+    },
+    "duplicate_texts": 47,
+    "gold_positive_counts": {
+      "fever": 302,
+      "infectious": 450,
+      "respiratory": 200,
+      "skin": 250,
+      "skin_detailed": 250
+    },
+    "model_input": "text only; gold, diagnosis and patient_id are never sent",
+    "sample_rows": 1200,
+    "sample_sha256": "9a9647ff5aeffe38e05ed918f821b2d851c7a77053a66d7b33f2db4ac42fbb39",
+    "sampling_method": "all rows, source order",
+    "source_files": {
+      "files/medical/data/patient_data_with_labels.csv": "606b75fa55ad18aef6861de31b35e0e6e9207dc08abdc1aafaaae1ed287cf752",
+      "files/medical/data/text_symptoms_data.csv": "4e5cb98c2e40d7da526241ccb14718ecb4486cb2e9142ac1a752b8fabe40a88a"
+    },
+    "source_rows": 1200,
+    "task": {
+      "dataset": {
+        "name": "SemBench",
+        "revision": "c4b2bcff3a5907148f504cfb6faea4c6d3f90e8f",
+        "scenario": "medical_text_symptoms",
+        "source_url": "https://github.com/SemBench/SemBench"
+      },
+      "id_column": "symptom_id",
+      "predicates": {
+        "fever": {
+          "kind": "semantic",
+          "label_column": "fever_label",
+          "label_source": "Derived from the symptom text via data/medical/categories.json: positive when it matches /\\b(fevers?|feverish|temperatures?|febrile)\\b/i",
+          "negative_values": [
+            "0"
+          ],
+          "positive_values": [
+            "1"
+          ],
+          "prompt": "Does the patient report a fever or high temperature?"
+        },
+        "infectious": {
+          "kind": "semantic",
+          "label_column": "infectious_label",
+          "label_source": "Derived from SemBench text_diagnosis (patient_data_with_labels.csv) via data/medical/categories.json: positive for chicken pox, common cold, dengue, fungal infection, impetigo, malaria, pneumonia, typhoid, urinary tract infection",
+          "negative_values": [
+            "0"
+          ],
+          "positive_values": [
+            "1"
+          ],
+          "prompt": "Do these symptoms suggest an infectious disease?"
+        },
+        "respiratory": {
+          "kind": "semantic",
+          "label_column": "respiratory_label",
+          "label_source": "Derived from SemBench text_diagnosis (patient_data_with_labels.csv) via data/medical/categories.json: positive for allergy, bronchial asthma, common cold, pneumonia",
+          "negative_values": [
+            "0"
+          ],
+          "positive_values": [
+            "1"
+          ],
+          "prompt": "Do these symptoms suggest a respiratory condition?"
+        },
+        "skin": {
+          "kind": "semantic",
+          "label_column": "skin_label",
+          "label_source": "Derived from SemBench text_diagnosis (patient_data_with_labels.csv) via data/medical/categories.json: positive for acne, chicken pox, fungal infection, impetigo, psoriasis",
+          "negative_values": [
+            "0"
+          ],
+          "positive_values": [
+            "1"
+          ],
+          "prompt": "Do these symptoms describe a skin condition?"
+        },
+        "skin_detailed": {
+          "kind": "semantic",
+          "label_column": "skin_detailed_label",
+          "label_source": "Derived from SemBench text_diagnosis (patient_data_with_labels.csv) via data/medical/categories.json: positive for acne, chicken pox, fungal infection, impetigo, psoriasis",
+          "negative_values": [
+            "0"
+          ],
+          "positive_values": [
+            "1"
+          ],
+          "prompt": "Do these symptoms describe a skin condition? Count it as a skin condition when the main signs are on the skin, such as rashes, pimples, blisters, red or scaly patches, peeling, itching skin lesions, or changes in skin color or texture. This includes skin infections caused by bacteria, fungi, or viruses, for example impetigo, ringworm or other fungal skin infections, and chickenpox. Do not count it when skin signs are only a minor part of another illness, such as flushing with a fever, or when the main complaint is an allergic or medication reaction rather than a skin disease."
+        }
+      },
+      "text_column": "symptoms"
+    },
+    "task_canonical_sha256": "c9be1fc6288a15790fb0a4797e1ac21c85c53f6b31b59016a4ff32644b3daabd"
+  },
+  "n_records": 1200,
+  "pricing": {
+    "input_per_million": 0.042,
+    "output_per_million": 0.0
+  },
+  "pricing_source": "https://docs.typesafe.ai/models; checked 2026-11-09; Jev 1.14",
+  "python": "3.11.18",
+  "requested_model": "jev-1.14.0",
+  "resolved_models": [
+    "jev-1.14.0"
+  ],
+  "runs": {
+    "combined-infectious-fever-skin": "combined:infectious,fever,skin",
+    "combined-infectious-respiratory": "combined:infectious,respiratory",
+    "combined-skin-fever": "combined:skin,fever",
+    "combined-skin_detailed-fever": "combined:skin_detailed,fever",
+    "independent": "independent:skin,fever,infectious,respiratory,skin_detailed"
+  },
+  "sdk_max_retries": 0,
+  "selected_records_sha256": "dbfcee7779b22c2f84eedb766fe9f0d1ccaf6eaf71885ecc0d1b765b4ef2cbc6",
+  "source_sample_sha256": "9a9647ff5aeffe38e05ed918f821b2d851c7a77053a66d7b33f2db4ac42fbb39",
+  "started_at": "2026-12-04T16:24:16.040204+00:00",
+  "status": "complete",
+  "task_sha256": "c9ee04ec7356886902eaf3b313dc73724cd8a75977fa10d6ddce3a33b2ea671a",
+  "threshold": 0.5,
+  "typesafe_sdk_version": "0.7.5"
+}

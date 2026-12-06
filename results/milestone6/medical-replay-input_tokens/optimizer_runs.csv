@@ -1,0 +1,641 @@
+dataset,query,mode,guard_rows,k,seed,chosen,combined_agreement,combined_allowed,sampling_input_tokens,sample_fill_input_tokens,execution_input_tokens,total_input_tokens,total_calls,predicted_cost_per_row,actual_cost_per_row,f1
+sembench-medical,skin AND fever,full,10,10,0,"combined:skin,fever",1.0,True,9691.0,0.0,392770.0,402461.0,1220.0,333.7,330.05882352941177,0.8192771084337349
+sembench-medical,skin AND fever,full,10,10,1,"combined:skin,fever",1.0,True,9616.0,0.0,392795.0,402411.0,1220.0,331.2,330.0798319327731,0.8192771084337349
+sembench-medical,skin AND fever,full,10,10,2,"combined:skin,fever",1.0,True,9781.0,0.0,392740.0,402521.0,1220.0,336.7,330.03361344537814,0.8192771084337349
+sembench-medical,skin AND fever,full,10,10,3,"sequential:skin,fever",0.9,False,9493.0,0.0,457028.0,466521.0,1488.0,434.94000000000005,384.0571428571429,0.823529411764706
+sembench-medical,skin AND fever,full,10,10,4,"combined:skin,fever",1.0,True,9685.0,0.0,392772.0,402457.0,1220.0,333.5,330.06050420168066,0.8192771084337349
+sembench-medical,skin AND fever,full,10,10,5,"combined:skin,fever",1.0,True,9565.0,0.0,392812.0,402377.0,1220.0,329.5,330.09411764705885,0.8192771084337349
+sembench-medical,skin AND fever,full,10,10,6,"sequential:skin,fever",1.0,True,9559.0,0.0,458243.0,467802.0,1492.0,312.3,385.0781512605042,0.823529411764706
+sembench-medical,skin AND fever,full,10,10,7,"combined:skin,fever",1.0,True,9619.0,0.0,392794.0,402413.0,1220.0,331.3,330.0789915966387,0.8192771084337349
+sembench-medical,skin AND fever,full,10,10,8,"combined:skin,fever",1.0,True,9466.0,0.0,392845.0,402311.0,1220.0,326.2,330.1218487394958,0.8192771084337349
+sembench-medical,skin AND fever,full,10,10,9,"combined:skin,fever",1.0,True,9541.0,0.0,392820.0,402361.0,1220.0,328.7,330.10084033613447,0.8192771084337349
+sembench-medical,skin AND fever,full,10,10,10,"sequential:skin,fever",1.0,True,9619.0,0.0,458223.0,467842.0,1492.0,314.3,385.0613445378151,0.823529411764706
+sembench-medical,skin AND fever,full,10,10,11,"combined:skin,fever",1.0,True,9604.0,0.0,392799.0,402403.0,1220.0,330.8,330.0831932773109,0.8192771084337349
+sembench-medical,skin AND fever,full,10,10,12,"sequential:skin,fever",1.0,True,9571.0,0.0,458239.0,467810.0,1492.0,312.7,385.0747899159664,0.823529411764706
+sembench-medical,skin AND fever,full,10,10,13,"combined:skin,fever",1.0,True,9448.0,0.0,392851.0,402299.0,1220.0,325.6,330.12689075630254,0.8192771084337349
+sembench-medical,skin AND fever,full,10,10,14,"combined:skin,fever",1.0,True,9682.0,0.0,392773.0,402455.0,1220.0,333.4,330.0613445378151,0.8192771084337349
+sembench-medical,skin AND fever,full,10,10,15,"sequential:skin,fever",1.0,True,9619.0,0.0,458223.0,467842.0,1492.0,314.3,385.0613445378151,0.823529411764706
+sembench-medical,skin AND fever,full,10,10,16,"combined:skin,fever",1.0,True,9490.0,0.0,392837.0,402327.0,1220.0,327.0,330.11512605042014,0.8192771084337349
+sembench-medical,skin AND fever,full,10,10,17,"combined:skin,fever",1.0,True,9622.0,0.0,392793.0,402415.0,1220.0,331.4,330.0781512605042,0.8192771084337349
+sembench-medical,skin AND fever,full,10,10,18,"combined:skin,fever",1.0,True,9634.0,0.0,392789.0,402423.0,1220.0,331.8,330.0747899159664,0.8192771084337349
+sembench-medical,skin AND fever,full,10,10,19,"combined:skin,fever",1.0,True,9664.0,0.0,392779.0,402443.0,1220.0,332.8,330.06638655462183,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,0,"combined:skin,fever",1.0,True,19469.0,0.0,389404.0,408873.0,1240.0,335.15,330.00338983050847,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,1,"combined:skin,fever",1.0,True,19403.0,0.0,389426.0,408829.0,1240.0,334.05,330.0220338983051,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,2,"combined:skin,fever",1.0,True,19436.0,0.0,389415.0,408851.0,1240.0,334.6,330.01271186440675,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,3,"combined:skin,fever",0.95,True,18899.0,0.0,389594.0,408493.0,1240.0,325.65,330.164406779661,0.8333333333333333
+sembench-medical,skin AND fever,full,20,20,4,"combined:skin,fever",1.0,True,19271.0,0.0,389470.0,408741.0,1240.0,331.85,330.0593220338983,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,5,"combined:skin,fever",1.0,True,19199.0,0.0,389494.0,408693.0,1240.0,330.65,330.07966101694916,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,6,"combined:skin,fever",1.0,True,19097.0,0.0,389528.0,408625.0,1240.0,328.95,330.1084745762712,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,7,"combined:skin,fever",1.0,True,19265.0,0.0,389472.0,408737.0,1240.0,331.75,330.06101694915253,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,8,"combined:skin,fever",1.0,True,18995.0,0.0,389562.0,408557.0,1240.0,327.25,330.1372881355932,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,9,"combined:skin,fever",1.0,True,19073.0,0.0,389536.0,408609.0,1240.0,328.55,330.1152542372881,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,10,"combined:skin,fever",1.0,True,19085.0,0.0,389532.0,408617.0,1240.0,328.75,330.11186440677966,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,11,"combined:skin,fever",1.0,True,19277.0,0.0,389468.0,408745.0,1240.0,331.95,330.05762711864406,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,12,"combined:skin,fever",1.0,True,19028.0,0.0,389551.0,408579.0,1240.0,327.8,330.12796610169494,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,13,"combined:skin,fever",1.0,True,19046.0,0.0,389545.0,408591.0,1240.0,328.1,330.1228813559322,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,14,"combined:skin,fever",1.0,True,19235.0,0.0,389482.0,408717.0,1240.0,331.25,330.06949152542376,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,15,"combined:skin,fever",1.0,True,19121.0,0.0,389520.0,408641.0,1240.0,329.35,330.10169491525426,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,16,"combined:skin,fever",1.0,True,19082.0,0.0,389533.0,408615.0,1240.0,328.7,330.1127118644068,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,17,"combined:skin,fever",1.0,True,19232.0,0.0,389483.0,408715.0,1240.0,331.2,330.0703389830509,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,18,"combined:skin,fever",1.0,True,19268.0,0.0,389471.0,408739.0,1240.0,331.8,330.0601694915254,0.8192771084337349
+sembench-medical,skin AND fever,full,20,20,19,"combined:skin,fever",1.0,True,19118.0,0.0,389521.0,408639.0,1240.0,329.3,330.1025423728814,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,10,0,"combined:skin,fever",1.0,True,5229.0,0.0,392770.0,397999.0,1206.0,333.7,330.05882352941177,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,10,1,"combined:skin,fever",1.0,True,5190.0,0.0,392795.0,397985.0,1206.0,331.2,330.0798319327731,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,10,2,"combined:skin,fever",1.0,True,5263.0,0.0,392740.0,398003.0,1206.0,336.7,330.03361344537814,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,10,3,"combined:skin,fever",1.0,True,5117.0,0.0,392836.0,397953.0,1206.0,327.1,330.1142857142857,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,10,4,"combined:skin,fever",1.0,True,5217.0,0.0,392772.0,397989.0,1206.0,333.5,330.06050420168066,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,10,5,"combined:skin,fever",1.0,True,5215.0,0.0,392812.0,398027.0,1206.0,329.5,330.09411764705885,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,10,6,"sequential:skin,fever",1.0,True,5169.0,2188.0,458243.0,465600.0,1485.0,311.6666666666667,385.0781512605042,0.823529411764706
+sembench-medical,skin AND fever,cheap,3,10,7,"combined:skin,fever",1.0,True,5195.0,0.0,392794.0,397989.0,1206.0,331.3,330.0789915966387,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,10,8,"combined:skin,fever",1.0,True,5064.0,0.0,392845.0,397909.0,1206.0,326.2,330.1218487394958,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,10,9,"combined:skin,fever",1.0,True,5139.0,0.0,392820.0,397959.0,1206.0,328.7,330.10084033613447,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,10,10,"sequential:skin,fever",1.0,True,5173.0,2216.0,458223.0,465612.0,1485.0,309.0,385.0613445378151,0.823529411764706
+sembench-medical,skin AND fever,cheap,3,10,11,"combined:skin,fever",1.0,True,5178.0,0.0,392799.0,397977.0,1206.0,330.8,330.0831932773109,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,10,12,"sequential:skin,fever",1.0,True,5175.0,2191.0,458239.0,465605.0,1485.0,312.0,385.0747899159664,0.823529411764706
+sembench-medical,skin AND fever,cheap,3,10,13,"combined:skin,fever",1.0,True,5092.0,0.0,392851.0,397943.0,1206.0,325.6,330.12689075630254,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,10,14,"combined:skin,fever",1.0,True,5224.0,0.0,392773.0,397997.0,1206.0,333.4,330.0613445378151,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,10,15,"sequential:skin,fever",1.0,True,5201.0,2202.0,458223.0,465626.0,1485.0,313.6666666666667,385.0613445378151,0.823529411764706
+sembench-medical,skin AND fever,cheap,3,10,16,"combined:skin,fever",1.0,True,5124.0,0.0,392837.0,397961.0,1206.0,327.0,330.11512605042014,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,10,17,"combined:skin,fever",1.0,True,5236.0,0.0,392793.0,398029.0,1206.0,331.4,330.0781512605042,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,10,18,"combined:skin,fever",1.0,True,5202.0,0.0,392789.0,397991.0,1206.0,331.8,330.0747899159664,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,10,19,"combined:skin,fever",1.0,True,5226.0,0.0,392779.0,398005.0,1206.0,332.8,330.06638655462183,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,0,"combined:skin,fever",1.0,True,8587.0,0.0,389404.0,397991.0,1206.0,335.15,330.00338983050847,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,1,"combined:skin,fever",1.0,True,8549.0,0.0,389426.0,397975.0,1206.0,334.05,330.0220338983051,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,2,"combined:skin,fever",1.0,True,8558.0,0.0,389415.0,397973.0,1206.0,334.6,330.01271186440675,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,3,"combined:skin,fever",1.0,True,8391.0,0.0,389594.0,397985.0,1206.0,325.65,330.164406779661,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,4,"combined:skin,fever",1.0,True,8523.0,0.0,389470.0,397993.0,1206.0,331.85,330.0593220338983,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,5,"combined:skin,fever",1.0,True,8477.0,0.0,389494.0,397971.0,1206.0,330.65,330.07966101694916,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,6,"combined:skin,fever",1.0,True,8463.0,0.0,389528.0,397991.0,1206.0,328.95,330.1084745762712,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,7,"combined:skin,fever",1.0,True,8561.0,0.0,389472.0,398033.0,1206.0,331.75,330.06101694915253,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,8,"combined:skin,fever",1.0,True,8453.0,0.0,389562.0,398015.0,1206.0,327.25,330.1372881355932,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,9,"combined:skin,fever",1.0,True,8461.0,0.0,389536.0,397997.0,1206.0,328.55,330.1152542372881,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,10,"combined:skin,fever",1.0,True,8479.0,0.0,389532.0,398011.0,1206.0,328.75,330.11186440677966,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,11,"combined:skin,fever",1.0,True,8529.0,0.0,389468.0,397997.0,1206.0,331.95,330.05762711864406,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,12,"combined:skin,fever",1.0,True,8424.0,0.0,389551.0,397975.0,1206.0,327.8,330.12796610169494,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,13,"combined:skin,fever",1.0,True,8400.0,0.0,389545.0,397945.0,1206.0,328.1,330.1228813559322,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,14,"combined:skin,fever",1.0,True,8525.0,0.0,389482.0,398007.0,1206.0,331.25,330.06949152542376,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,15,"combined:skin,fever",1.0,True,8483.0,0.0,389520.0,398003.0,1206.0,329.35,330.10169491525426,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,16,"combined:skin,fever",1.0,True,8450.0,0.0,389533.0,397983.0,1206.0,328.7,330.1127118644068,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,17,"combined:skin,fever",1.0,True,8542.0,0.0,389483.0,398025.0,1206.0,331.2,330.0703389830509,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,18,"combined:skin,fever",1.0,True,8556.0,0.0,389471.0,398027.0,1206.0,331.8,330.0601694915254,0.8192771084337349
+sembench-medical,skin AND fever,cheap,3,20,19,"combined:skin,fever",1.0,True,8472.0,0.0,389521.0,397993.0,1206.0,329.3,330.1025423728814,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,10,0,"combined:skin,fever",1.0,True,6523.0,0.0,392770.0,399293.0,1210.0,333.7,330.05882352941177,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,10,1,"combined:skin,fever",1.0,True,6450.0,0.0,392795.0,399245.0,1210.0,331.2,330.0798319327731,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,10,2,"combined:skin,fever",1.0,True,6561.0,0.0,392740.0,399301.0,1210.0,336.7,330.03361344537814,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,10,3,"sequential:skin,fever",0.8,False,6391.0,2160.0,457028.0,465579.0,1485.0,404.9,384.0571428571429,0.823529411764706
+sembench-medical,skin AND fever,cheap,5,10,4,"combined:skin,fever",1.0,True,6445.0,0.0,392772.0,399217.0,1210.0,333.5,330.06050420168066,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,10,5,"combined:skin,fever",1.0,True,6473.0,0.0,392812.0,399285.0,1210.0,329.5,330.09411764705885,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,10,6,"sequential:skin,fever",1.0,True,6433.0,1558.0,458243.0,466234.0,1487.0,313.0,385.0781512605042,0.823529411764706
+sembench-medical,skin AND fever,cheap,5,10,7,"combined:skin,fever",1.0,True,6413.0,0.0,392794.0,399207.0,1210.0,331.3,330.0789915966387,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,10,8,"combined:skin,fever",1.0,True,6296.0,0.0,392845.0,399141.0,1210.0,326.2,330.1218487394958,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,10,9,"combined:skin,fever",1.0,True,6403.0,0.0,392820.0,399223.0,1210.0,328.7,330.10084033613447,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,10,10,"sequential:skin,fever",1.0,True,6473.0,1568.0,458223.0,466264.0,1487.0,315.0,385.0613445378151,0.823529411764706
+sembench-medical,skin AND fever,cheap,5,10,11,"combined:skin,fever",1.0,True,6448.0,0.0,392799.0,399247.0,1210.0,330.8,330.0831932773109,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,10,12,"sequential:skin,fever",1.0,True,6471.0,1545.0,458239.0,466255.0,1487.0,316.4,385.0747899159664,0.823529411764706
+sembench-medical,skin AND fever,cheap,5,10,13,"combined:skin,fever",1.0,True,6350.0,0.0,392851.0,399201.0,1210.0,325.6,330.12689075630254,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,10,14,"combined:skin,fever",1.0,True,6498.0,0.0,392773.0,399271.0,1210.0,333.4,330.0613445378151,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,10,15,"sequential:skin,fever",1.0,True,6483.0,1563.0,458223.0,466269.0,1487.0,316.0,385.0613445378151,0.823529411764706
+sembench-medical,skin AND fever,cheap,5,10,16,"combined:skin,fever",1.0,True,6374.0,0.0,392837.0,399211.0,1210.0,327.0,330.11512605042014,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,10,17,"combined:skin,fever",1.0,True,6462.0,0.0,392793.0,399255.0,1210.0,331.4,330.0781512605042,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,10,18,"combined:skin,fever",1.0,True,6446.0,0.0,392789.0,399235.0,1210.0,331.8,330.0747899159664,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,10,19,"combined:skin,fever",1.0,True,6472.0,0.0,392779.0,399251.0,1210.0,332.8,330.06638655462183,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,0,"combined:skin,fever",1.0,True,9911.0,0.0,389404.0,399315.0,1210.0,335.15,330.00338983050847,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,1,"combined:skin,fever",1.0,True,9825.0,0.0,389426.0,399251.0,1210.0,334.05,330.0220338983051,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,2,"combined:skin,fever",1.0,True,9846.0,0.0,389415.0,399261.0,1210.0,334.6,330.01271186440675,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,3,"combined:skin,fever",1.0,True,9633.0,0.0,389594.0,399227.0,1210.0,325.65,330.164406779661,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,4,"combined:skin,fever",1.0,True,9829.0,0.0,389470.0,399299.0,1210.0,331.85,330.0593220338983,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,5,"combined:skin,fever",1.0,True,9693.0,0.0,389494.0,399187.0,1210.0,330.65,330.07966101694916,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,6,"combined:skin,fever",1.0,True,9703.0,0.0,389528.0,399231.0,1210.0,328.95,330.1084745762712,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,7,"combined:skin,fever",1.0,True,9809.0,0.0,389472.0,399281.0,1210.0,331.75,330.06101694915253,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,8,"combined:skin,fever",1.0,True,9657.0,0.0,389562.0,399219.0,1210.0,327.25,330.1372881355932,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,9,"combined:skin,fever",1.0,True,9717.0,0.0,389536.0,399253.0,1210.0,328.55,330.1152542372881,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,10,"combined:skin,fever",1.0,True,9713.0,0.0,389532.0,399245.0,1210.0,328.75,330.11186440677966,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,11,"combined:skin,fever",1.0,True,9751.0,0.0,389468.0,399219.0,1210.0,331.95,330.05762711864406,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,12,"combined:skin,fever",1.0,True,9664.0,0.0,389551.0,399215.0,1210.0,327.8,330.12796610169494,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,13,"combined:skin,fever",1.0,True,9662.0,0.0,389545.0,399207.0,1210.0,328.1,330.1228813559322,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,14,"combined:skin,fever",1.0,True,9793.0,0.0,389482.0,399275.0,1210.0,331.25,330.06949152542376,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,15,"combined:skin,fever",1.0,True,9761.0,0.0,389520.0,399281.0,1210.0,329.35,330.10169491525426,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,16,"combined:skin,fever",1.0,True,9690.0,0.0,389533.0,399223.0,1210.0,328.7,330.1127118644068,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,17,"combined:skin,fever",1.0,True,9848.0,0.0,389483.0,399331.0,1210.0,331.2,330.0703389830509,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,18,"combined:skin,fever",1.0,True,9808.0,0.0,389471.0,399279.0,1210.0,331.8,330.0601694915254,0.8192771084337349
+sembench-medical,skin AND fever,cheap,5,20,19,"combined:skin,fever",1.0,True,9732.0,0.0,389521.0,399253.0,1210.0,329.3,330.1025423728814,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,10,0,"combined:skin,fever",1.0,True,9691.0,0.0,392770.0,402461.0,1220.0,333.7,330.05882352941177,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,10,1,"combined:skin,fever",1.0,True,9616.0,0.0,392795.0,402411.0,1220.0,331.2,330.0798319327731,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,10,2,"combined:skin,fever",1.0,True,9781.0,0.0,392740.0,402521.0,1220.0,336.7,330.03361344537814,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,10,3,"sequential:skin,fever",0.9,False,9493.0,0.0,457028.0,466521.0,1488.0,403.73,384.0571428571429,0.823529411764706
+sembench-medical,skin AND fever,cheap,10,10,4,"combined:skin,fever",1.0,True,9685.0,0.0,392772.0,402457.0,1220.0,333.5,330.06050420168066,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,10,5,"combined:skin,fever",1.0,True,9565.0,0.0,392812.0,402377.0,1220.0,329.5,330.09411764705885,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,10,6,"sequential:skin,fever",1.0,True,9559.0,0.0,458243.0,467802.0,1492.0,312.3,385.0781512605042,0.823529411764706
+sembench-medical,skin AND fever,cheap,10,10,7,"combined:skin,fever",1.0,True,9619.0,0.0,392794.0,402413.0,1220.0,331.3,330.0789915966387,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,10,8,"combined:skin,fever",1.0,True,9466.0,0.0,392845.0,402311.0,1220.0,326.2,330.1218487394958,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,10,9,"combined:skin,fever",1.0,True,9541.0,0.0,392820.0,402361.0,1220.0,328.7,330.10084033613447,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,10,10,"sequential:skin,fever",1.0,True,9619.0,0.0,458223.0,467842.0,1492.0,314.3,385.0613445378151,0.823529411764706
+sembench-medical,skin AND fever,cheap,10,10,11,"combined:skin,fever",1.0,True,9604.0,0.0,392799.0,402403.0,1220.0,330.8,330.0831932773109,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,10,12,"sequential:skin,fever",1.0,True,9571.0,0.0,458239.0,467810.0,1492.0,312.7,385.0747899159664,0.823529411764706
+sembench-medical,skin AND fever,cheap,10,10,13,"combined:skin,fever",1.0,True,9448.0,0.0,392851.0,402299.0,1220.0,325.6,330.12689075630254,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,10,14,"combined:skin,fever",1.0,True,9682.0,0.0,392773.0,402455.0,1220.0,333.4,330.0613445378151,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,10,15,"sequential:skin,fever",1.0,True,9619.0,0.0,458223.0,467842.0,1492.0,314.3,385.0613445378151,0.823529411764706
+sembench-medical,skin AND fever,cheap,10,10,16,"combined:skin,fever",1.0,True,9490.0,0.0,392837.0,402327.0,1220.0,327.0,330.11512605042014,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,10,17,"combined:skin,fever",1.0,True,9622.0,0.0,392793.0,402415.0,1220.0,331.4,330.0781512605042,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,10,18,"combined:skin,fever",1.0,True,9634.0,0.0,392789.0,402423.0,1220.0,331.8,330.0747899159664,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,10,19,"combined:skin,fever",1.0,True,9664.0,0.0,392779.0,402443.0,1220.0,332.8,330.06638655462183,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,0,"combined:skin,fever",1.0,True,13103.0,0.0,389404.0,402507.0,1220.0,335.15,330.00338983050847,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,1,"combined:skin,fever",1.0,True,13059.0,0.0,389426.0,402485.0,1220.0,334.05,330.0220338983051,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,2,"combined:skin,fever",1.0,True,12974.0,0.0,389415.0,402389.0,1220.0,334.6,330.01271186440675,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,3,"sequential:skin,fever",0.9,False,12737.0,4311.0,453012.0,470060.0,1499.0,403.86,383.9084745762712,0.823529411764706
+sembench-medical,skin AND fever,cheap,10,20,4,"combined:skin,fever",1.0,True,12979.0,0.0,389470.0,402449.0,1220.0,331.85,330.0593220338983,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,5,"combined:skin,fever",1.0,True,12891.0,0.0,389494.0,402385.0,1220.0,330.65,330.07966101694916,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,6,"combined:skin,fever",1.0,True,12811.0,0.0,389528.0,402339.0,1220.0,328.95,330.1084745762712,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,7,"combined:skin,fever",1.0,True,12967.0,0.0,389472.0,402439.0,1220.0,331.75,330.06101694915253,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,8,"combined:skin,fever",1.0,True,12815.0,0.0,389562.0,402377.0,1220.0,327.25,330.1372881355932,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,9,"combined:skin,fever",1.0,True,12831.0,0.0,389536.0,402367.0,1220.0,328.55,330.1152542372881,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,10,"combined:skin,fever",1.0,True,12843.0,0.0,389532.0,402375.0,1220.0,328.75,330.11186440677966,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,11,"combined:skin,fever",1.0,True,12989.0,0.0,389468.0,402457.0,1220.0,331.95,330.05762711864406,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,12,"combined:skin,fever",1.0,True,12742.0,0.0,389551.0,402293.0,1220.0,327.8,330.12796610169494,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,13,"combined:skin,fever",1.0,True,12820.0,0.0,389545.0,402365.0,1220.0,328.1,330.1228813559322,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,14,"combined:skin,fever",1.0,True,12907.0,0.0,389482.0,402389.0,1220.0,331.25,330.06949152542376,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,15,"combined:skin,fever",1.0,True,12887.0,0.0,389520.0,402407.0,1220.0,329.35,330.10169491525426,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,16,"combined:skin,fever",1.0,True,12846.0,0.0,389533.0,402379.0,1220.0,328.7,330.1127118644068,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,17,"combined:skin,fever",1.0,True,12938.0,0.0,389483.0,402421.0,1220.0,331.2,330.0703389830509,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,18,"combined:skin,fever",1.0,True,12920.0,0.0,389471.0,402391.0,1220.0,331.8,330.0601694915254,0.8192771084337349
+sembench-medical,skin AND fever,cheap,10,20,19,"combined:skin,fever",1.0,True,12904.0,0.0,389521.0,402425.0,1220.0,329.3,330.1025423728814,0.8192771084337349
+sembench-medical,infectious AND respiratory,full,10,10,0,"combined:infectious,respiratory",1.0,True,9651.0,0.0,390390.0,400041.0,1220.0,331.7,328.05882352941177,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,1,"combined:infectious,respiratory",1.0,True,9576.0,0.0,390415.0,399991.0,1220.0,329.2,328.0798319327731,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,2,"combined:infectious,respiratory",1.0,True,9741.0,0.0,390360.0,400101.0,1220.0,334.7,328.03361344537814,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,3,"combined:infectious,respiratory",1.0,True,9453.0,0.0,390456.0,399909.0,1220.0,325.1,328.1142857142857,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,4,"combined:infectious,respiratory",1.0,True,9645.0,0.0,390392.0,400037.0,1220.0,331.5,328.06050420168066,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,5,"combined:infectious,respiratory",1.0,True,9525.0,0.0,390432.0,399957.0,1220.0,327.5,328.09411764705885,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,6,"combined:infectious,respiratory",1.0,True,9519.0,0.0,390434.0,399953.0,1220.0,327.3,328.09579831932774,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,7,"combined:infectious,respiratory",1.0,True,9579.0,0.0,390414.0,399993.0,1220.0,329.3,328.0789915966387,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,8,"combined:infectious,respiratory",1.0,True,9426.0,0.0,390465.0,399891.0,1220.0,324.2,328.1218487394958,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,9,"combined:infectious,respiratory",1.0,True,9501.0,0.0,390440.0,399941.0,1220.0,326.7,328.10084033613447,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,10,"combined:infectious,respiratory",1.0,True,9579.0,0.0,390414.0,399993.0,1220.0,329.3,328.0789915966387,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,11,"combined:infectious,respiratory",1.0,True,9564.0,0.0,390419.0,399983.0,1220.0,328.8,328.0831932773109,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,12,"combined:infectious,respiratory",1.0,True,9531.0,0.0,390430.0,399961.0,1220.0,327.7,328.0924369747899,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,13,"combined:infectious,respiratory",1.0,True,9408.0,0.0,390471.0,399879.0,1220.0,323.6,328.12689075630254,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,14,"combined:infectious,respiratory",1.0,True,9642.0,0.0,390393.0,400035.0,1220.0,331.4,328.0613445378151,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,15,"combined:infectious,respiratory",1.0,True,9579.0,0.0,390414.0,399993.0,1220.0,329.3,328.0789915966387,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,16,"combined:infectious,respiratory",1.0,True,9450.0,0.0,390457.0,399907.0,1220.0,325.0,328.11512605042014,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,17,"combined:infectious,respiratory",1.0,True,9582.0,0.0,390413.0,399995.0,1220.0,329.4,328.0781512605042,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,18,"combined:infectious,respiratory",1.0,True,9594.0,0.0,390409.0,400003.0,1220.0,329.8,328.0747899159664,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,10,10,19,"combined:infectious,respiratory",1.0,True,9624.0,0.0,390399.0,400023.0,1220.0,330.8,328.06638655462183,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,0,"combined:infectious,respiratory",0.95,True,19389.0,0.0,387044.0,406433.0,1240.0,333.15,328.00338983050847,0.60790273556231
+sembench-medical,infectious AND respiratory,full,20,20,1,"combined:infectious,respiratory",1.0,True,19323.0,0.0,387066.0,406389.0,1240.0,332.05,328.0220338983051,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,2,"combined:infectious,respiratory",1.0,True,19356.0,0.0,387055.0,406411.0,1240.0,332.6,328.01271186440675,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,3,"combined:infectious,respiratory",1.0,True,18819.0,0.0,387234.0,406053.0,1240.0,323.65,328.164406779661,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,4,"combined:infectious,respiratory",1.0,True,19191.0,0.0,387110.0,406301.0,1240.0,329.85,328.0593220338983,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,5,"combined:infectious,respiratory",1.0,True,19119.0,0.0,387134.0,406253.0,1240.0,328.65,328.07966101694916,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,6,"combined:infectious,respiratory",1.0,True,19017.0,0.0,387168.0,406185.0,1240.0,326.95,328.1084745762712,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,7,"combined:infectious,respiratory",0.95,True,19185.0,0.0,387112.0,406297.0,1240.0,329.75,328.06101694915253,0.60790273556231
+sembench-medical,infectious AND respiratory,full,20,20,8,"combined:infectious,respiratory",1.0,True,18915.0,0.0,387202.0,406117.0,1240.0,325.25,328.1372881355932,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,9,"combined:infectious,respiratory",1.0,True,18993.0,0.0,387176.0,406169.0,1240.0,326.55,328.1152542372881,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,10,"combined:infectious,respiratory",1.0,True,19005.0,0.0,387172.0,406177.0,1240.0,326.75,328.11186440677966,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,11,"combined:infectious,respiratory",1.0,True,19197.0,0.0,387108.0,406305.0,1240.0,329.95,328.05762711864406,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,12,"combined:infectious,respiratory",1.0,True,18948.0,0.0,387191.0,406139.0,1240.0,325.8,328.12796610169494,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,13,"combined:infectious,respiratory",1.0,True,18966.0,0.0,387185.0,406151.0,1240.0,326.1,328.1228813559322,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,14,"combined:infectious,respiratory",1.0,True,19155.0,0.0,387122.0,406277.0,1240.0,329.25,328.06949152542376,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,15,"combined:infectious,respiratory",1.0,True,19041.0,0.0,387160.0,406201.0,1240.0,327.35,328.10169491525426,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,16,"combined:infectious,respiratory",1.0,True,19002.0,0.0,387173.0,406175.0,1240.0,326.7,328.1127118644068,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,17,"combined:infectious,respiratory",1.0,True,19152.0,0.0,387123.0,406275.0,1240.0,329.2,328.0703389830509,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,18,"combined:infectious,respiratory",1.0,True,19188.0,0.0,387111.0,406299.0,1240.0,329.8,328.0601694915254,0.6060606060606061
+sembench-medical,infectious AND respiratory,full,20,20,19,"combined:infectious,respiratory",1.0,True,19038.0,0.0,387161.0,406199.0,1240.0,327.3,328.1025423728814,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,0,"combined:infectious,respiratory",1.0,True,5203.0,0.0,390390.0,395593.0,1206.0,331.7,328.05882352941177,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,1,"combined:infectious,respiratory",1.0,True,5164.0,0.0,390415.0,395579.0,1206.0,329.2,328.0798319327731,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,2,"combined:infectious,respiratory",1.0,True,5237.0,0.0,390360.0,395597.0,1206.0,334.7,328.03361344537814,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,3,"combined:infectious,respiratory",1.0,True,5091.0,0.0,390456.0,395547.0,1206.0,325.1,328.1142857142857,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,4,"combined:infectious,respiratory",1.0,True,5191.0,0.0,390392.0,395583.0,1206.0,331.5,328.06050420168066,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,5,"combined:infectious,respiratory",1.0,True,5189.0,0.0,390432.0,395621.0,1206.0,327.5,328.09411764705885,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,6,"combined:infectious,respiratory",1.0,True,5143.0,0.0,390434.0,395577.0,1206.0,327.3,328.09579831932774,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,7,"combined:infectious,respiratory",1.0,True,5169.0,0.0,390414.0,395583.0,1206.0,329.3,328.0789915966387,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,8,"combined:infectious,respiratory",1.0,True,5038.0,0.0,390465.0,395503.0,1206.0,324.2,328.1218487394958,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,9,"combined:infectious,respiratory",1.0,True,5113.0,0.0,390440.0,395553.0,1206.0,326.7,328.10084033613447,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,10,"combined:infectious,respiratory",1.0,True,5147.0,0.0,390414.0,395561.0,1206.0,329.3,328.0789915966387,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,11,"combined:infectious,respiratory",1.0,True,5152.0,0.0,390419.0,395571.0,1206.0,328.8,328.0831932773109,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,12,"combined:infectious,respiratory",1.0,True,5149.0,0.0,390430.0,395579.0,1206.0,327.7,328.0924369747899,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,13,"combined:infectious,respiratory",1.0,True,5066.0,0.0,390471.0,395537.0,1206.0,323.6,328.12689075630254,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,14,"combined:infectious,respiratory",1.0,True,5198.0,0.0,390393.0,395591.0,1206.0,331.4,328.0613445378151,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,15,"combined:infectious,respiratory",1.0,True,5175.0,0.0,390414.0,395589.0,1206.0,329.3,328.0789915966387,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,16,"combined:infectious,respiratory",1.0,True,5098.0,0.0,390457.0,395555.0,1206.0,325.0,328.11512605042014,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,17,"combined:infectious,respiratory",1.0,True,5210.0,0.0,390413.0,395623.0,1206.0,329.4,328.0781512605042,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,18,"combined:infectious,respiratory",1.0,True,5176.0,0.0,390409.0,395585.0,1206.0,329.8,328.0747899159664,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,10,19,"combined:infectious,respiratory",1.0,True,5200.0,0.0,390399.0,395599.0,1206.0,330.8,328.06638655462183,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,0,"sequential:respiratory,infectious",0.6666666666666666,False,8541.0,6092.0,446619.0,461252.0,1468.0,359.95,378.4906779661017,0.6116207951070337
+sembench-medical,infectious AND respiratory,cheap,3,20,1,"combined:infectious,respiratory",1.0,True,8503.0,0.0,387066.0,395569.0,1206.0,332.05,328.0220338983051,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,2,"combined:infectious,respiratory",1.0,True,8512.0,0.0,387055.0,395567.0,1206.0,332.6,328.01271186440675,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,3,"combined:infectious,respiratory",1.0,True,8345.0,0.0,387234.0,395579.0,1206.0,323.65,328.164406779661,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,4,"combined:infectious,respiratory",1.0,True,8477.0,0.0,387110.0,395587.0,1206.0,329.85,328.0593220338983,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,5,"combined:infectious,respiratory",1.0,True,8431.0,0.0,387134.0,395565.0,1206.0,328.65,328.07966101694916,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,6,"combined:infectious,respiratory",1.0,True,8417.0,0.0,387168.0,395585.0,1206.0,326.95,328.1084745762712,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,7,"combined:infectious,respiratory",1.0,True,8515.0,0.0,387112.0,395627.0,1206.0,329.75,328.06101694915253,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,8,"combined:infectious,respiratory",1.0,True,8407.0,0.0,387202.0,395609.0,1206.0,325.25,328.1372881355932,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,9,"combined:infectious,respiratory",1.0,True,8415.0,0.0,387176.0,395591.0,1206.0,326.55,328.1152542372881,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,10,"combined:infectious,respiratory",1.0,True,8433.0,0.0,387172.0,395605.0,1206.0,326.75,328.11186440677966,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,11,"combined:infectious,respiratory",1.0,True,8483.0,0.0,387108.0,395591.0,1206.0,329.95,328.05762711864406,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,12,"combined:infectious,respiratory",1.0,True,8378.0,0.0,387191.0,395569.0,1206.0,325.8,328.12796610169494,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,13,"combined:infectious,respiratory",1.0,True,8354.0,0.0,387185.0,395539.0,1206.0,326.1,328.1228813559322,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,14,"combined:infectious,respiratory",1.0,True,8479.0,0.0,387122.0,395601.0,1206.0,329.25,328.06949152542376,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,15,"combined:infectious,respiratory",1.0,True,8437.0,0.0,387160.0,395597.0,1206.0,327.35,328.10169491525426,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,16,"combined:infectious,respiratory",1.0,True,8404.0,0.0,387173.0,395577.0,1206.0,326.7,328.1127118644068,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,17,"combined:infectious,respiratory",1.0,True,8496.0,0.0,387123.0,395619.0,1206.0,329.2,328.0703389830509,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,18,"combined:infectious,respiratory",1.0,True,8510.0,0.0,387111.0,395621.0,1206.0,329.8,328.0601694915254,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,3,20,19,"combined:infectious,respiratory",1.0,True,8426.0,0.0,387161.0,395587.0,1206.0,327.3,328.1025423728814,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,0,"combined:infectious,respiratory",1.0,True,6493.0,0.0,390390.0,396883.0,1210.0,331.7,328.05882352941177,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,1,"combined:infectious,respiratory",1.0,True,6420.0,0.0,390415.0,396835.0,1210.0,329.2,328.0798319327731,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,2,"combined:infectious,respiratory",1.0,True,6531.0,0.0,390360.0,396891.0,1210.0,334.7,328.03361344537814,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,3,"combined:infectious,respiratory",1.0,True,6361.0,0.0,390456.0,396817.0,1210.0,325.1,328.1142857142857,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,4,"combined:infectious,respiratory",1.0,True,6415.0,0.0,390392.0,396807.0,1210.0,331.5,328.06050420168066,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,5,"combined:infectious,respiratory",1.0,True,6443.0,0.0,390432.0,396875.0,1210.0,327.5,328.09411764705885,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,6,"combined:infectious,respiratory",1.0,True,6403.0,0.0,390434.0,396837.0,1210.0,327.3,328.09579831932774,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,7,"combined:infectious,respiratory",1.0,True,6383.0,0.0,390414.0,396797.0,1210.0,329.3,328.0789915966387,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,8,"combined:infectious,respiratory",1.0,True,6266.0,0.0,390465.0,396731.0,1210.0,324.2,328.1218487394958,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,9,"combined:infectious,respiratory",1.0,True,6373.0,0.0,390440.0,396813.0,1210.0,326.7,328.10084033613447,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,10,"combined:infectious,respiratory",1.0,True,6443.0,0.0,390414.0,396857.0,1210.0,329.3,328.0789915966387,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,11,"combined:infectious,respiratory",1.0,True,6418.0,0.0,390419.0,396837.0,1210.0,328.8,328.0831932773109,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,12,"combined:infectious,respiratory",1.0,True,6441.0,0.0,390430.0,396871.0,1210.0,327.7,328.0924369747899,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,13,"combined:infectious,respiratory",1.0,True,6320.0,0.0,390471.0,396791.0,1210.0,323.6,328.12689075630254,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,14,"combined:infectious,respiratory",1.0,True,6468.0,0.0,390393.0,396861.0,1210.0,331.4,328.0613445378151,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,15,"combined:infectious,respiratory",1.0,True,6453.0,0.0,390414.0,396867.0,1210.0,329.3,328.0789915966387,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,16,"combined:infectious,respiratory",1.0,True,6344.0,0.0,390457.0,396801.0,1210.0,325.0,328.11512605042014,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,17,"combined:infectious,respiratory",1.0,True,6432.0,0.0,390413.0,396845.0,1210.0,329.4,328.0781512605042,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,18,"combined:infectious,respiratory",1.0,True,6416.0,0.0,390409.0,396825.0,1210.0,329.8,328.0747899159664,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,10,19,"combined:infectious,respiratory",1.0,True,6442.0,0.0,390399.0,396841.0,1210.0,330.8,328.06638655462183,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,0,"sequential:respiratory,infectious",0.8,False,9861.0,5097.0,446619.0,461577.0,1469.0,367.77,378.4906779661017,0.6116207951070337
+sembench-medical,infectious AND respiratory,cheap,5,20,1,"combined:infectious,respiratory",1.0,True,9775.0,0.0,387066.0,396841.0,1210.0,332.05,328.0220338983051,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,2,"combined:infectious,respiratory",1.0,True,9796.0,0.0,387055.0,396851.0,1210.0,332.6,328.01271186440675,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,3,"combined:infectious,respiratory",1.0,True,9583.0,0.0,387234.0,396817.0,1210.0,323.65,328.164406779661,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,4,"combined:infectious,respiratory",1.0,True,9779.0,0.0,387110.0,396889.0,1210.0,329.85,328.0593220338983,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,5,"combined:infectious,respiratory",1.0,True,9643.0,0.0,387134.0,396777.0,1210.0,328.65,328.07966101694916,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,6,"combined:infectious,respiratory",1.0,True,9653.0,0.0,387168.0,396821.0,1210.0,326.95,328.1084745762712,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,7,"combined:infectious,respiratory",1.0,True,9759.0,0.0,387112.0,396871.0,1210.0,329.75,328.06101694915253,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,8,"combined:infectious,respiratory",1.0,True,9607.0,0.0,387202.0,396809.0,1210.0,325.25,328.1372881355932,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,9,"combined:infectious,respiratory",1.0,True,9667.0,0.0,387176.0,396843.0,1210.0,326.55,328.1152542372881,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,10,"combined:infectious,respiratory",1.0,True,9663.0,0.0,387172.0,396835.0,1210.0,326.75,328.11186440677966,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,11,"combined:infectious,respiratory",1.0,True,9701.0,0.0,387108.0,396809.0,1210.0,329.95,328.05762711864406,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,12,"combined:infectious,respiratory",1.0,True,9614.0,0.0,387191.0,396805.0,1210.0,325.8,328.12796610169494,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,13,"combined:infectious,respiratory",1.0,True,9612.0,0.0,387185.0,396797.0,1210.0,326.1,328.1228813559322,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,14,"combined:infectious,respiratory",1.0,True,9743.0,0.0,387122.0,396865.0,1210.0,329.25,328.06949152542376,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,15,"combined:infectious,respiratory",1.0,True,9711.0,0.0,387160.0,396871.0,1210.0,327.35,328.10169491525426,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,16,"combined:infectious,respiratory",1.0,True,9640.0,0.0,387173.0,396813.0,1210.0,326.7,328.1127118644068,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,17,"combined:infectious,respiratory",1.0,True,9798.0,0.0,387123.0,396921.0,1210.0,329.2,328.0703389830509,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,18,"combined:infectious,respiratory",1.0,True,9758.0,0.0,387111.0,396869.0,1210.0,329.8,328.0601694915254,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,5,20,19,"combined:infectious,respiratory",1.0,True,9682.0,0.0,387161.0,396843.0,1210.0,327.3,328.1025423728814,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,0,"combined:infectious,respiratory",1.0,True,9651.0,0.0,390390.0,400041.0,1220.0,331.7,328.05882352941177,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,1,"combined:infectious,respiratory",1.0,True,9576.0,0.0,390415.0,399991.0,1220.0,329.2,328.0798319327731,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,2,"combined:infectious,respiratory",1.0,True,9741.0,0.0,390360.0,400101.0,1220.0,334.7,328.03361344537814,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,3,"combined:infectious,respiratory",1.0,True,9453.0,0.0,390456.0,399909.0,1220.0,325.1,328.1142857142857,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,4,"combined:infectious,respiratory",1.0,True,9645.0,0.0,390392.0,400037.0,1220.0,331.5,328.06050420168066,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,5,"combined:infectious,respiratory",1.0,True,9525.0,0.0,390432.0,399957.0,1220.0,327.5,328.09411764705885,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,6,"combined:infectious,respiratory",1.0,True,9519.0,0.0,390434.0,399953.0,1220.0,327.3,328.09579831932774,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,7,"combined:infectious,respiratory",1.0,True,9579.0,0.0,390414.0,399993.0,1220.0,329.3,328.0789915966387,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,8,"combined:infectious,respiratory",1.0,True,9426.0,0.0,390465.0,399891.0,1220.0,324.2,328.1218487394958,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,9,"combined:infectious,respiratory",1.0,True,9501.0,0.0,390440.0,399941.0,1220.0,326.7,328.10084033613447,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,10,"combined:infectious,respiratory",1.0,True,9579.0,0.0,390414.0,399993.0,1220.0,329.3,328.0789915966387,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,11,"combined:infectious,respiratory",1.0,True,9564.0,0.0,390419.0,399983.0,1220.0,328.8,328.0831932773109,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,12,"combined:infectious,respiratory",1.0,True,9531.0,0.0,390430.0,399961.0,1220.0,327.7,328.0924369747899,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,13,"combined:infectious,respiratory",1.0,True,9408.0,0.0,390471.0,399879.0,1220.0,323.6,328.12689075630254,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,14,"combined:infectious,respiratory",1.0,True,9642.0,0.0,390393.0,400035.0,1220.0,331.4,328.0613445378151,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,15,"combined:infectious,respiratory",1.0,True,9579.0,0.0,390414.0,399993.0,1220.0,329.3,328.0789915966387,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,16,"combined:infectious,respiratory",1.0,True,9450.0,0.0,390457.0,399907.0,1220.0,325.0,328.11512605042014,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,17,"combined:infectious,respiratory",1.0,True,9582.0,0.0,390413.0,399995.0,1220.0,329.4,328.0781512605042,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,18,"combined:infectious,respiratory",1.0,True,9594.0,0.0,390409.0,400003.0,1220.0,329.8,328.0747899159664,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,10,19,"combined:infectious,respiratory",1.0,True,9624.0,0.0,390399.0,400023.0,1220.0,330.8,328.06638655462183,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,0,"sequential:respiratory,infectious",0.9,False,13043.0,3506.0,446619.0,463168.0,1474.0,366.85,378.4906779661017,0.6116207951070337
+sembench-medical,infectious AND respiratory,cheap,10,20,1,"combined:infectious,respiratory",1.0,True,12999.0,0.0,387066.0,400065.0,1220.0,332.05,328.0220338983051,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,2,"combined:infectious,respiratory",1.0,True,12914.0,0.0,387055.0,399969.0,1220.0,332.6,328.01271186440675,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,3,"combined:infectious,respiratory",1.0,True,12677.0,0.0,387234.0,399911.0,1220.0,323.65,328.164406779661,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,4,"combined:infectious,respiratory",1.0,True,12919.0,0.0,387110.0,400029.0,1220.0,329.85,328.0593220338983,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,5,"combined:infectious,respiratory",1.0,True,12831.0,0.0,387134.0,399965.0,1220.0,328.65,328.07966101694916,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,6,"combined:infectious,respiratory",1.0,True,12751.0,0.0,387168.0,399919.0,1220.0,326.95,328.1084745762712,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,7,"combined:infectious,respiratory",1.0,True,12907.0,0.0,387112.0,400019.0,1220.0,329.75,328.06101694915253,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,8,"combined:infectious,respiratory",1.0,True,12755.0,0.0,387202.0,399957.0,1220.0,325.25,328.1372881355932,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,9,"combined:infectious,respiratory",1.0,True,12771.0,0.0,387176.0,399947.0,1220.0,326.55,328.1152542372881,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,10,"combined:infectious,respiratory",1.0,True,12783.0,0.0,387172.0,399955.0,1220.0,326.75,328.11186440677966,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,11,"combined:infectious,respiratory",1.0,True,12929.0,0.0,387108.0,400037.0,1220.0,329.95,328.05762711864406,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,12,"combined:infectious,respiratory",1.0,True,12682.0,0.0,387191.0,399873.0,1220.0,325.8,328.12796610169494,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,13,"combined:infectious,respiratory",1.0,True,12760.0,0.0,387185.0,399945.0,1220.0,326.1,328.1228813559322,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,14,"combined:infectious,respiratory",1.0,True,12847.0,0.0,387122.0,399969.0,1220.0,329.25,328.06949152542376,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,15,"combined:infectious,respiratory",1.0,True,12827.0,0.0,387160.0,399987.0,1220.0,327.35,328.10169491525426,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,16,"combined:infectious,respiratory",1.0,True,12786.0,0.0,387173.0,399959.0,1220.0,326.7,328.1127118644068,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,17,"combined:infectious,respiratory",1.0,True,12878.0,0.0,387123.0,400001.0,1220.0,329.2,328.0703389830509,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,18,"combined:infectious,respiratory",1.0,True,12860.0,0.0,387111.0,399971.0,1220.0,329.8,328.0601694915254,0.6060606060606061
+sembench-medical,infectious AND respiratory,cheap,10,20,19,"combined:infectious,respiratory",1.0,True,12844.0,0.0,387161.0,400005.0,1220.0,327.3,328.1025423728814,0.6060606060606061
+sembench-medical,infectious AND fever AND skin,full,10,10,0,"combined:infectious,fever,skin",1.0,True,13008.0,0.0,410620.0,423628.0,1230.0,348.7,345.05882352941177,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,10,10,1,"sequential:skin,fever,infectious",1.0,True,12908.0,0.0,470394.0,483302.0,1541.0,345.82,395.2890756302521,0.823529411764706
+sembench-medical,infectious AND fever AND skin,full,10,10,2,"combined:infectious,fever,skin",1.0,True,13128.0,0.0,410590.0,423718.0,1230.0,351.7,345.03361344537814,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,10,10,3,"sequential:skin,fever,infectious",0.9,False,12744.0,0.0,468894.0,481638.0,1536.0,496.96000000000004,394.0285714285714,0.823529411764706
+sembench-medical,infectious AND fever AND skin,full,10,10,4,"combined:infectious,fever,skin",1.0,True,13000.0,0.0,410622.0,423622.0,1230.0,348.5,345.06050420168066,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,10,10,5,"combined:infectious,fever,skin",1.0,True,12840.0,0.0,410662.0,423502.0,1230.0,344.5,345.09411764705885,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,10,10,6,"sequential:skin,fever,infectious",1.0,True,12832.0,0.0,470728.0,483560.0,1542.0,312.3,395.56974789915967,0.823529411764706
+sembench-medical,infectious AND fever AND skin,full,10,10,7,"combined:infectious,fever,skin",1.0,True,12912.0,0.0,410644.0,423556.0,1230.0,346.3,345.0789915966387,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,10,10,8,"combined:infectious,fever,skin",1.0,True,12708.0,0.0,410695.0,423403.0,1230.0,341.2,345.1218487394958,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,10,10,9,"combined:infectious,fever,skin",1.0,True,12808.0,0.0,410670.0,423478.0,1230.0,343.7,345.10084033613447,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,10,10,10,"sequential:skin,fever,infectious",1.0,True,12912.0,0.0,470708.0,483620.0,1542.0,314.3,395.5529411764706,0.823529411764706
+sembench-medical,infectious AND fever AND skin,full,10,10,11,"combined:infectious,fever,skin",1.0,True,12892.0,0.0,410649.0,423541.0,1230.0,345.8,345.0831932773109,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,10,10,12,"sequential:skin,fever,infectious",1.0,True,12848.0,0.0,470724.0,483572.0,1542.0,312.7,395.56638655462183,0.823529411764706
+sembench-medical,infectious AND fever AND skin,full,10,10,13,"combined:infectious,fever,skin",1.0,True,12684.0,0.0,410701.0,423385.0,1230.0,340.6,345.12689075630254,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,10,10,14,"combined:infectious,fever,skin",1.0,True,12996.0,0.0,410623.0,423619.0,1230.0,348.4,345.0613445378151,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,10,10,15,"sequential:skin,fever,infectious",1.0,True,12912.0,0.0,470708.0,483620.0,1542.0,314.3,395.5529411764706,0.823529411764706
+sembench-medical,infectious AND fever AND skin,full,10,10,16,"sequential:skin,fever,infectious",1.0,True,12740.0,0.0,470450.0,483190.0,1541.0,341.2,395.33613445378154,0.823529411764706
+sembench-medical,infectious AND fever AND skin,full,10,10,17,"combined:infectious,fever,skin",1.0,True,12916.0,0.0,410643.0,423559.0,1230.0,346.4,345.0781512605042,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,10,10,18,"sequential:skin,infectious,fever",1.0,True,12932.0,0.0,507542.0,520474.0,1660.0,346.28000000000003,426.50588235294117,0.823529411764706
+sembench-medical,infectious AND fever AND skin,full,10,10,19,"sequential:skin,fever,infectious",1.0,True,12972.0,0.0,470377.0,483349.0,1541.0,347.58000000000004,395.2747899159664,0.823529411764706
+sembench-medical,infectious AND fever AND skin,full,20,20,0,"combined:infectious,fever,skin",1.0,True,26132.0,0.0,407104.0,433236.0,1260.0,350.15,345.00338983050847,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,1,"combined:infectious,fever,skin",1.0,True,26044.0,0.0,407126.0,433170.0,1260.0,349.05,345.0220338983051,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,2,"combined:infectious,fever,skin",1.0,True,26088.0,0.0,407115.0,433203.0,1260.0,349.6,345.01271186440675,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,3,"combined:infectious,fever,skin",0.95,True,25372.0,0.0,407294.0,432666.0,1260.0,340.65,345.164406779661,0.8095238095238095
+sembench-medical,infectious AND fever AND skin,full,20,20,4,"combined:infectious,fever,skin",1.0,True,25868.0,0.0,407170.0,433038.0,1260.0,346.85,345.0593220338983,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,5,"combined:infectious,fever,skin",1.0,True,25772.0,0.0,407194.0,432966.0,1260.0,345.65,345.07966101694916,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,6,"combined:infectious,fever,skin",1.0,True,25636.0,0.0,407228.0,432864.0,1260.0,343.95,345.1084745762712,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,7,"combined:infectious,fever,skin",1.0,True,25860.0,0.0,407172.0,433032.0,1260.0,346.75,345.06101694915253,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,8,"combined:infectious,fever,skin",1.0,True,25500.0,0.0,407262.0,432762.0,1260.0,342.25,345.1372881355932,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,9,"combined:infectious,fever,skin",1.0,True,25604.0,0.0,407236.0,432840.0,1260.0,343.55,345.1152542372881,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,10,"combined:infectious,fever,skin",1.0,True,25620.0,0.0,407232.0,432852.0,1260.0,343.75,345.11186440677966,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,11,"combined:infectious,fever,skin",1.0,True,25876.0,0.0,407168.0,433044.0,1260.0,346.95,345.05762711864406,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,12,"combined:infectious,fever,skin",1.0,True,25544.0,0.0,407251.0,432795.0,1260.0,342.8,345.12796610169494,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,13,"combined:infectious,fever,skin",1.0,True,25568.0,0.0,407245.0,432813.0,1260.0,343.1,345.1228813559322,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,14,"combined:infectious,fever,skin",1.0,True,25820.0,0.0,407182.0,433002.0,1260.0,346.25,345.06949152542376,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,15,"combined:infectious,fever,skin",1.0,True,25668.0,0.0,407220.0,432888.0,1260.0,344.35,345.10169491525426,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,16,"combined:infectious,fever,skin",1.0,True,25616.0,0.0,407233.0,432849.0,1260.0,343.7,345.1127118644068,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,17,"combined:infectious,fever,skin",1.0,True,25816.0,0.0,407183.0,432999.0,1260.0,346.2,345.0703389830509,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,18,"combined:infectious,fever,skin",1.0,True,25864.0,0.0,407171.0,433035.0,1260.0,346.8,345.0601694915254,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,full,20,20,19,"combined:infectious,fever,skin",1.0,True,25664.0,0.0,407221.0,432885.0,1260.0,344.3,345.1025423728814,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,10,0,"combined:infectious,fever,skin",1.0,True,6322.0,0.0,410620.0,416942.0,1209.0,348.7,345.05882352941177,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,10,1,"sequential:skin,fever,infectious",1.0,True,6276.0,2521.0,470394.0,479191.0,1528.0,343.4,395.2890756302521,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,3,10,2,"combined:infectious,fever,skin",1.0,True,6358.0,0.0,410590.0,416948.0,1209.0,351.7,345.03361344537814,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,10,3,"combined:infectious,fever,skin",1.0,True,6187.0,0.0,410686.0,416873.0,1209.0,342.1,345.1142857142857,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,10,4,"combined:infectious,fever,skin",1.0,True,6305.0,0.0,410622.0,416927.0,1209.0,348.5,345.06050420168066,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,10,5,"combined:infectious,fever,skin",1.0,True,6322.0,0.0,410662.0,416984.0,1209.0,344.5,345.09411764705885,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,10,6,"sequential:skin,fever,infectious",1.0,True,6254.0,2188.0,470728.0,479170.0,1528.0,311.6666666666667,395.56974789915967,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,3,10,7,"combined:infectious,fever,skin",1.0,True,6283.0,0.0,410644.0,416927.0,1209.0,346.3,345.0789915966387,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,10,8,"combined:infectious,fever,skin",1.0,True,6112.0,0.0,410695.0,416807.0,1209.0,341.2,345.1218487394958,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,10,9,"combined:infectious,fever,skin",1.0,True,6212.0,0.0,410670.0,416882.0,1209.0,343.7,345.10084033613447,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,10,10,"sequential:skin,fever,infectious",1.0,True,6250.0,2216.0,470708.0,479174.0,1528.0,309.0,395.5529411764706,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,3,10,11,"combined:infectious,fever,skin",1.0,True,6260.0,0.0,410649.0,416909.0,1209.0,345.8,345.0831932773109,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,10,12,"sequential:skin,fever,infectious",1.0,True,6261.0,2191.0,470724.0,479176.0,1528.0,312.0,395.56638655462183,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,3,10,13,"combined:infectious,fever,skin",1.0,True,6157.0,0.0,410701.0,416858.0,1209.0,340.6,345.12689075630254,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,10,14,"combined:infectious,fever,skin",1.0,True,6316.0,0.0,410623.0,416939.0,1209.0,348.4,345.0613445378151,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,10,15,"sequential:skin,fever,infectious",1.0,True,6292.0,2202.0,470708.0,479202.0,1528.0,313.6666666666667,395.5529411764706,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,3,10,16,"sequential:skin,fever,infectious",1.0,True,6198.0,2477.0,470450.0,479125.0,1528.0,339.0,395.33613445378154,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,3,10,17,"combined:infectious,fever,skin",1.0,True,6344.0,0.0,410643.0,416987.0,1209.0,346.4,345.0781512605042,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,10,18,"sequential:skin,infectious,fever",1.0,True,6291.0,2209.0,507542.0,516042.0,1646.0,344.3,426.50588235294117,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,3,10,19,"sequential:skin,fever,infectious",1.0,True,6322.0,2528.0,470377.0,479227.0,1528.0,347.06666666666666,395.2747899159664,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,3,20,0,"combined:infectious,fever,skin",1.0,True,9826.0,0.0,407104.0,416930.0,1209.0,350.15,345.00338983050847,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,1,"combined:infectious,fever,skin",1.0,True,9780.0,0.0,407126.0,416906.0,1209.0,349.05,345.0220338983051,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,2,"combined:infectious,fever,skin",1.0,True,9788.0,0.0,407115.0,416903.0,1209.0,349.6,345.01271186440675,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,3,"combined:infectious,fever,skin",1.0,True,9627.0,0.0,407294.0,416921.0,1209.0,340.65,345.164406779661,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,4,"combined:infectious,fever,skin",1.0,True,9763.0,0.0,407170.0,416933.0,1209.0,346.85,345.0593220338983,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,5,"combined:infectious,fever,skin",1.0,True,9706.0,0.0,407194.0,416900.0,1209.0,345.65,345.07966101694916,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,6,"combined:infectious,fever,skin",1.0,True,9702.0,0.0,407228.0,416930.0,1209.0,343.95,345.1084745762712,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,7,"combined:infectious,fever,skin",1.0,True,9821.0,0.0,407172.0,416993.0,1209.0,346.75,345.06101694915253,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,8,"combined:infectious,fever,skin",1.0,True,9704.0,0.0,407262.0,416966.0,1209.0,342.25,345.1372881355932,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,9,"combined:infectious,fever,skin",1.0,True,9703.0,0.0,407236.0,416939.0,1209.0,343.55,345.1152542372881,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,10,"combined:infectious,fever,skin",1.0,True,9728.0,0.0,407232.0,416960.0,1209.0,343.75,345.11186440677966,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,11,"combined:infectious,fever,skin",1.0,True,9771.0,0.0,407168.0,416939.0,1209.0,346.95,345.05762711864406,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,12,"combined:infectious,fever,skin",1.0,True,9655.0,0.0,407251.0,416906.0,1209.0,342.8,345.12796610169494,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,13,"combined:infectious,fever,skin",1.0,True,9616.0,0.0,407245.0,416861.0,1209.0,343.1,345.1228813559322,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,14,"combined:infectious,fever,skin",1.0,True,9772.0,0.0,407182.0,416954.0,1209.0,346.25,345.06949152542376,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,15,"combined:infectious,fever,skin",1.0,True,9728.0,0.0,407220.0,416948.0,1209.0,344.35,345.10169491525426,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,16,"combined:infectious,fever,skin",1.0,True,9685.0,0.0,407233.0,416918.0,1209.0,343.7,345.1127118644068,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,17,"combined:infectious,fever,skin",1.0,True,9798.0,0.0,407183.0,416981.0,1209.0,346.2,345.0703389830509,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,18,"combined:infectious,fever,skin",1.0,True,9813.0,0.0,407171.0,416984.0,1209.0,346.8,345.0601694915254,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,3,20,19,"combined:infectious,fever,skin",1.0,True,9712.0,0.0,407221.0,416933.0,1209.0,344.3,345.1025423728814,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,10,0,"combined:infectious,fever,skin",1.0,True,8261.0,0.0,410620.0,418881.0,1215.0,348.7,345.05882352941177,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,10,1,"sequential:skin,fever,infectious",1.0,True,8164.0,1578.0,470394.0,480136.0,1531.0,344.28000000000003,395.2890756302521,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,5,10,2,"combined:infectious,fever,skin",1.0,True,8303.0,0.0,410590.0,418893.0,1215.0,351.7,345.03361344537814,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,10,3,"sequential:skin,fever,infectious",0.8,False,8096.0,2160.0,468894.0,479150.0,1528.0,436.0,394.0285714285714,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,5,10,4,"combined:infectious,fever,skin",1.0,True,8145.0,0.0,410622.0,418767.0,1215.0,348.5,345.06050420168066,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,10,5,"combined:infectious,fever,skin",1.0,True,8207.0,0.0,410662.0,418869.0,1215.0,344.5,345.09411764705885,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,10,6,"sequential:skin,fever,infectious",1.0,True,8148.0,1558.0,470728.0,480434.0,1532.0,313.0,395.56974789915967,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,5,10,7,"combined:infectious,fever,skin",1.0,True,8108.0,0.0,410644.0,418752.0,1215.0,346.3,345.0789915966387,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,10,8,"combined:infectious,fever,skin",1.0,True,7958.0,0.0,410695.0,418653.0,1215.0,341.2,345.1218487394958,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,10,9,"combined:infectious,fever,skin",1.0,True,8106.0,0.0,410670.0,418776.0,1215.0,343.7,345.10084033613447,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,10,10,"sequential:skin,fever,infectious",1.0,True,8198.0,1568.0,470708.0,480474.0,1532.0,315.0,395.5529411764706,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,5,10,11,"combined:infectious,fever,skin",1.0,True,8163.0,0.0,410649.0,418812.0,1215.0,345.8,345.0831932773109,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,10,12,"sequential:skin,fever,infectious",1.0,True,8203.0,1545.0,470724.0,480472.0,1532.0,316.4,395.56638655462183,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,5,10,13,"combined:infectious,fever,skin",1.0,True,8042.0,0.0,410701.0,418743.0,1215.0,340.6,345.12689075630254,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,10,14,"combined:infectious,fever,skin",1.0,True,8225.0,0.0,410623.0,418848.0,1215.0,348.4,345.0613445378151,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,10,15,"sequential:skin,fever,infectious",1.0,True,8213.0,1563.0,470708.0,480484.0,1532.0,316.0,395.5529411764706,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,5,10,16,"sequential:skin,fever,infectious",1.0,True,8071.0,1854.0,470450.0,480375.0,1532.0,340.53999999999996,395.33613445378154,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,5,10,17,"combined:infectious,fever,skin",1.0,True,8181.0,0.0,410643.0,418824.0,1215.0,346.4,345.0781512605042,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,10,18,"sequential:skin,infectious,fever",1.0,True,8155.0,1589.0,507542.0,517286.0,1650.0,342.98,426.50588235294117,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,5,10,19,"sequential:skin,fever,infectious",1.0,True,8189.0,1591.0,470377.0,480157.0,1531.0,344.94,395.2747899159664,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,5,20,0,"combined:infectious,fever,skin",1.0,True,11810.0,0.0,407104.0,418914.0,1215.0,350.15,345.00338983050847,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,1,"combined:infectious,fever,skin",1.0,True,11692.0,0.0,407126.0,418818.0,1215.0,349.05,345.0220338983051,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,2,"combined:infectious,fever,skin",1.0,True,11718.0,0.0,407115.0,418833.0,1215.0,349.6,345.01271186440675,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,3,"combined:infectious,fever,skin",1.0,True,11488.0,0.0,407294.0,418782.0,1215.0,340.65,345.164406779661,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,4,"combined:infectious,fever,skin",1.0,True,11720.0,0.0,407170.0,418890.0,1215.0,346.85,345.0593220338983,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,5,"combined:infectious,fever,skin",1.0,True,11528.0,0.0,407194.0,418722.0,1215.0,345.65,345.07966101694916,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,6,"combined:infectious,fever,skin",1.0,True,11560.0,0.0,407228.0,418788.0,1215.0,343.95,345.1084745762712,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,7,"combined:infectious,fever,skin",1.0,True,11691.0,0.0,407172.0,418863.0,1215.0,346.75,345.06101694915253,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,8,"combined:infectious,fever,skin",1.0,True,11508.0,0.0,407262.0,418770.0,1215.0,342.25,345.1372881355932,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,9,"combined:infectious,fever,skin",1.0,True,11585.0,0.0,407236.0,418821.0,1215.0,343.55,345.1152542372881,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,10,"combined:infectious,fever,skin",1.0,True,11577.0,0.0,407232.0,418809.0,1215.0,343.75,345.11186440677966,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,11,"combined:infectious,fever,skin",1.0,True,11602.0,0.0,407168.0,418770.0,1215.0,346.95,345.05762711864406,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,12,"combined:infectious,fever,skin",1.0,True,11513.0,0.0,407251.0,418764.0,1215.0,342.8,345.12796610169494,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,13,"combined:infectious,fever,skin",1.0,True,11507.0,0.0,407245.0,418752.0,1215.0,343.1,345.1228813559322,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,14,"combined:infectious,fever,skin",1.0,True,11672.0,0.0,407182.0,418854.0,1215.0,346.25,345.06949152542376,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,15,"combined:infectious,fever,skin",1.0,True,11643.0,0.0,407220.0,418863.0,1215.0,344.35,345.10169491525426,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,16,"combined:infectious,fever,skin",1.0,True,11543.0,0.0,407233.0,418776.0,1215.0,343.7,345.1127118644068,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,17,"combined:infectious,fever,skin",1.0,True,11755.0,0.0,407183.0,418938.0,1215.0,346.2,345.0703389830509,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,18,"combined:infectious,fever,skin",1.0,True,11689.0,0.0,407171.0,418860.0,1215.0,346.8,345.0601694915254,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,5,20,19,"combined:infectious,fever,skin",1.0,True,11600.0,0.0,407221.0,418821.0,1215.0,344.3,345.1025423728814,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,10,0,"combined:infectious,fever,skin",1.0,True,13008.0,0.0,410620.0,423628.0,1230.0,348.7,345.05882352941177,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,10,1,"sequential:skin,fever,infectious",1.0,True,12908.0,0.0,470394.0,483302.0,1541.0,345.82,395.2890756302521,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,10,10,2,"combined:infectious,fever,skin",1.0,True,13128.0,0.0,410590.0,423718.0,1230.0,351.7,345.03361344537814,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,10,3,"sequential:skin,fever,infectious",0.9,False,12744.0,0.0,468894.0,481638.0,1536.0,434.74,394.0285714285714,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,10,10,4,"combined:infectious,fever,skin",1.0,True,13000.0,0.0,410622.0,423622.0,1230.0,348.5,345.06050420168066,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,10,5,"combined:infectious,fever,skin",1.0,True,12840.0,0.0,410662.0,423502.0,1230.0,344.5,345.09411764705885,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,10,6,"sequential:skin,fever,infectious",1.0,True,12832.0,0.0,470728.0,483560.0,1542.0,312.3,395.56974789915967,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,10,10,7,"combined:infectious,fever,skin",1.0,True,12912.0,0.0,410644.0,423556.0,1230.0,346.3,345.0789915966387,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,10,8,"combined:infectious,fever,skin",1.0,True,12708.0,0.0,410695.0,423403.0,1230.0,341.2,345.1218487394958,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,10,9,"combined:infectious,fever,skin",1.0,True,12808.0,0.0,410670.0,423478.0,1230.0,343.7,345.10084033613447,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,10,10,"sequential:skin,fever,infectious",1.0,True,12912.0,0.0,470708.0,483620.0,1542.0,314.3,395.5529411764706,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,10,10,11,"combined:infectious,fever,skin",1.0,True,12892.0,0.0,410649.0,423541.0,1230.0,345.8,345.0831932773109,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,10,12,"sequential:skin,fever,infectious",1.0,True,12848.0,0.0,470724.0,483572.0,1542.0,312.7,395.56638655462183,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,10,10,13,"combined:infectious,fever,skin",1.0,True,12684.0,0.0,410701.0,423385.0,1230.0,340.6,345.12689075630254,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,10,14,"combined:infectious,fever,skin",1.0,True,12996.0,0.0,410623.0,423619.0,1230.0,348.4,345.0613445378151,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,10,15,"sequential:skin,fever,infectious",1.0,True,12912.0,0.0,470708.0,483620.0,1542.0,314.3,395.5529411764706,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,10,10,16,"sequential:skin,fever,infectious",1.0,True,12740.0,0.0,470450.0,483190.0,1541.0,341.2,395.33613445378154,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,10,10,17,"combined:infectious,fever,skin",1.0,True,12916.0,0.0,410643.0,423559.0,1230.0,346.4,345.0781512605042,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,10,18,"sequential:skin,infectious,fever",1.0,True,12932.0,0.0,507542.0,520474.0,1660.0,346.28000000000003,426.50588235294117,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,10,10,19,"sequential:skin,fever,infectious",1.0,True,12972.0,0.0,470377.0,483349.0,1541.0,347.58000000000004,395.2747899159664,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,10,20,0,"combined:infectious,fever,skin",1.0,True,16593.0,0.0,407104.0,423697.0,1230.0,350.15,345.00338983050847,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,1,"combined:infectious,fever,skin",1.0,True,16538.0,0.0,407126.0,423664.0,1230.0,349.05,345.0220338983051,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,2,"combined:infectious,fever,skin",1.0,True,16405.0,0.0,407115.0,423520.0,1230.0,349.6,345.01271186440675,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,3,"sequential:skin,fever,infectious",0.9,False,16139.0,4311.0,464878.0,485328.0,1547.0,419.37,393.96440677966103,0.823529411764706
+sembench-medical,infectious AND fever AND skin,cheap,10,20,4,"combined:infectious,fever,skin",1.0,True,16440.0,0.0,407170.0,423610.0,1230.0,346.85,345.0593220338983,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,5,"combined:infectious,fever,skin",1.0,True,16320.0,0.0,407194.0,423514.0,1230.0,345.65,345.07966101694916,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,6,"combined:infectious,fever,skin",1.0,True,16217.0,0.0,407228.0,423445.0,1230.0,343.95,345.1084745762712,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,7,"combined:infectious,fever,skin",1.0,True,16423.0,0.0,407172.0,423595.0,1230.0,346.75,345.06101694915253,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,8,"combined:infectious,fever,skin",1.0,True,16240.0,0.0,407262.0,423502.0,1230.0,342.25,345.1372881355932,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,9,"combined:infectious,fever,skin",1.0,True,16251.0,0.0,407236.0,423487.0,1230.0,343.55,345.1152542372881,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,10,"combined:infectious,fever,skin",1.0,True,16267.0,0.0,407232.0,423499.0,1230.0,343.75,345.11186440677966,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,11,"combined:infectious,fever,skin",1.0,True,16454.0,0.0,407168.0,423622.0,1230.0,346.95,345.05762711864406,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,12,"combined:infectious,fever,skin",1.0,True,16125.0,0.0,407251.0,423376.0,1230.0,342.8,345.12796610169494,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,13,"combined:infectious,fever,skin",1.0,True,16239.0,0.0,407245.0,423484.0,1230.0,343.1,345.1228813559322,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,14,"combined:infectious,fever,skin",1.0,True,16338.0,0.0,407182.0,423520.0,1230.0,346.25,345.06949152542376,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,15,"combined:infectious,fever,skin",1.0,True,16327.0,0.0,407220.0,423547.0,1230.0,344.35,345.10169491525426,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,16,"combined:infectious,fever,skin",1.0,True,16272.0,0.0,407233.0,423505.0,1230.0,343.7,345.1127118644068,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,17,"combined:infectious,fever,skin",1.0,True,16385.0,0.0,407183.0,423568.0,1230.0,346.2,345.0703389830509,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,18,"combined:infectious,fever,skin",1.0,True,16352.0,0.0,407171.0,423523.0,1230.0,346.8,345.0601694915254,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,cheap,10,20,19,"combined:infectious,fever,skin",1.0,True,16353.0,0.0,407221.0,423574.0,1230.0,344.3,345.1025423728814,0.7951807228915663
+sembench-medical,skin_detailed AND fever,full,10,10,0,"sequential:fever,skin_detailed",1.0,True,12071.0,0.0,507687.0,519758.0,1525.0,405.84,426.627731092437,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,1,"sequential:fever,skin_detailed",1.0,True,11996.0,0.0,507704.0,519700.0,1525.0,402.84,426.64201680672267,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,2,"sequential:fever,skin_detailed",1.0,True,12161.0,0.0,507631.0,519792.0,1525.0,409.44,426.58067226890756,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,3,"combined:skin_detailed,fever",1.0,True,11873.0,0.0,534446.0,546319.0,1220.0,446.1,449.1142857142857,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,4,"sequential:fever,skin_detailed",1.0,True,12065.0,0.0,507242.0,519307.0,1524.0,449.15,426.25378151260503,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,5,"sequential:fever,skin_detailed",1.0,True,11945.0,0.0,507743.0,519688.0,1525.0,400.8,426.6747899159664,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,6,"sequential:skin_detailed,fever",1.0,True,11939.0,0.0,595147.0,607086.0,1477.0,431.3,500.1235294117647,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,7,"sequential:fever,skin_detailed",1.0,True,11999.0,0.0,507718.0,519717.0,1525.0,402.96000000000004,426.65378151260506,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,8,"combined:skin_detailed,fever",1.0,True,11846.0,0.0,534455.0,546301.0,1220.0,445.2,449.1218487394958,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,9,"combined:skin_detailed,fever",1.0,True,11921.0,0.0,534430.0,546351.0,1220.0,447.7,449.10084033613447,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,10,"sequential:fever,skin_detailed",1.0,True,11999.0,0.0,507720.0,519719.0,1525.0,402.96000000000004,426.65546218487395,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,11,"sequential:fever,skin_detailed",1.0,True,11984.0,0.0,507281.0,519265.0,1524.0,445.64,426.2865546218487,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,12,"sequential:skin_detailed,fever",1.0,True,11951.0,0.0,595143.0,607094.0,1477.0,431.7,500.12016806722687,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,13,"combined:skin_detailed,fever",1.0,True,11828.0,0.0,534461.0,546289.0,1220.0,444.6,449.12689075630254,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,14,"sequential:fever,skin_detailed",1.0,True,12062.0,0.0,507245.0,519307.0,1524.0,449.02,426.2563025210084,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,15,"sequential:skin_detailed,fever",1.0,True,11999.0,0.0,595127.0,607126.0,1477.0,433.3,500.10672268907564,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,16,"sequential:fever,skin_detailed",1.0,True,11870.0,0.0,507745.0,519615.0,1525.0,397.8,426.6764705882353,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,17,"sequential:fever,skin_detailed",1.0,True,12002.0,0.0,507700.0,519702.0,1525.0,403.08,426.6386554621849,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,18,"sequential:fever,skin_detailed",1.0,True,12014.0,0.0,508143.0,520157.0,1526.0,360.18,427.0109243697479,0.8
+sembench-medical,skin_detailed AND fever,full,10,10,19,"combined:skin_detailed,fever",1.0,True,12044.0,0.0,534389.0,546433.0,1220.0,451.8,449.06638655462183,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,0,"sequential:fever,skin_detailed",1.0,True,24229.0,0.0,504030.0,528259.0,1544.0,385.72249999999997,427.14406779661016,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,1,"sequential:fever,skin_detailed",1.0,True,24163.0,0.0,503166.0,527329.0,1542.0,428.0625,426.41186440677967,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,2,"sequential:fever,skin_detailed",1.0,True,24196.0,0.0,503124.0,527320.0,1542.0,428.75,426.3762711864407,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,3,"sequential:fever,skin_detailed",1.0,True,23659.0,0.0,502950.0,526609.0,1541.0,438.94499999999994,426.228813559322,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,4,"combined:skin_detailed,fever",1.0,True,24031.0,0.0,529890.0,553921.0,1240.0,450.85,449.0593220338983,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,5,"sequential:fever,skin_detailed",1.0,True,23959.0,0.0,504575.0,528534.0,1545.0,358.91499999999996,427.60593220338984,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,6,"combined:skin_detailed,fever",1.0,True,23857.0,0.0,529948.0,553805.0,1240.0,447.95,449.1084745762712,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,7,"sequential:fever,skin_detailed",1.0,True,24025.0,0.0,504114.0,528139.0,1544.0,381.8125,427.21525423728815,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,8,"sequential:fever,skin_detailed",1.0,True,23755.0,0.0,502897.0,526652.0,1541.0,441.025,426.18389830508477,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,9,"combined:skin_detailed,fever",1.0,True,23833.0,0.0,529956.0,553789.0,1240.0,447.55,449.1152542372881,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,10,"sequential:fever,skin_detailed",1.0,True,23845.0,0.0,504166.0,528011.0,1544.0,378.3625,427.2593220338983,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,11,"sequential:fever,skin_detailed",1.0,True,24037.0,0.0,503658.0,527695.0,1543.0,403.74,426.82881355932204,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,12,"sequential:fever,skin_detailed",1.0,True,23788.0,0.0,502888.0,526676.0,1541.0,441.74,426.17627118644066,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,13,"combined:skin_detailed,fever",1.0,True,23806.0,0.0,529965.0,553771.0,1240.0,447.1,449.1228813559322,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,14,"sequential:fever,skin_detailed",1.0,True,23995.0,0.0,504104.0,528099.0,1544.0,381.2375,427.2067796610169,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,15,"sequential:fever,skin_detailed",1.0,True,23881.0,0.0,502828.0,526709.0,1541.0,443.755,426.1254237288136,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,16,"combined:skin_detailed,fever",1.0,True,23842.0,0.0,529953.0,553795.0,1240.0,447.7,449.1127118644068,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,17,"sequential:fever,skin_detailed",1.0,True,23992.0,0.0,503238.0,527230.0,1542.0,424.5,426.4728813559322,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,18,"sequential:fever,skin_detailed",1.0,True,24028.0,0.0,504106.0,528134.0,1544.0,381.87,427.2084745762712,0.8
+sembench-medical,skin_detailed AND fever,full,20,20,19,"sequential:fever,skin_detailed",1.0,True,23878.0,0.0,503264.0,527142.0,1542.0,422.125,426.4949152542373,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,0,"sequential:fever,skin_detailed",1.0,True,6776.0,3106.0,507687.0,517569.0,1520.0,403.0,426.627731092437,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,1,"sequential:fever,skin_detailed",1.0,True,6737.0,3096.0,507704.0,517537.0,1520.0,400.2,426.64201680672267,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,2,"sequential:fever,skin_detailed",1.0,True,6810.0,2718.0,507631.0,517159.0,1519.0,403.8,426.58067226890756,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,3,"combined:skin_detailed,fever",1.0,True,6664.0,0.0,534446.0,541110.0,1206.0,446.1,449.1142857142857,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,4,"sequential:fever,skin_detailed",1.0,True,6764.0,2687.0,507242.0,516693.0,1518.0,444.1666666666667,426.25378151260503,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,5,"sequential:fever,skin_detailed",1.0,True,6762.0,3036.0,507743.0,517541.0,1520.0,408.6,426.6747899159664,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,6,"sequential:skin_detailed,fever",1.0,True,6716.0,3021.0,595147.0,604884.0,1470.0,430.6666666666667,500.1235294117647,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,7,"sequential:fever,skin_detailed",1.0,True,6742.0,2639.0,507718.0,517099.0,1519.0,401.0,426.65378151260506,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,8,"combined:skin_detailed,fever",1.0,True,6611.0,0.0,534455.0,541066.0,1206.0,445.2,449.1218487394958,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,9,"combined:skin_detailed,fever",1.0,True,6686.0,0.0,534430.0,541116.0,1206.0,447.7,449.10084033613447,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,10,"sequential:fever,skin_detailed",1.0,True,6720.0,3089.0,507720.0,517529.0,1520.0,396.6,426.65546218487395,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,11,"sequential:fever,skin_detailed",1.0,True,6725.0,3523.0,507281.0,517529.0,1520.0,441.5666666666667,426.2865546218487,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,12,"sequential:skin_detailed,fever",1.0,True,6722.0,3024.0,595143.0,604889.0,1470.0,431.0,500.12016806722687,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,13,"combined:skin_detailed,fever",1.0,True,6639.0,0.0,534461.0,541100.0,1206.0,444.6,449.12689075630254,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,14,"sequential:fever,skin_detailed",1.0,True,6771.0,3123.0,507245.0,517139.0,1519.0,445.9,426.2563025210084,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,15,"sequential:skin_detailed,fever",1.0,True,6748.0,3035.0,595127.0,604910.0,1470.0,432.6666666666667,500.10672268907564,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,16,"sequential:fever,skin_detailed",1.0,True,6671.0,3067.0,507745.0,517483.0,1520.0,395.4,426.6764705882353,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,17,"sequential:fever,skin_detailed",1.0,True,6783.0,2637.0,507700.0,517120.0,1519.0,409.0,426.6386554621849,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,18,"sequential:fever,skin_detailed",1.0,True,6749.0,2654.0,508143.0,517546.0,1520.0,358.2,427.0109243697479,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,10,19,"combined:skin_detailed,fever",1.0,True,6773.0,0.0,534389.0,541162.0,1206.0,451.8,449.06638655462183,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,0,"sequential:fever,skin_detailed",1.0,True,11324.0,6767.0,504030.0,522121.0,1530.0,379.8,427.14406779661016,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,1,"sequential:fever,skin_detailed",1.0,True,11286.0,7205.0,503166.0,521657.0,1529.0,419.66666666666663,426.41186440677967,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,2,"sequential:fever,skin_detailed",1.0,True,11295.0,7255.0,503124.0,521674.0,1529.0,419.25,426.3762711864407,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,3,"sequential:fever,skin_detailed",1.0,True,11128.0,7418.0,502950.0,521496.0,1529.0,443.29999999999995,426.228813559322,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,4,"combined:skin_detailed,fever",1.0,True,11260.0,0.0,529890.0,541150.0,1206.0,450.85,449.0593220338983,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,5,"sequential:fever,skin_detailed",1.0,True,11214.0,6232.0,504575.0,522021.0,1530.0,354.53333333333336,427.60593220338984,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,6,"combined:skin_detailed,fever",1.0,True,11200.0,0.0,529948.0,541148.0,1206.0,447.95,449.1084745762712,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,7,"sequential:fever,skin_detailed",1.0,True,11298.0,6221.0,504114.0,521633.0,1529.0,387.85,427.21525423728815,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,8,"combined:skin_detailed,fever",1.0,True,11190.0,0.0,529982.0,541172.0,1206.0,446.25,449.1372881355932,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,9,"combined:skin_detailed,fever",1.0,True,11198.0,0.0,529956.0,541154.0,1206.0,447.55,449.1152542372881,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,10,"sequential:fever,skin_detailed",1.0,True,11216.0,5762.0,504166.0,521144.0,1528.0,383.6333333333333,427.2593220338983,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,11,"sequential:fever,skin_detailed",1.0,True,11266.0,7136.0,503658.0,522060.0,1530.0,402.6,426.82881355932204,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,12,"sequential:fever,skin_detailed",1.0,True,11161.0,7481.0,502888.0,521530.0,1529.0,441.1333333333333,426.17627118644066,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,13,"combined:skin_detailed,fever",1.0,True,11137.0,0.0,529965.0,541102.0,1206.0,447.1,449.1228813559322,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,14,"sequential:fever,skin_detailed",1.0,True,11262.0,6233.0,504104.0,521599.0,1529.0,382.8666666666667,427.2067796610169,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,15,"sequential:fever,skin_detailed",1.0,True,11220.0,7518.0,502828.0,521566.0,1529.0,447.2,426.1254237288136,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,16,"combined:skin_detailed,fever",1.0,True,11187.0,0.0,529953.0,541140.0,1206.0,447.7,449.1127118644068,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,17,"sequential:fever,skin_detailed",1.0,True,11279.0,7118.0,503238.0,521635.0,1529.0,430.08333333333337,426.4728813559322,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,18,"sequential:fever,skin_detailed",1.0,True,11293.0,6673.0,504106.0,522072.0,1530.0,386.7,427.2084745762712,0.8
+sembench-medical,skin_detailed AND fever,cheap,3,20,19,"sequential:fever,skin_detailed",1.0,True,11209.0,7098.0,503264.0,521571.0,1529.0,423.41666666666663,426.4949152542373,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,0,"sequential:fever,skin_detailed",1.0,True,8308.0,2022.0,507687.0,518017.0,1521.0,406.92,426.627731092437,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,1,"sequential:fever,skin_detailed",1.0,True,8235.0,2030.0,507704.0,517969.0,1521.0,401.16,426.64201680672267,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,2,"sequential:fever,skin_detailed",1.0,True,8346.0,2067.0,507631.0,518044.0,1521.0,407.88,426.58067226890756,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,3,"combined:skin_detailed,fever",1.0,True,8176.0,0.0,534446.0,542622.0,1210.0,446.1,449.1142857142857,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,4,"sequential:fever,skin_detailed",1.0,True,8230.0,2071.0,507242.0,517543.0,1520.0,440.7,426.25378151260503,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,5,"sequential:fever,skin_detailed",1.0,True,8258.0,2405.0,507743.0,518406.0,1522.0,405.96000000000004,426.6747899159664,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,6,"sequential:skin_detailed,fever",1.0,True,8218.0,2153.0,595147.0,605518.0,1472.0,432.0,500.1235294117647,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,7,"sequential:fever,skin_detailed",1.0,True,8198.0,1608.0,507718.0,517524.0,1520.0,396.6,426.65378151260506,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,8,"combined:skin_detailed,fever",1.0,True,8081.0,0.0,534455.0,542536.0,1210.0,445.2,449.1218487394958,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,9,"combined:skin_detailed,fever",1.0,True,8188.0,0.0,534430.0,542618.0,1210.0,447.7,449.10084033613447,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,10,"sequential:fever,skin_detailed",1.0,True,8258.0,2437.0,507720.0,518415.0,1522.0,403.8,426.65546218487395,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,11,"sequential:fever,skin_detailed",1.0,True,8233.0,2015.0,507281.0,517529.0,1520.0,444.6,426.2865546218487,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,12,"sequential:skin_detailed,fever",1.0,True,8256.0,2140.0,595143.0,605539.0,1472.0,435.4,500.12016806722687,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,13,"combined:skin_detailed,fever",1.0,True,8135.0,0.0,534461.0,542596.0,1210.0,444.6,449.12689075630254,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,14,"sequential:fever,skin_detailed",1.0,True,8283.0,2484.0,507245.0,518012.0,1521.0,447.71999999999997,426.2563025210084,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,15,"sequential:skin_detailed,fever",1.0,True,8268.0,2158.0,595127.0,605553.0,1472.0,435.0,500.10672268907564,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,16,"sequential:fever,skin_detailed",1.0,True,8159.0,2007.0,507745.0,517911.0,1521.0,397.08,426.6764705882353,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,17,"sequential:fever,skin_detailed",1.0,True,8247.0,2022.0,507700.0,517969.0,1521.0,402.36,426.6386554621849,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,18,"sequential:fever,skin_detailed",1.0,True,8231.0,1599.0,508143.0,517973.0,1521.0,356.88,427.0109243697479,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,10,19,"combined:skin_detailed,fever",1.0,True,8257.0,0.0,534389.0,542646.0,1210.0,451.8,449.06638655462183,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,0,"sequential:fever,skin_detailed",1.0,True,12886.0,6103.0,504030.0,523019.0,1532.0,387.62,427.14406779661016,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,1,"sequential:fever,skin_detailed",1.0,True,12800.0,6565.0,503166.0,522531.0,1531.0,423.5,426.41186440677967,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,2,"sequential:fever,skin_detailed",1.0,True,12821.0,6167.0,503124.0,522112.0,1530.0,424.75,426.3762711864407,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,3,"sequential:fever,skin_detailed",1.0,True,12608.0,6795.0,502950.0,522353.0,1531.0,442.0,426.228813559322,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,4,"combined:skin_detailed,fever",1.0,True,12804.0,0.0,529890.0,542694.0,1210.0,450.85,449.0593220338983,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,5,"sequential:fever,skin_detailed",1.0,True,12668.0,5622.0,504575.0,522865.0,1532.0,351.6,427.60593220338984,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,6,"combined:skin_detailed,fever",1.0,True,12678.0,0.0,529948.0,542626.0,1210.0,447.95,449.1084745762712,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,7,"sequential:fever,skin_detailed",1.0,True,12784.0,5595.0,504114.0,522493.0,1531.0,383.71,427.21525423728815,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,8,"sequential:fever,skin_detailed",1.0,True,12632.0,6424.0,502897.0,521953.0,1530.0,440.96,426.18389830508477,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,9,"combined:skin_detailed,fever",1.0,True,12692.0,0.0,529956.0,542648.0,1210.0,447.55,449.1152542372881,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,10,"sequential:fever,skin_detailed",1.0,True,12688.0,5143.0,504166.0,521997.0,1530.0,379.57,427.2593220338983,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,11,"sequential:fever,skin_detailed",1.0,True,12726.0,6523.0,503658.0,522907.0,1532.0,398.03999999999996,426.82881355932204,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,12,"sequential:fever,skin_detailed",1.0,True,12639.0,6431.0,502888.0,521958.0,1530.0,440.44,426.17627118644066,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,13,"combined:skin_detailed,fever",1.0,True,12637.0,0.0,529965.0,542602.0,1210.0,447.1,449.1228813559322,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,14,"sequential:fever,skin_detailed",1.0,True,12768.0,5597.0,504104.0,522469.0,1531.0,383.02,427.2067796610169,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,15,"combined:skin_detailed,fever",1.0,True,12736.0,0.0,529940.0,542676.0,1210.0,448.35,449.10169491525426,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,16,"combined:skin_detailed,fever",1.0,True,12665.0,0.0,529953.0,542618.0,1210.0,447.7,449.1127118644068,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,17,"sequential:fever,skin_detailed",1.0,True,12823.0,6022.0,503238.0,522083.0,1530.0,433.5,426.4728813559322,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,18,"sequential:fever,skin_detailed",1.0,True,12783.0,6045.0,504106.0,522934.0,1532.0,383.48,427.2084745762712,0.8
+sembench-medical,skin_detailed AND fever,cheap,5,20,19,"sequential:fever,skin_detailed",1.0,True,12707.0,6466.0,503264.0,522437.0,1531.0,423.75,426.4949152542373,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,0,"sequential:fever,skin_detailed",1.0,True,12071.0,0.0,507687.0,519758.0,1525.0,405.84,426.627731092437,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,1,"sequential:fever,skin_detailed",1.0,True,11996.0,0.0,507704.0,519700.0,1525.0,402.84,426.64201680672267,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,2,"sequential:fever,skin_detailed",1.0,True,12161.0,0.0,507631.0,519792.0,1525.0,409.44,426.58067226890756,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,3,"combined:skin_detailed,fever",1.0,True,11873.0,0.0,534446.0,546319.0,1220.0,446.1,449.1142857142857,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,4,"sequential:fever,skin_detailed",1.0,True,12065.0,0.0,507242.0,519307.0,1524.0,449.15,426.25378151260503,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,5,"sequential:fever,skin_detailed",1.0,True,11945.0,0.0,507743.0,519688.0,1525.0,400.8,426.6747899159664,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,6,"sequential:skin_detailed,fever",1.0,True,11939.0,0.0,595147.0,607086.0,1477.0,431.3,500.1235294117647,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,7,"sequential:fever,skin_detailed",1.0,True,11999.0,0.0,507718.0,519717.0,1525.0,402.96000000000004,426.65378151260506,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,8,"combined:skin_detailed,fever",1.0,True,11846.0,0.0,534455.0,546301.0,1220.0,445.2,449.1218487394958,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,9,"combined:skin_detailed,fever",1.0,True,11921.0,0.0,534430.0,546351.0,1220.0,447.7,449.10084033613447,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,10,"sequential:fever,skin_detailed",1.0,True,11999.0,0.0,507720.0,519719.0,1525.0,402.96000000000004,426.65546218487395,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,11,"sequential:fever,skin_detailed",1.0,True,11984.0,0.0,507281.0,519265.0,1524.0,445.64,426.2865546218487,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,12,"sequential:skin_detailed,fever",1.0,True,11951.0,0.0,595143.0,607094.0,1477.0,431.7,500.12016806722687,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,13,"combined:skin_detailed,fever",1.0,True,11828.0,0.0,534461.0,546289.0,1220.0,444.6,449.12689075630254,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,14,"sequential:fever,skin_detailed",1.0,True,12062.0,0.0,507245.0,519307.0,1524.0,449.02,426.2563025210084,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,15,"sequential:skin_detailed,fever",1.0,True,11999.0,0.0,595127.0,607126.0,1477.0,433.3,500.10672268907564,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,16,"sequential:fever,skin_detailed",1.0,True,11870.0,0.0,507745.0,519615.0,1525.0,397.8,426.6764705882353,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,17,"sequential:fever,skin_detailed",1.0,True,12002.0,0.0,507700.0,519702.0,1525.0,403.08,426.6386554621849,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,18,"sequential:fever,skin_detailed",1.0,True,12014.0,0.0,508143.0,520157.0,1526.0,360.18,427.0109243697479,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,10,19,"combined:skin_detailed,fever",1.0,True,12044.0,0.0,534389.0,546433.0,1220.0,451.8,449.06638655462183,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,0,"sequential:fever,skin_detailed",1.0,True,16673.0,3628.0,504030.0,524331.0,1535.0,386.7,427.14406779661016,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,1,"sequential:fever,skin_detailed",1.0,True,16629.0,4051.0,503166.0,523846.0,1534.0,429.125,426.41186440677967,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,2,"sequential:fever,skin_detailed",1.0,True,16544.0,4598.0,503124.0,524266.0,1535.0,423.125,426.3762711864407,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,3,"sequential:fever,skin_detailed",1.0,True,16307.0,3941.0,502950.0,523198.0,1533.0,440.96,426.228813559322,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,4,"combined:skin_detailed,fever",1.0,True,16549.0,0.0,529890.0,546439.0,1220.0,450.85,449.0593220338983,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,5,"sequential:fever,skin_detailed",1.0,True,16461.0,4018.0,504575.0,525054.0,1537.0,358.09,427.60593220338984,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,6,"combined:skin_detailed,fever",1.0,True,16381.0,0.0,529948.0,546329.0,1220.0,447.95,449.1084745762712,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,7,"sequential:fever,skin_detailed",1.0,True,16537.0,3579.0,504114.0,524230.0,1535.0,382.79,427.21525423728815,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,8,"sequential:fever,skin_detailed",1.0,True,16385.0,3541.0,502897.0,522823.0,1532.0,443.95,426.18389830508477,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,9,"combined:skin_detailed,fever",1.0,True,16401.0,0.0,529956.0,546357.0,1220.0,447.55,449.1152542372881,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,10,"sequential:fever,skin_detailed",1.0,True,16413.0,3131.0,504166.0,523710.0,1534.0,379.10999999999996,427.2593220338983,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,11,"sequential:fever,skin_detailed",1.0,True,16559.0,4458.0,503658.0,524675.0,1536.0,405.6,426.82881355932204,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,12,"sequential:fever,skin_detailed",1.0,True,16312.0,4887.0,502888.0,524087.0,1535.0,438.49,426.17627118644066,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,13,"combined:skin_detailed,fever",1.0,True,16390.0,0.0,529965.0,546355.0,1220.0,447.1,449.1228813559322,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,14,"sequential:fever,skin_detailed",1.0,True,16477.0,3609.0,504104.0,524190.0,1535.0,379.915,427.2067796610169,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,15,"sequential:fever,skin_detailed",1.0,True,16457.0,5309.0,502828.0,524594.0,1536.0,445.9,426.1254237288136,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,16,"combined:skin_detailed,fever",1.0,True,16416.0,0.0,529953.0,546369.0,1220.0,447.7,449.1127118644068,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,17,"sequential:fever,skin_detailed",1.0,True,16508.0,4472.0,503238.0,524218.0,1535.0,425.125,426.4728813559322,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,18,"sequential:fever,skin_detailed",1.0,True,16490.0,4052.0,504106.0,524648.0,1536.0,380.03,427.2084745762712,0.8
+sembench-medical,skin_detailed AND fever,cheap,10,20,19,"sequential:fever,skin_detailed",1.0,True,16474.0,3993.0,503264.0,523731.0,1534.0,425.375,426.4949152542373,0.8

@@ -74,3 +74,21 @@ uv run jev-benchmark --input data/sembench_movie_verified.jsonl \
 
 See [Milestone 5 instructions](src/jev_milestone_5/README.md) for the replay
 checks, cheap sampling, live runs, outputs, and results.
+
+# Milestone 6
+
+Expanded evaluation: two new SemBench datasets, Medical (1,200 symptom descriptions)
+and Cars (600 NHTSA vehicle complaints), with four queries each covering the
+proposal's selectivity cases, runtime measured
+alongside cost, and one cross-dataset summary table:
+
+```bash
+uv sync --locked
+uv run pytest -q
+uv run jev-collect --input data/sembench_medical.jsonl --task data/medical_task.json \
+  --query skin,fever --query infectious,respiratory --query infectious,fever,skin \
+  --query skin_detailed,fever --max-api-calls 10800 --dry-run
+```
+
+See [Milestone 6 instructions](src/jev_milestone_6/README.md) for the dataset and
+label rules, run sequence, outputs, and results.

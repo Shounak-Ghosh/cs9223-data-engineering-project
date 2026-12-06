@@ -1,0 +1,53 @@
+dataset,query,gold_positives,strategy,plan,is_oracle_tokens,calls,input_tokens,usd,runtime_s,precision,recall,f1
+sembench-movie,acting_quality AND positive,14,Always-combined,"combined:acting_quality,positive",True,100.0,32956.0,0.001384152,8.337573630094994,1.0,0.5714285714285714,0.7272727272727273
+sembench-movie,acting_quality AND positive,14,Best fixed order,"sequential:acting_quality,positive",False,116.0,36362.0,0.001527204,9.323684329807293,1.0,0.5714285714285714,0.7272727272727273
+sembench-movie,acting_quality AND positive,14,Worst fixed order,"sequential:positive,acting_quality",False,164.0,50889.0,0.002137338,13.324083501880523,1.0,0.5714285714285714,0.7272727272727273
+sembench-movie,acting_quality AND positive,14,Always-separate,"independent:acting_quality,positive",False,200.0,62212.0,0.0026129039999999992,16.058282500656787,1.0,0.5714285714285714,0.7272727272727273
+goemotions,admiration AND optimism,0,Always-combined,"combined:admiration,optimism",True,100.0,30997.0,0.0013018739999999995,8.299187958764378,0.0,0.0,0.0
+goemotions,admiration AND optimism,0,Best fixed order,"sequential:optimism,admiration",False,110.0,32196.0,0.0013522319999999999,8.453363384964177,0.0,0.0,0.0
+goemotions,admiration AND optimism,0,Worst fixed order,"sequential:admiration,optimism",False,124.0,36236.0,0.0015219119999999998,10.405669057974592,0.0,0.0,0.0
+goemotions,admiration AND optimism,0,Always-separate,"independent:admiration,optimism",False,200.0,58494.0,0.002456748000000002,16.14960576593876,0.0,0.0,0.0
+goemotions,gratitude AND admiration,0,Always-combined,"combined:gratitude,admiration",True,100.0,30697.0,0.0012892739999999998,8.152277731947834,0.0,0.0,0.0
+goemotions,gratitude AND admiration,0,Best fixed order,"sequential:gratitude,admiration",False,109.0,31630.0,0.0013284599999999994,9.211677443003282,0.0,0.0,0.0
+goemotions,gratitude AND admiration,0,Worst fixed order,"sequential:admiration,gratitude",False,124.0,36164.0,0.0015188880000000001,10.502674210962141,0.0,0.0,0.0
+goemotions,gratitude AND admiration,0,Always-separate,"independent:gratitude,admiration",False,200.0,58194.0,0.002444148000000003,17.033043258998077,0.0,0.0,0.0
+goemotions,gratitude AND admiration AND optimism,0,Always-combined,"combined:gratitude,admiration,optimism",False,100.0,32497.0,0.0013648739999999992,8.562050012988038,0.0,0.0,0.0
+goemotions,gratitude AND admiration AND optimism,0,Best fixed order,"sequential:gratitude,optimism,admiration",True,111.0,32221.0,0.0013532819999999997,9.438341695000418,0.0,0.0,0.0
+goemotions,gratitude AND admiration AND optimism,0,Worst fixed order,"sequential:admiration,optimism,gratitude",False,129.0,37661.0,0.0015817620000000002,10.835370925982716,0.0,0.0,0.0
+goemotions,gratitude AND admiration AND optimism,0,Always-separate,"independent:gratitude,admiration,optimism",False,300.0,87491.0,0.0036746220000000098,24.690864475967828,0.0,0.0,0.0
+goemotions,gratitude AND optimism,1,Always-combined,"combined:gratitude,optimism",True,100.0,30797.0,0.0012934739999999995,8.353802143130451,0.3333333333333333,1.0,0.5
+goemotions,gratitude AND optimism,1,Best fixed order,"sequential:gratitude,optimism",False,109.0,31639.0,0.0013288379999999993,9.275500943011139,0.5,1.0,0.6666666666666666
+goemotions,gratitude AND optimism,1,Worst fixed order,"sequential:optimism,gratitude",False,110.0,32176.0,0.001351392,8.551645305968123,0.5,1.0,0.6666666666666666
+goemotions,gratitude AND optimism,1,Always-separate,"independent:gratitude,optimism",False,200.0,58294.0,0.002448348000000002,16.19907992699882,0.5,1.0,0.6666666666666666
+sembench-medical,infectious AND fever AND skin,45,Always-combined,"combined:infectious,fever,skin",True,1200.0,414107.0,0.017392494000000036,76.92537774617085,0.868421052631579,0.7333333333333333,0.7951807228915663
+sembench-medical,infectious AND fever AND skin,45,Best fixed order,"sequential:skin,fever,infectious",False,1512.0,473851.0,0.019901742000000073,152.1322000834043,0.875,0.7777777777777778,0.823529411764706
+sembench-medical,infectious AND fever AND skin,45,Worst fixed order,"sequential:infectious,fever,skin",False,2159.0,679610.0,0.02854362000000009,213.67639534384944,0.875,0.7777777777777778,0.823529411764706
+sembench-medical,infectious AND fever AND skin,45,Always-separate,"independent:infectious,fever,skin",False,3600.0,1129521.0,0.04743988200000021,362.9571943830233,0.875,0.7777777777777778,0.823529411764706
+sembench-medical,infectious AND respiratory,100,Always-combined,"combined:infectious,respiratory",True,1200.0,393707.0,0.01653569399999995,111.24841698101955,0.43478260869565216,1.0,0.6060606060606061
+sembench-medical,infectious AND respiratory,100,Best fixed order,"sequential:respiratory,infectious",False,1446.0,453955.0,0.01906611000000007,145.65880133514293,0.44052863436123346,1.0,0.6116207951070337
+sembench-medical,infectious AND respiratory,100,Worst fixed order,"sequential:infectious,respiratory",False,1852.0,581204.0,0.02441056800000012,187.66672317811754,0.44052863436123346,1.0,0.6116207951070337
+sembench-medical,infectious AND respiratory,100,Always-separate,"independent:infectious,respiratory",False,2400.0,751414.0,0.031559388000000174,243.20008558995323,0.44052863436123346,1.0,0.6116207951070337
+sembench-medical,skin AND fever,45,Always-combined,"combined:skin,fever",True,1200.0,396107.0,0.016636493999999974,106.23353852034779,0.8947368421052632,0.7555555555555555,0.8192771084337349
+sembench-medical,skin AND fever,45,Best fixed order,"sequential:skin,fever",False,1472.0,461366.0,0.01937737200000007,147.97442762448918,0.875,0.7777777777777778,0.823529411764706
+sembench-medical,skin AND fever,45,Worst fixed order,"sequential:fever,skin",False,1507.0,475209.0,0.019958778000000028,150.1607734145946,0.875,0.7777777777777778,0.823529411764706
+sembench-medical,skin AND fever,45,Always-separate,"independent:skin,fever",False,2400.0,753814.0,0.03166018800000012,241.4105277925264,0.875,0.7777777777777778,0.823529411764706
+sembench-medical,skin_detailed AND fever,45,Always-combined,"combined:skin_detailed,fever",False,1200.0,538907.0,0.02263409399999995,77.52924357732991,0.9142857142857143,0.7111111111111111,0.8
+sembench-medical,skin_detailed AND fever,45,Best fixed order,"sequential:fever,skin_detailed",True,1507.0,511742.0,0.021493164000000016,156.98738326574676,0.9142857142857143,0.7111111111111111,0.8
+sembench-medical,skin_detailed AND fever,45,Worst fixed order,"sequential:skin_detailed,fever",False,1457.0,599460.0,0.025177320000000024,151.71987421088852,0.9142857142857143,0.7111111111111111,0.8
+sembench-medical,skin_detailed AND fever,45,Always-separate,"independent:skin_detailed,fever",False,2400.0,896614.0,0.03765778800000009,246.87593008799013,0.9142857142857143,0.7111111111111111,0.8
+sembench-cars,crash AND brakes,39,Always-combined,"combined:crash,brakes",True,600.0,298681.0,0.012544601999999992,47.77738103043521,0.43548387096774194,0.6923076923076923,0.5346534653465347
+sembench-cars,crash AND brakes,39,Best fixed order,"sequential:brakes,crash",False,678.0,324945.0,0.013647689999999995,63.511110876861494,0.43548387096774194,0.6923076923076923,0.5346534653465347
+sembench-cars,crash AND brakes,39,Worst fixed order,"sequential:crash,brakes",False,881.0,426450.0,0.017910900000000004,83.64713291247608,0.43548387096774194,0.6923076923076923,0.5346534653465347
+sembench-cars,crash AND brakes,39,Always-separate,"independent:crash,brakes",False,1200.0,572162.0,0.024030804,113.44903766986681,0.43548387096774194,0.6923076923076923,0.5346534653465347
+sembench-cars,crash AND injury,129,Always-combined,"combined:crash,injury",True,600.0,295681.0,0.01241860199999999,43.37080272688763,0.8990825688073395,0.7596899224806202,0.823529411764706
+sembench-cars,crash AND injury,129,Best fixed order,"sequential:injury,crash",False,712.0,340068.0,0.014282855999999993,71.56269621779211,0.8990825688073395,0.7596899224806202,0.823529411764706
+sembench-cars,crash AND injury,129,Worst fixed order,"sequential:crash,injury",False,881.0,425045.0,0.01785189,83.55566079710843,0.8990825688073395,0.7596899224806202,0.823529411764706
+sembench-cars,crash AND injury,129,Always-separate,"independent:crash,injury",False,1200.0,569162.0,0.023904804000000023,114.84376272006193,0.8990825688073395,0.7596899224806202,0.823529411764706
+sembench-cars,crash AND injury AND airbags,71,Always-combined,"combined:crash,injury,airbags",True,600.0,305881.0,0.012847002000000007,55.131796711008064,0.9230769230769231,0.5070422535211268,0.6545454545454545
+sembench-cars,crash AND injury AND airbags,71,Best fixed order,"sequential:airbags,injury,crash",False,710.0,336262.0,0.014123003999999991,72.67851479770616,0.925,0.5211267605633803,0.6666666666666667
+sembench-cars,crash AND injury AND airbags,71,Worst fixed order,"sequential:crash,injury,airbags",False,990.0,479639.0,0.020144838,97.28085579629987,0.925,0.5211267605633803,0.6666666666666667
+sembench-cars,crash AND injury AND airbags,71,Always-separate,"independent:crash,injury,airbags",False,1800.0,852843.0,0.03581940600000002,175.77320063876687,0.925,0.5211267605633803,0.6666666666666667
+sembench-cars,injury AND airbags,71,Always-combined,"combined:injury,airbags",True,600.0,293881.0,0.012343002,47.51445816963678,0.926829268292683,0.5352112676056338,0.6785714285714285
+sembench-cars,injury AND airbags,71,Best fixed order,"sequential:airbags,injury",False,670.0,316940.0,0.013311479999999987,67.9673082967056,0.925,0.5211267605633803,0.6666666666666667
+sembench-cars,injury AND airbags,71,Worst fixed order,"sequential:injury,airbags",False,712.0,339732.0,0.014268743999999983,72.32509458705317,0.925,0.5211267605633803,0.6666666666666667
+sembench-cars,injury AND airbags,71,Always-separate,"independent:injury,airbags",False,1200.0,567362.0,0.023829204000000034,119.28133579849964,0.925,0.5211267605633803,0.6666666666666667
