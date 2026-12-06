@@ -34,9 +34,9 @@ and adaptive re-optimization belong to the 11/26 milestone (Milestone 7).
 | | **Cars `crash AND brakes`** | 0.50 / 0.10 | 39 / 600 |
 | High selectivity, strongly correlated | **Cars `crash AND injury`** (129 of 131 injuries are crashes) | 0.50 / 0.22 | 129 / 600 |
 | Similar selectivity | GoEmotions pairs (M5; rare, 0–1 positives) | 0.04–0.09 | 0–1 / 100 |
-| | **Medical `skin AND fever`** | 0.21 / 0.25 | 47 / 1,200 |
+| | **Medical `skin AND fever`** | 0.21 / 0.25 | 45 / 1,200 |
 | | **Cars `injury AND airbags`** | 0.22 / 0.17 | 71 / 600 |
-| Individual conditions vary in cost | **Medical `skin_detailed AND fever`** | 0.21 / 0.25 | 47 / 1,200 |
+| Individual conditions vary in cost | **Medical `skin_detailed AND fever`** | 0.21 / 0.25 | 45 / 1,200 |
 | Several conditions in one query | GoEmotions three-filter query (M5) | 0.04–0.09 | 0 / 100 |
 | | **Medical `infectious AND fever AND skin`** | 0.38 / 0.25 / 0.21 | 45 / 1,200 |
 | | **Cars `crash AND injury AND airbags`** | 0.50 / 0.22 / 0.17 | 71 / 600 |
@@ -393,11 +393,12 @@ The new queries, on all rows, input tokens (★ = cheapest):
 - **Similar selectivity:** Med `skin AND fever`, Cars `injury AND airbags`.
   The two fixed orders are within 3% (Medical) and 7% (Cars) of each other,
   so order barely matters. Combining wins by 16% and 8%.
-- **Varying cost:** Med `skin_detailed AND fever` vs. `skin AND fever`. This is
-  **the only query in the project where a sequential plan beats combining,
-  and the optimizer beats always-combined** (by 1.9%). The ~100-word
-  definition adds about 119 tokens to every combined call. Running `fever`
-  first asks the long question only on the 26% of rows that report a fever.
+- **Varying cost:** Med `skin_detailed AND fever` vs. `skin AND fever`.
+  Running `fever` first used 5.0% fewer input tokens than always-combined.
+  The optimizer used 1.9% fewer input tokens on average, including sampling.
+  The ~100-word definition adds about 119 tokens to every combined call.
+  Running `fever` first asks the long question only on the 26% of rows that
+  Jev classified as reporting a fever.
   - That best order makes *more* calls than the other order (1,507 vs. 1,457)
     but uses fewer tokens, so the call and token objectives disagree here.
   - With a near-tie, the optimizer picked the oracle in only 70% of seeds.
@@ -458,8 +459,8 @@ The same recorded calls were replayed on small subsets (results in
 
 ### 6. Combined vs. separate answers
 
-How often asking the questions in one call changes the final AND answer,
-compared with asking each separately:
+The table compares final AND answers from combined and separate calls for the
+eight Medical and Cars queries.
 
 | Query | AND answer differs | Single-filter answers that flip |
 |---|---|---|
@@ -472,11 +473,15 @@ compared with asking each separately:
 | Cars `injury AND airbags` | 1 / 600 (0.2%) | airbags 1 |
 | Cars `crash AND injury AND airbags` | 1 / 600 (0.2%) | airbags 1 |
 
-Combining changed at most 0.3% of final answers. F1 moved by at most 0.03,
-and in both directions: for example 0.795 combined vs. 0.824 separate on Med
-`infectious AND fever AND skin`, but 0.679 vs. 0.667 on Cars `injury AND
-airbags`. The flips concentrate on the predicates with the fuzziest
-definitions (`infectious`), which is a lead for Milestone 7.
+On Medical and Cars, combining changed at most 0.3% of final answers, rounded
+to one decimal place. The absolute F1 difference was at most 0.03. Combined
+and separate F1 were 0.795 and 0.824 on Medical `infectious AND fever AND skin`,
+and 0.679 and 0.667 on Cars `injury AND airbags`. The `infectious` predicate
+had the most individual answer changes.
+
+On GoEmotions `gratitude AND optimism`, combined F1 was 0.500 and separate F1
+was 0.667. The 100-row sample contained one gold-positive row, so a change on
+one row can substantially affect F1.
 
 ### 7. Hand-off for Milestone 7
 
@@ -496,11 +501,11 @@ pick costs little (GoEmotions, and Med `skin_detailed AND fever`).
 
 ### Summary: what Milestone 6 shows
 
-1. **With Jev's pricing, always-combined is the cheapest plan by tokens, or
-   within 1% of it, on 12 of 13 queries across four datasets, and the fastest
-   plan on all 13.** The exception by tokens is a query with one much costlier
-   predicate, where sequential execution wins by 5%. Even there, combining is
-   still about twice as fast.
+1. **Always-combined used the fewest input tokens on 11 of 13 queries and had
+   the lowest serial replay runtime on all 13.** The best sequential plan used
+   0.85% fewer tokens on GoEmotions `gratitude AND admiration AND optimism`
+   and 5.0% fewer on Medical `skin_detailed AND fever`. On the latter query,
+   combining took about half the serial runtime of the cheapest sequential plan.
 2. **The sample-based optimizer is a safe default at realistic sizes.** At
    600–1,200 rows it is within +0.8% to +7% of always-combined, beats it on
    the costly-predicate query, and saves 41–63% vs. always-separate and
@@ -509,8 +514,9 @@ pick costs little (GoEmotions, and Med `skin_detailed AND fever`).
 3. **Filter order matters only when you run sequentially.** Rarer-first beats
    the opposite order by up to 31% on very different selectivities, and by
    about 3–7% when the selectivities are similar.
-4. **Combining rarely changes answers** (at most 0.3% of rows), but it is not
-   zero, so the quality guard is still worth keeping.
+4. **On Medical and Cars, combining changed at most 0.3% of final answers**
+   after rounding. On GoEmotions `gratitude AND optimism`, the F1 difference
+   was 0.167 with one gold-positive row.
 
 ## 7. Code map
 
