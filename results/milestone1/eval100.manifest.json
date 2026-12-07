@@ -1,0 +1,21 @@
+{
+  "execution": "One filter per API request. Serial evaluation. No application-level caching.",
+  "filters": {
+    "admiration": "Does this text express admiration for someone or something?",
+    "anger": "Does this text express anger?",
+    "gratitude": "Does this text express gratitude or thanks?",
+    "optimism": "Does this text express optimism or hope about the future?"
+  },
+  "input_file": "data/sample.jsonl",
+  "n_records": 100,
+  "python": "3.11.13",
+  "repeats": 2,
+  "requested_model": "jev-1.14.0",
+  "resolved_models": [
+    "jev-1.14.0"
+  ],
+  "result_file_sha256": "ff407604b4c7c2327b9e2c5ae7ca581318efb8e84392230114843f8e8598d4b9",
+  "source_sample_sha256": "9c8f327dd3298f915f5a2095ff79c078d038f4f6abc04305491a52c9932c3c3b",
+  "threshold": 0.5,
+  "typesafe_sdk_version": "0.7.5"
+}

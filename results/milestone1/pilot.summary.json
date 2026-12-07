@@ -1,0 +1,41 @@
+{
+  "filters": {
+    "admiration": {
+      "api_calls": 20,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "gold_selectivity": 0.1,
+      "input_tokens": 5768,
+      "max_repeat_probability_range": 0.01999999999999999,
+      "n": 10,
+      "precision": 1.0,
+      "predicted_selectivity": 0.1,
+      "recall": 1.0,
+      "repeat_consistency": 1.0,
+      "tn": 9,
+      "total_api_latency_seconds": 1.709,
+      "tp": 1
+    },
+    "gratitude": {
+      "api_calls": 20,
+      "f1": 0.0,
+      "fn": 0,
+      "fp": 0,
+      "gold_selectivity": 0.0,
+      "input_tokens": 5728,
+      "max_repeat_probability_range": 0.010000000000000009,
+      "n": 10,
+      "precision": 0.0,
+      "predicted_selectivity": 0.0,
+      "recall": 0.0,
+      "repeat_consistency": 1.0,
+      "tn": 10,
+      "total_api_latency_seconds": 1.813,
+      "tp": 0
+    }
+  },
+  "threshold": 0.5,
+  "total_api_calls": 40,
+  "total_input_tokens": 11496
+}

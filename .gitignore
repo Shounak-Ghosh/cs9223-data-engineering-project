@@ -5,7 +5,7 @@ __pycache__/
 .pytest_cache/
 *.py[cod]
 .env
-results/*
+!results/*
 !results/milestone2-sembench/
 !results/.gitkeep
 !results/milestone3/
