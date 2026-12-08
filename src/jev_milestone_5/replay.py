@@ -170,6 +170,7 @@ def simulate_optimizer(
     guard_rows: int,
     objective: str,
     agreement_threshold: float,
+    tie_tolerance: float = 0.0,
 ) -> dict[str, Any]:
     """Replay one `jev-optimize` run (execute-chosen mode) end to end."""
     sample = draw_sample(records, k, seed)
@@ -203,7 +204,10 @@ def simulate_optimizer(
         mode=mode,
     )
     choice = choose_plan(
-        estimates, objective=objective, agreement_threshold=agreement_threshold
+        estimates,
+        objective=objective,
+        agreement_threshold=agreement_threshold,
+        tie_tolerance=tie_tolerance,
     )
     chosen = plan_from_choice(choice)
 
@@ -248,6 +252,7 @@ def simulate_optimizer(
         "quality": quality(gold, answers),
         "answers": answers,
         "choice": choice,
+        "estimates": estimates,
     }
 
 

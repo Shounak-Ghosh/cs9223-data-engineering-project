@@ -1,0 +1,38 @@
+{
+  "api_calls_made": 0,
+  "created_at": "2026-12-08T14:57:05.723371+00:00",
+  "large_error_threshold": 0.1,
+  "near_tie_threshold": 0.05,
+  "outputs": {
+    "analysis.md": "cb4a472c26604acadffd1b36bcc0dee23fc3b48f3b6f959efe5f93904ba57341",
+    "q1_gap_buckets.csv": "c9db852292dd6b5b02cd115de99de274769e0bda6c5b692213b3b75c2c8f1bf9",
+    "q1_plan_gap.csv": "54020b42da8217f23cdf0eb911a44e316f6b7b63522e44a9e0466c0a027a84c3",
+    "q2_conditions.csv": "0757fed9bb17cfe98eafeadd00dd0771076d58e08120c18b7fc97d9c2e41ae0c",
+    "q2_seeds.csv": "a2a75e7cb32e18bba22f7619501b3748d3e1188c4cf790e241f2f621bd993fe4",
+    "q2_summary.csv": "fee39276776105c5e6076daa2c3a78df7136178e77e427aae8717e53bae389a7",
+    "q3_combining.csv": "7fecd4cc110bd1bf736a4c6bd915605d578a0eada8480f28b1d7894531310211",
+    "q3_flips_by_group.csv": "b1c50ddf0ce864889fecb13382c4c3fb1d8a4fc5ed60503a3fae0fa120eca708",
+    "tie_tolerance.csv": "fa8faf94e71395a90f3e5091a33cc08c34bf453882e0df2c87d829488015ee1d"
+  },
+  "python": "3.11.18",
+  "reports": {
+    "results/milestone6/cars-replay-input_tokens": "51aadc8285a201c22ca3a406da5beb0cb4fc50210f404eda6bc7234c72932bfd",
+    "results/milestone6/cars-replay-latency": "3cdfeb085fe93c8dcd0d85159ededf54a37c40df68b7edc68fdbd67332703673",
+    "results/milestone6/goemotions-replay-input_tokens": "4c24eb5509573cc265439ebd0eaee6652cdb46c7abf0632df1e7f2f1ca15cbf9",
+    "results/milestone6/goemotions-replay-latency": "f6032d970257931aff773f87a6bc8277f7b137de40f43c603edabd682dc939c4",
+    "results/milestone6/medical-replay-input_tokens": "426f9c0c2ef6fb3f4ec0d8f822aaccae026bdb0cd1bb669dd6613ffe11db1022",
+    "results/milestone6/medical-replay-latency": "d73e68a7539267f0d37f3781cf70ccd5a8d3fc24423477096ff4f5c834b6a842",
+    "results/milestone6/movie-replay-input_tokens": "5e47f2256d1e18f268a9be057d3d11317f322ea84775fbd444a59577d83c9f97",
+    "results/milestone6/movie-replay-latency": "97e6ea5b086723127499c968a9813909ee00779d5b8e425385b0b9c1045ad8cb"
+  },
+  "settings": [
+    "cheap-g5-k20",
+    "full-k20"
+  ],
+  "tolerances": [
+    0.0,
+    0.02,
+    0.05,
+    0.1
+  ]
+}

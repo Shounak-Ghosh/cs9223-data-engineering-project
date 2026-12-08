@@ -32,6 +32,7 @@ jev-benchmark = "jev_milestone_5.benchmark:main"
 jev-prepare-medical = "jev_milestone_6.prepare_medical:main"
 jev-prepare-cars = "jev_milestone_6.prepare_cars:main"
 jev-summary = "jev_milestone_6.summary:main"
+jev-failure-analysis = "jev_milestone_7.analysis:main"
 
 [dependency-groups]
 dev = [
@@ -46,4 +47,4 @@ build-backend = "hatchling.build"
 testpaths = ["tests"]
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/jev_milestone_1", "src/jev_milestone_2", "src/jev_milestone_3", "src/jev_milestone_4", "src/jev_milestone_5", "src/jev_milestone_6"]
+packages = ["src/jev_milestone_1", "src/jev_milestone_2", "src/jev_milestone_3", "src/jev_milestone_4", "src/jev_milestone_5", "src/jev_milestone_6", "src/jev_milestone_7"]

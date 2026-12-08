@@ -1,0 +1,28 @@
+dataset,query,field,value,rows,rows_with_any_filter_flip
+sembench-medical,skin AND fever,diagnosis,chicken pox,50,2
+sembench-medical,skin AND fever,diagnosis,dengue,50,1
+sembench-medical,skin AND fever,diagnosis,varicose veins,50,1
+sembench-medical,infectious AND respiratory,diagnosis,acne,50,4
+sembench-medical,infectious AND respiratory,diagnosis,allergy,50,1
+sembench-medical,infectious AND respiratory,diagnosis,cervical spondylosis,50,2
+sembench-medical,infectious AND respiratory,diagnosis,chicken pox,50,1
+sembench-medical,infectious AND respiratory,diagnosis,gastroesophageal reflux disease,50,1
+sembench-medical,infectious AND respiratory,diagnosis,peptic ulcer disease,50,2
+sembench-medical,infectious AND respiratory,diagnosis,psoriasis,50,1
+sembench-medical,infectious AND respiratory,diagnosis,urinary tract infection,50,1
+sembench-medical,infectious AND fever AND skin,diagnosis,acne,50,1
+sembench-medical,infectious AND fever AND skin,diagnosis,allergy,50,2
+sembench-medical,infectious AND fever AND skin,diagnosis,cervical spondylosis,50,1
+sembench-medical,infectious AND fever AND skin,diagnosis,chicken pox,50,4
+sembench-medical,infectious AND fever AND skin,diagnosis,dengue,50,1
+sembench-medical,infectious AND fever AND skin,diagnosis,diabetes,50,1
+sembench-medical,infectious AND fever AND skin,diagnosis,drug reaction,50,1
+sembench-medical,infectious AND fever AND skin,diagnosis,fungal infection,50,1
+sembench-medical,infectious AND fever AND skin,diagnosis,migraine,50,1
+sembench-medical,infectious AND fever AND skin,diagnosis,peptic ulcer disease,50,2
+sembench-medical,infectious AND fever AND skin,diagnosis,urinary tract infection,50,1
+sembench-medical,skin_detailed AND fever,diagnosis,urinary tract infection,50,1
+sembench-cars,crash AND brakes,component_class,AIR BAGS,101,1
+sembench-cars,crash AND brakes,component_class,VEHICLE SPEED CONTROL,48,1
+sembench-cars,injury AND airbags,component_class,AIR BAGS,101,1
+sembench-cars,crash AND injury AND airbags,component_class,AIR BAGS,101,1

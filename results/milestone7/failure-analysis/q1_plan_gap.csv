@@ -1,0 +1,209 @@
+dataset,query,n_filters,objective,setting,oracle_plan,true_gap,picked_oracle_plan,mean_regret,max_regret
+sembench-movie,acting_quality AND positive,2,input_tokens,cheap-g10-k10,"combined:acting_quality,positive",0.10334992110693042,0.9,0.010334992110693043,0.10334992110693042
+sembench-movie,acting_quality AND positive,2,input_tokens,cheap-g10-k20,"combined:acting_quality,positive",0.10334992110693042,0.95,0.005167496055346521,0.10334992110693042
+sembench-movie,acting_quality AND positive,2,input_tokens,cheap-g3-k10,"combined:acting_quality,positive",0.10334992110693042,0.9,0.010334992110693043,0.10334992110693042
+sembench-movie,acting_quality AND positive,2,input_tokens,cheap-g3-k20,"combined:acting_quality,positive",0.10334992110693042,1.0,0.0,0.0
+sembench-movie,acting_quality AND positive,2,input_tokens,cheap-g5-k10,"combined:acting_quality,positive",0.10334992110693042,0.9,0.010334992110693043,0.10334992110693042
+sembench-movie,acting_quality AND positive,2,input_tokens,cheap-g5-k20,"combined:acting_quality,positive",0.10334992110693042,0.95,0.005167496055346521,0.10334992110693042
+sembench-movie,acting_quality AND positive,2,input_tokens,full-k10,"combined:acting_quality,positive",0.10334992110693042,0.9,0.010334992110693043,0.10334992110693042
+sembench-movie,acting_quality AND positive,2,input_tokens,full-k20,"combined:acting_quality,positive",0.10334992110693042,0.95,0.005167496055346521,0.10334992110693042
+sembench-movie,acting_quality AND positive,2,latency,cheap-g10-k10,"combined:acting_quality,positive",0.1182731023991046,0.6,0.04730924095964184,0.1182731023991046
+sembench-movie,acting_quality AND positive,2,latency,cheap-g10-k20,"combined:acting_quality,positive",0.1182731023991046,0.75,0.02956827559977615,0.1182731023991046
+sembench-movie,acting_quality AND positive,2,latency,cheap-g3-k10,"combined:acting_quality,positive",0.1182731023991046,0.65,0.04139558583968661,0.1182731023991046
+sembench-movie,acting_quality AND positive,2,latency,cheap-g3-k20,"combined:acting_quality,positive",0.1182731023991046,0.7,0.03548193071973138,0.1182731023991046
+sembench-movie,acting_quality AND positive,2,latency,cheap-g5-k10,"combined:acting_quality,positive",0.1182731023991046,0.75,0.02956827559977615,0.1182731023991046
+sembench-movie,acting_quality AND positive,2,latency,cheap-g5-k20,"combined:acting_quality,positive",0.1182731023991046,0.7,0.03548193071973138,0.1182731023991046
+sembench-movie,acting_quality AND positive,2,latency,full-k10,"combined:acting_quality,positive",0.1182731023991046,0.6,0.04730924095964184,0.1182731023991046
+sembench-movie,acting_quality AND positive,2,latency,full-k20,"combined:acting_quality,positive",0.1182731023991046,0.9,0.01182731023991046,0.1182731023991046
+goemotions,gratitude AND admiration,2,input_tokens,cheap-g10-k10,"combined:gratitude,admiration",0.03039384956184632,0.75,0.0075984623904616355,0.030393849561846542
+goemotions,gratitude AND admiration,2,input_tokens,cheap-g10-k20,"combined:gratitude,admiration",0.03039384956184632,0.55,0.013677232302830944,0.030393849561846542
+goemotions,gratitude AND admiration,2,input_tokens,cheap-g3-k10,"combined:gratitude,admiration",0.03039384956184632,0.75,0.0075984623904616355,0.030393849561846542
+goemotions,gratitude AND admiration,2,input_tokens,cheap-g3-k20,"combined:gratitude,admiration",0.03039384956184632,0.55,0.013677232302830944,0.030393849561846542
+goemotions,gratitude AND admiration,2,input_tokens,cheap-g5-k10,"combined:gratitude,admiration",0.03039384956184632,0.75,0.0075984623904616355,0.030393849561846542
+goemotions,gratitude AND admiration,2,input_tokens,cheap-g5-k20,"combined:gratitude,admiration",0.03039384956184632,0.45,0.016716617259015597,0.030393849561846542
+goemotions,gratitude AND admiration,2,input_tokens,full-k10,"combined:gratitude,admiration",0.03039384956184632,0.75,0.0075984623904616355,0.030393849561846542
+goemotions,gratitude AND admiration,2,input_tokens,full-k20,"combined:gratitude,admiration",0.03039384956184632,0.45,0.016716617259015597,0.030393849561846542
+goemotions,admiration AND optimism,2,input_tokens,cheap-g10-k10,"combined:admiration,optimism",0.038681162693163795,0.7,0.011604348807949139,0.038681162693163795
+goemotions,admiration AND optimism,2,input_tokens,cheap-g10-k20,"combined:admiration,optimism",0.038681162693163795,0.7,0.011604348807949139,0.038681162693163795
+goemotions,admiration AND optimism,2,input_tokens,cheap-g3-k10,"combined:admiration,optimism",0.038681162693163795,0.7,0.011604348807949139,0.038681162693163795
+goemotions,admiration AND optimism,2,input_tokens,cheap-g3-k20,"combined:admiration,optimism",0.038681162693163795,0.6,0.015472465077265518,0.038681162693163795
+goemotions,admiration AND optimism,2,input_tokens,cheap-g5-k10,"combined:admiration,optimism",0.038681162693163795,0.7,0.011604348807949139,0.038681162693163795
+goemotions,admiration AND optimism,2,input_tokens,cheap-g5-k20,"combined:admiration,optimism",0.038681162693163795,0.6,0.015472465077265518,0.038681162693163795
+goemotions,admiration AND optimism,2,input_tokens,full-k10,"combined:admiration,optimism",0.038681162693163795,0.7,0.011604348807949139,0.038681162693163795
+goemotions,admiration AND optimism,2,input_tokens,full-k20,"combined:admiration,optimism",0.038681162693163795,0.6,0.015472465077265518,0.038681162693163795
+goemotions,gratitude AND optimism,2,input_tokens,cheap-g10-k10,"combined:gratitude,optimism",0.02734032535636577,0.45,0.019396369776276866,0.044777088677468546
+goemotions,gratitude AND optimism,2,input_tokens,cheap-g10-k20,"combined:gratitude,optimism",0.02734032535636577,0.35,0.01951488781374803,0.044777088677468546
+goemotions,gratitude AND optimism,2,input_tokens,cheap-g3-k10,"combined:gratitude,optimism",0.02734032535636577,0.45,0.019396369776276866,0.044777088677468546
+goemotions,gratitude AND optimism,2,input_tokens,cheap-g3-k20,"combined:gratitude,optimism",0.02734032535636577,0.35,0.020386725979803167,0.044777088677468546
+goemotions,gratitude AND optimism,2,input_tokens,cheap-g5-k10,"combined:gratitude,optimism",0.02734032535636577,0.45,0.019396369776276866,0.044777088677468546
+goemotions,gratitude AND optimism,2,input_tokens,cheap-g5-k20,"combined:gratitude,optimism",0.02734032535636577,0.35,0.020386725979803167,0.044777088677468546
+goemotions,gratitude AND optimism,2,input_tokens,full-k10,"combined:gratitude,optimism",0.02734032535636577,0.45,0.019396369776276866,0.044777088677468546
+goemotions,gratitude AND optimism,2,input_tokens,full-k20,"combined:gratitude,optimism",0.02734032535636577,0.3,0.022625580413676592,0.044777088677468546
+goemotions,gratitude AND admiration AND optimism,3,input_tokens,cheap-g10-k10,"sequential:gratitude,optimism,admiration",0.008565842152633563,0.05,0.02045560348840819,0.04344992396263314
+goemotions,gratitude AND admiration AND optimism,3,input_tokens,cheap-g10-k20,"sequential:gratitude,optimism,admiration",0.008565842152633563,0.1,0.014265541106731616,0.04344992396263314
+goemotions,gratitude AND admiration AND optimism,3,input_tokens,cheap-g3-k10,"sequential:gratitude,optimism,admiration",0.008565842152633563,0.05,0.018700536916917542,0.04344992396263314
+goemotions,gratitude AND admiration AND optimism,3,input_tokens,cheap-g3-k20,"sequential:gratitude,optimism,admiration",0.008565842152633563,0.1,0.014254678625740957,0.04344992396263314
+goemotions,gratitude AND admiration AND optimism,3,input_tokens,cheap-g5-k10,"sequential:gratitude,optimism,admiration",0.008565842152633563,0.0,0.02088389559603986,0.04344992396263314
+goemotions,gratitude AND admiration AND optimism,3,input_tokens,cheap-g5-k20,"sequential:gratitude,optimism,admiration",0.008565842152633563,0.1,0.014265541106731616,0.04344992396263314
+goemotions,gratitude AND admiration AND optimism,3,input_tokens,full-k10,"sequential:gratitude,optimism,admiration",0.008565842152633563,0.05,0.02045560348840819,0.04344992396263314
+goemotions,gratitude AND admiration AND optimism,3,input_tokens,full-k20,"sequential:gratitude,optimism,admiration",0.008565842152633563,0.1,0.014265541106731616,0.04344992396263314
+goemotions,gratitude AND admiration,2,latency,cheap-g10-k10,"combined:gratitude,admiration",0.12995137627656894,0.85,0.019492706441485375,0.12995137627656916
+goemotions,gratitude AND admiration,2,latency,cheap-g10-k20,"combined:gratitude,admiration",0.12995137627656894,0.85,0.019492706441485375,0.12995137627656916
+goemotions,gratitude AND admiration,2,latency,cheap-g3-k10,"combined:gratitude,admiration",0.12995137627656894,0.7,0.03898541288297075,0.12995137627656916
+goemotions,gratitude AND admiration,2,latency,cheap-g3-k20,"combined:gratitude,admiration",0.12995137627656894,0.55,0.06639613199777067,0.28831162974286006
+goemotions,gratitude AND admiration,2,latency,cheap-g5-k10,"combined:gratitude,admiration",0.12995137627656894,0.8,0.03390828792862838,0.28831162974286006
+goemotions,gratitude AND admiration,2,latency,cheap-g5-k20,"combined:gratitude,admiration",0.12995137627656894,0.7,0.03898541288297075,0.12995137627656916
+goemotions,gratitude AND admiration,2,latency,full-k10,"combined:gratitude,admiration",0.12995137627656894,0.85,0.019492706441485375,0.12995137627656916
+goemotions,gratitude AND admiration,2,latency,full-k20,"combined:gratitude,admiration",0.12995137627656894,0.95,0.006497568813828458,0.12995137627656916
+goemotions,admiration AND optimism,2,latency,cheap-g10-k10,"combined:admiration,optimism",0.018577170075655625,0.7,0.0055731510226966876,0.018577170075655625
+goemotions,admiration AND optimism,2,latency,cheap-g10-k20,"combined:admiration,optimism",0.018577170075655625,0.6,0.0074308680302622495,0.018577170075655625
+goemotions,admiration AND optimism,2,latency,cheap-g3-k10,"combined:admiration,optimism",0.018577170075655625,0.8,0.0037154340151311247,0.018577170075655625
+goemotions,admiration AND optimism,2,latency,cheap-g3-k20,"combined:admiration,optimism",0.018577170075655625,0.6,0.0074308680302622495,0.018577170075655625
+goemotions,admiration AND optimism,2,latency,cheap-g5-k10,"combined:admiration,optimism",0.018577170075655625,0.7,0.0055731510226966876,0.018577170075655625
+goemotions,admiration AND optimism,2,latency,cheap-g5-k20,"combined:admiration,optimism",0.018577170075655625,0.6,0.0074308680302622495,0.018577170075655625
+goemotions,admiration AND optimism,2,latency,full-k10,"combined:admiration,optimism",0.018577170075655625,0.7,0.0055731510226966876,0.018577170075655625
+goemotions,admiration AND optimism,2,latency,full-k20,"combined:admiration,optimism",0.018577170075655625,0.75,0.004644292518913906,0.018577170075655625
+goemotions,gratitude AND optimism,2,latency,cheap-g10-k10,"combined:gratitude,optimism",0.023683007982223225,0.6,0.022470679515181547,0.11033285013083827
+goemotions,gratitude AND optimism,2,latency,cheap-g10-k20,"combined:gratitude,optimism",0.023683007982223225,0.35,0.0240589394033066,0.11033285013083827
+goemotions,gratitude AND optimism,2,latency,cheap-g3-k10,"combined:gratitude,optimism",0.023683007982223225,0.45,0.034688114927376536,0.11033285013083827
+goemotions,gratitude AND optimism,2,latency,cheap-g3-k20,"combined:gratitude,optimism",0.023683007982223225,0.3,0.04257305823214077,0.11033285013083827
+goemotions,gratitude AND optimism,2,latency,cheap-g5-k10,"combined:gratitude,optimism",0.023683007982223225,0.35,0.037056415725598854,0.11033285013083827
+goemotions,gratitude AND optimism,2,latency,cheap-g5-k20,"combined:gratitude,optimism",0.023683007982223225,0.45,0.02602313071251503,0.11033285013083827
+goemotions,gratitude AND optimism,2,latency,full-k10,"combined:gratitude,optimism",0.023683007982223225,0.6,0.018138187407750795,0.11033285013083827
+goemotions,gratitude AND optimism,2,latency,full-k20,"combined:gratitude,optimism",0.023683007982223225,0.55,0.014989845699431204,0.11033285013083827
+goemotions,gratitude AND admiration AND optimism,3,latency,cheap-g10-k10,"combined:gratitude,admiration,optimism",0.01780368541857702,0.55,0.026920180476303058,0.10555039431419333
+goemotions,gratitude AND admiration AND optimism,3,latency,cheap-g10-k20,"combined:gratitude,admiration,optimism",0.01780368541857702,0.55,0.014207686407498666,0.10234601300892954
+goemotions,gratitude AND admiration AND optimism,3,latency,cheap-g3-k10,"combined:gratitude,admiration,optimism",0.01780368541857702,0.55,0.03680838129568705,0.10555039431419333
+goemotions,gratitude AND admiration AND optimism,3,latency,cheap-g3-k20,"combined:gratitude,admiration,optimism",0.01780368541857702,0.4,0.04078382803381068,0.10555039431419333
+goemotions,gratitude AND admiration AND optimism,3,latency,cheap-g5-k10,"combined:gratitude,admiration,optimism",0.01780368541857702,0.45,0.040717880492429324,0.10555039431419333
+goemotions,gratitude AND admiration AND optimism,3,latency,cheap-g5-k20,"combined:gratitude,admiration,optimism",0.01780368541857702,0.5,0.020469661918019022,0.10555039431419333
+goemotions,gratitude AND admiration AND optimism,3,latency,full-k10,"combined:gratitude,admiration,optimism",0.01780368541857702,0.55,0.026920180476303058,0.10555039431419333
+goemotions,gratitude AND admiration AND optimism,3,latency,full-k20,"combined:gratitude,admiration,optimism",0.01780368541857702,0.6,0.020947498166057565,0.10555039431419333
+sembench-medical,skin AND fever,2,input_tokens,cheap-g10-k10,"combined:skin,fever",0.16475093850903932,0.75,0.04118773462725983,0.16475093850903932
+sembench-medical,skin AND fever,2,input_tokens,cheap-g10-k20,"combined:skin,fever",0.16475093850903932,0.95,0.008237546925451967,0.16475093850903932
+sembench-medical,skin AND fever,2,input_tokens,cheap-g3-k10,"combined:skin,fever",0.16475093850903932,0.8,0.03295018770180787,0.16475093850903932
+sembench-medical,skin AND fever,2,input_tokens,cheap-g3-k20,"combined:skin,fever",0.16475093850903932,1.0,0.0,0.0
+sembench-medical,skin AND fever,2,input_tokens,cheap-g5-k10,"combined:skin,fever",0.16475093850903932,0.75,0.04118773462725983,0.16475093850903932
+sembench-medical,skin AND fever,2,input_tokens,cheap-g5-k20,"combined:skin,fever",0.16475093850903932,1.0,0.0,0.0
+sembench-medical,skin AND fever,2,input_tokens,full-k10,"combined:skin,fever",0.16475093850903932,0.75,0.04118773462725983,0.16475093850903932
+sembench-medical,skin AND fever,2,input_tokens,full-k20,"combined:skin,fever",0.16475093850903932,1.0,0.0,0.0
+sembench-medical,infectious AND respiratory,2,input_tokens,cheap-g10-k10,"combined:infectious,respiratory",0.15302750522596775,1.0,0.0,0.0
+sembench-medical,infectious AND respiratory,2,input_tokens,cheap-g10-k20,"combined:infectious,respiratory",0.15302750522596775,0.95,0.007651375261298376,0.15302750522596753
+sembench-medical,infectious AND respiratory,2,input_tokens,cheap-g3-k10,"combined:infectious,respiratory",0.15302750522596775,1.0,0.0,0.0
+sembench-medical,infectious AND respiratory,2,input_tokens,cheap-g3-k20,"combined:infectious,respiratory",0.15302750522596775,0.95,0.007651375261298376,0.15302750522596753
+sembench-medical,infectious AND respiratory,2,input_tokens,cheap-g5-k10,"combined:infectious,respiratory",0.15302750522596775,1.0,0.0,0.0
+sembench-medical,infectious AND respiratory,2,input_tokens,cheap-g5-k20,"combined:infectious,respiratory",0.15302750522596775,0.95,0.007651375261298376,0.15302750522596753
+sembench-medical,infectious AND respiratory,2,input_tokens,full-k10,"combined:infectious,respiratory",0.15302750522596775,1.0,0.0,0.0
+sembench-medical,infectious AND respiratory,2,input_tokens,full-k20,"combined:infectious,respiratory",0.15302750522596775,1.0,0.0,0.0
+sembench-medical,infectious AND fever AND skin,3,input_tokens,cheap-g10-k10,"combined:infectious,fever,skin",0.14427189108129057,0.55,0.06940754442692347,0.2339757598881449
+sembench-medical,infectious AND fever AND skin,3,input_tokens,cheap-g10-k20,"combined:infectious,fever,skin",0.14427189108129057,0.95,0.007213594554064529,0.14427189108129057
+sembench-medical,infectious AND fever AND skin,3,input_tokens,cheap-g3-k10,"combined:infectious,fever,skin",0.14427189108129057,0.6,0.06219394987285894,0.2339757598881449
+sembench-medical,infectious AND fever AND skin,3,input_tokens,cheap-g3-k20,"combined:infectious,fever,skin",0.14427189108129057,1.0,0.0,0.0
+sembench-medical,infectious AND fever AND skin,3,input_tokens,cheap-g5-k10,"combined:infectious,fever,skin",0.14427189108129057,0.55,0.06940754442692347,0.2339757598881449
+sembench-medical,infectious AND fever AND skin,3,input_tokens,cheap-g5-k20,"combined:infectious,fever,skin",0.14427189108129057,1.0,0.0,0.0
+sembench-medical,infectious AND fever AND skin,3,input_tokens,full-k10,"combined:infectious,fever,skin",0.14427189108129057,0.55,0.06940754442692347,0.2339757598881449
+sembench-medical,infectious AND fever AND skin,3,input_tokens,full-k20,"combined:infectious,fever,skin",0.14427189108129057,1.0,0.0,0.0
+sembench-medical,skin_detailed AND fever,2,input_tokens,cheap-g10-k10,"sequential:fever,skin_detailed",0.05308338967682924,0.6,0.03898243646212346,0.171410593619441
+sembench-medical,skin_detailed AND fever,2,input_tokens,cheap-g10-k20,"sequential:fever,skin_detailed",0.05308338967682924,0.75,0.01327084741920731,0.05308338967682924
+sembench-medical,skin_detailed AND fever,2,input_tokens,cheap-g3-k10,"sequential:fever,skin_detailed",0.05308338967682924,0.6,0.03898243646212346,0.171410593619441
+sembench-medical,skin_detailed AND fever,2,input_tokens,cheap-g3-k20,"sequential:fever,skin_detailed",0.05308338967682924,0.7,0.01592501690304877,0.05308338967682924
+sembench-medical,skin_detailed AND fever,2,input_tokens,cheap-g5-k10,"sequential:fever,skin_detailed",0.05308338967682924,0.6,0.03898243646212346,0.171410593619441
+sembench-medical,skin_detailed AND fever,2,input_tokens,cheap-g5-k20,"sequential:fever,skin_detailed",0.05308338967682924,0.7,0.01592501690304877,0.05308338967682924
+sembench-medical,skin_detailed AND fever,2,input_tokens,full-k10,"sequential:fever,skin_detailed",0.05308338967682924,0.6,0.03898243646212346,0.171410593619441
+sembench-medical,skin_detailed AND fever,2,input_tokens,full-k20,"sequential:fever,skin_detailed",0.05308338967682924,0.75,0.01327084741920731,0.05308338967682924
+sembench-medical,skin AND fever,2,latency,cheap-g10-k10,"combined:skin,fever",0.3929163020033115,0.85,0.058937445300496695,0.3929163020033113
+sembench-medical,skin AND fever,2,latency,cheap-g10-k20,"combined:skin,fever",0.3929163020033115,0.85,0.059966473336537617,0.4134968627241298
+sembench-medical,skin AND fever,2,latency,cheap-g3-k10,"combined:skin,fever",0.3929163020033115,0.75,0.10028713157290967,0.4134968627241298
+sembench-medical,skin AND fever,2,latency,cheap-g3-k20,"combined:skin,fever",0.3929163020033115,0.65,0.14060778980928174,0.4134968627241298
+sembench-medical,skin AND fever,2,latency,cheap-g5-k10,"combined:skin,fever",0.3929163020033115,0.75,0.10028713157290967,0.4134968627241298
+sembench-medical,skin AND fever,2,latency,cheap-g5-k20,"combined:skin,fever",0.3929163020033115,0.75,0.1013161596089506,0.4134968627241298
+sembench-medical,skin AND fever,2,latency,full-k10,"combined:skin,fever",0.3929163020033115,0.85,0.058937445300496695,0.3929163020033113
+sembench-medical,skin AND fever,2,latency,full-k20,"combined:skin,fever",0.3929163020033115,0.95,0.019645815100165564,0.3929163020033113
+sembench-medical,infectious AND respiratory,2,latency,cheap-g10-k10,"combined:infectious,respiratory",0.3093112269632947,0.75,0.07732780674082368,0.3093112269632947
+sembench-medical,infectious AND respiratory,2,latency,cheap-g10-k20,"combined:infectious,respiratory",0.3093112269632947,0.75,0.07732780674082368,0.3093112269632947
+sembench-medical,infectious AND respiratory,2,latency,cheap-g3-k10,"combined:infectious,respiratory",0.3093112269632947,0.45,0.1701211748298121,0.3093112269632947
+sembench-medical,infectious AND respiratory,2,latency,cheap-g3-k20,"combined:infectious,respiratory",0.3093112269632947,0.6,0.12372449078531789,0.3093112269632947
+sembench-medical,infectious AND respiratory,2,latency,cheap-g5-k10,"combined:infectious,respiratory",0.3093112269632947,0.65,0.10825892943715315,0.3093112269632947
+sembench-medical,infectious AND respiratory,2,latency,cheap-g5-k20,"combined:infectious,respiratory",0.3093112269632947,0.65,0.10825892943715315,0.3093112269632947
+sembench-medical,infectious AND respiratory,2,latency,full-k10,"combined:infectious,respiratory",0.3093112269632947,0.75,0.07732780674082368,0.3093112269632947
+sembench-medical,infectious AND respiratory,2,latency,full-k20,"combined:infectious,respiratory",0.3093112269632947,0.7,0.09279336808898841,0.3093112269632947
+sembench-medical,infectious AND fever AND skin,3,latency,cheap-g10-k10,"combined:infectious,fever,skin",0.9776594479053706,0.95,0.04888297239526852,0.9776594479053704
+sembench-medical,infectious AND fever AND skin,3,latency,cheap-g10-k20,"combined:infectious,fever,skin",0.9776594479053706,0.95,0.05030405465327163,1.0060810930654327
+sembench-medical,infectious AND fever AND skin,3,latency,cheap-g3-k10,"combined:infectious,fever,skin",0.9776594479053706,1.0,0.0,0.0
+sembench-medical,infectious AND fever AND skin,3,latency,cheap-g3-k20,"combined:infectious,fever,skin",0.9776594479053706,1.0,0.0,0.0
+sembench-medical,infectious AND fever AND skin,3,latency,cheap-g5-k10,"combined:infectious,fever,skin",0.9776594479053706,0.95,0.04888297239526852,0.9776594479053704
+sembench-medical,infectious AND fever AND skin,3,latency,cheap-g5-k20,"combined:infectious,fever,skin",0.9776594479053706,1.0,0.0,0.0
+sembench-medical,infectious AND fever AND skin,3,latency,full-k10,"combined:infectious,fever,skin",0.9776594479053706,0.95,0.04888297239526852,0.9776594479053704
+sembench-medical,infectious AND fever AND skin,3,latency,full-k20,"combined:infectious,fever,skin",0.9776594479053706,1.0,0.0,0.0
+sembench-medical,skin_detailed AND fever,2,latency,cheap-g10-k10,"combined:skin_detailed,fever",0.9569373724065646,0.95,0.0512439797050019,1.024879594100038
+sembench-medical,skin_detailed AND fever,2,latency,cheap-g10-k20,"combined:skin_detailed,fever",0.9569373724065646,1.0,0.0,0.0
+sembench-medical,skin_detailed AND fever,2,latency,cheap-g3-k10,"combined:skin_detailed,fever",0.9569373724065646,0.95,0.047846868620328234,0.9569373724065646
+sembench-medical,skin_detailed AND fever,2,latency,cheap-g3-k20,"combined:skin_detailed,fever",0.9569373724065646,0.95,0.047846868620328234,0.9569373724065646
+sembench-medical,skin_detailed AND fever,2,latency,cheap-g5-k10,"combined:skin_detailed,fever",0.9569373724065646,0.95,0.047846868620328234,0.9569373724065646
+sembench-medical,skin_detailed AND fever,2,latency,cheap-g5-k20,"combined:skin_detailed,fever",0.9569373724065646,1.0,0.0,0.0
+sembench-medical,skin_detailed AND fever,2,latency,full-k10,"combined:skin_detailed,fever",0.9569373724065646,0.95,0.0512439797050019,1.024879594100038
+sembench-medical,skin_detailed AND fever,2,latency,full-k20,"combined:skin_detailed,fever",0.9569373724065646,1.0,0.0,0.0
+sembench-cars,crash AND injury,2,input_tokens,cheap-g10-k10,"combined:crash,injury",0.1501178635083078,0.85,0.022517679526246205,0.15011786350830802
+sembench-cars,crash AND injury,2,input_tokens,cheap-g10-k20,"combined:crash,injury",0.1501178635083078,0.8,0.030023572701661606,0.15011786350830802
+sembench-cars,crash AND injury,2,input_tokens,cheap-g3-k10,"combined:crash,injury",0.1501178635083078,0.8,0.030023572701661606,0.15011786350830802
+sembench-cars,crash AND injury,2,input_tokens,cheap-g3-k20,"combined:crash,injury",0.1501178635083078,0.8,0.030023572701661606,0.15011786350830802
+sembench-cars,crash AND injury,2,input_tokens,cheap-g5-k10,"combined:crash,injury",0.1501178635083078,0.75,0.037529465877077006,0.15011786350830802
+sembench-cars,crash AND injury,2,input_tokens,cheap-g5-k20,"combined:crash,injury",0.1501178635083078,0.9,0.015011786350830803,0.15011786350830802
+sembench-cars,crash AND injury,2,input_tokens,full-k10,"combined:crash,injury",0.1501178635083078,0.85,0.022517679526246205,0.15011786350830802
+sembench-cars,crash AND injury,2,input_tokens,full-k20,"combined:crash,injury",0.1501178635083078,0.95,0.007505893175415401,0.15011786350830802
+sembench-cars,crash AND brakes,2,input_tokens,cheap-g10-k10,"combined:crash,brakes",0.0879332799876793,0.55,0.03956997599445559,0.08793327998767908
+sembench-cars,crash AND brakes,2,input_tokens,cheap-g10-k20,"combined:crash,brakes",0.0879332799876793,0.8,0.017586655997535817,0.08793327998767908
+sembench-cars,crash AND brakes,2,input_tokens,cheap-g3-k10,"combined:crash,brakes",0.0879332799876793,0.7,0.026379983996303723,0.08793327998767908
+sembench-cars,crash AND brakes,2,input_tokens,cheap-g3-k20,"combined:crash,brakes",0.0879332799876793,0.8,0.017586655997535817,0.08793327998767908
+sembench-cars,crash AND brakes,2,input_tokens,cheap-g5-k10,"combined:crash,brakes",0.0879332799876793,0.65,0.03077664799568768,0.08793327998767908
+sembench-cars,crash AND brakes,2,input_tokens,cheap-g5-k20,"combined:crash,brakes",0.0879332799876793,0.75,0.02198331999691977,0.08793327998767908
+sembench-cars,crash AND brakes,2,input_tokens,full-k10,"combined:crash,brakes",0.0879332799876793,0.55,0.03956997599445559,0.08793327998767908
+sembench-cars,crash AND brakes,2,input_tokens,full-k20,"combined:crash,brakes",0.0879332799876793,0.95,0.004396663999383954,0.08793327998767908
+sembench-cars,injury AND airbags,2,input_tokens,cheap-g10-k10,"combined:injury,airbags",0.07846373191870182,0.7,0.03517239971280892,0.15601893283335766
+sembench-cars,injury AND airbags,2,input_tokens,cheap-g10-k20,"combined:injury,airbags",0.07846373191870182,0.85,0.015647319833538065,0.15601893283335766
+sembench-cars,injury AND airbags,2,input_tokens,cheap-g3-k10,"combined:injury,airbags",0.07846373191870182,0.7,0.03129463966707613,0.15601893283335766
+sembench-cars,injury AND airbags,2,input_tokens,cheap-g3-k20,"combined:injury,airbags",0.07846373191870182,0.6,0.043018772904679106,0.15601893283335766
+sembench-cars,injury AND airbags,2,input_tokens,cheap-g5-k10,"combined:injury,airbags",0.07846373191870182,0.65,0.03909558630874401,0.15601893283335766
+sembench-cars,injury AND airbags,2,input_tokens,cheap-g5-k20,"combined:injury,airbags",0.07846373191870182,0.7,0.027416879621343336,0.15601893283335766
+sembench-cars,injury AND airbags,2,input_tokens,full-k10,"combined:injury,airbags",0.07846373191870182,0.7,0.03517239971280892,0.15601893283335766
+sembench-cars,injury AND airbags,2,input_tokens,full-k20,"combined:injury,airbags",0.07846373191870182,0.85,0.015647319833538065,0.15601893283335766
+sembench-cars,crash AND injury AND airbags,3,input_tokens,cheap-g10-k10,"combined:crash,injury,airbags",0.09932293931300062,0.65,0.05141362163717263,0.17383557658043491
+sembench-cars,crash AND injury AND airbags,3,input_tokens,cheap-g10-k20,"combined:crash,injury,airbags",0.09932293931300062,0.75,0.03593113007999843,0.17383557658043491
+sembench-cars,crash AND injury AND airbags,3,input_tokens,cheap-g3-k10,"combined:crash,injury,airbags",0.09932293931300062,0.6,0.05265413673945096,0.17383557658043491
+sembench-cars,crash AND injury AND airbags,3,input_tokens,cheap-g3-k20,"combined:crash,injury,airbags",0.09932293931300062,0.65,0.04776449011216781,0.17383557658043491
+sembench-cars,crash AND injury AND airbags,3,input_tokens,cheap-g5-k10,"combined:crash,injury,airbags",0.09932293931300062,0.55,0.06317048133097511,0.17383557658043491
+sembench-cars,crash AND injury AND airbags,3,input_tokens,cheap-g5-k20,"combined:crash,injury,airbags",0.09932293931300062,0.7,0.039072711283146065,0.17383557658043491
+sembench-cars,crash AND injury AND airbags,3,input_tokens,full-k10,"combined:crash,injury,airbags",0.09932293931300062,0.65,0.05141362163717263,0.17383557658043491
+sembench-cars,crash AND injury AND airbags,3,input_tokens,full-k20,"combined:crash,injury,airbags",0.09932293931300062,0.85,0.022273204285326642,0.17383557658043491
+sembench-cars,crash AND injury,2,latency,cheap-g10-k10,"combined:crash,injury",0.6500200991997545,0.95,0.03250100495998772,0.6500200991997545
+sembench-cars,crash AND injury,2,latency,cheap-g10-k20,"combined:crash,injury",0.6500200991997545,1.0,0.0,0.0
+sembench-cars,crash AND injury,2,latency,cheap-g3-k10,"combined:crash,injury",0.6500200991997545,0.85,0.09750301487996317,0.6500200991997545
+sembench-cars,crash AND injury,2,latency,cheap-g3-k20,"combined:crash,injury",0.6500200991997545,0.9,0.06500200991997544,0.6500200991997545
+sembench-cars,crash AND injury,2,latency,cheap-g5-k10,"combined:crash,injury",0.6500200991997545,0.85,0.09750301487996317,0.6500200991997545
+sembench-cars,crash AND injury,2,latency,cheap-g5-k20,"combined:crash,injury",0.6500200991997545,0.9,0.06500200991997544,0.6500200991997545
+sembench-cars,crash AND injury,2,latency,full-k10,"combined:crash,injury",0.6500200991997545,0.95,0.03250100495998772,0.6500200991997545
+sembench-cars,crash AND injury,2,latency,full-k20,"combined:crash,injury",0.6500200991997545,1.0,0.0,0.0
+sembench-cars,crash AND brakes,2,latency,cheap-g10-k10,"combined:crash,brakes",0.3293133593154376,0.9,0.03293133593154376,0.3293133593154376
+sembench-cars,crash AND brakes,2,latency,cheap-g10-k20,"combined:crash,brakes",0.3293133593154376,0.9,0.03293133593154376,0.3293133593154376
+sembench-cars,crash AND brakes,2,latency,cheap-g3-k10,"combined:crash,brakes",0.3293133593154376,0.85,0.04939700389731564,0.3293133593154376
+sembench-cars,crash AND brakes,2,latency,cheap-g3-k20,"combined:crash,brakes",0.3293133593154376,0.75,0.0823283398288594,0.3293133593154376
+sembench-cars,crash AND brakes,2,latency,cheap-g5-k10,"combined:crash,brakes",0.3293133593154376,0.75,0.0823283398288594,0.3293133593154376
+sembench-cars,crash AND brakes,2,latency,cheap-g5-k20,"combined:crash,brakes",0.3293133593154376,0.95,0.01646566796577188,0.3293133593154376
+sembench-cars,crash AND brakes,2,latency,full-k10,"combined:crash,brakes",0.3293133593154376,0.9,0.03293133593154376,0.3293133593154376
+sembench-cars,crash AND brakes,2,latency,full-k20,"combined:crash,brakes",0.3293133593154376,1.0,0.0,0.0
+sembench-cars,injury AND airbags,2,latency,cheap-g10-k10,"combined:injury,airbags",0.43045529539761884,0.8,0.09526255436373676,0.5221702482397486
+sembench-cars,injury AND airbags,2,latency,cheap-g10-k20,"combined:injury,airbags",0.43045529539761884,0.8,0.09984830200584324,0.5221702482397486
+sembench-cars,injury AND airbags,2,latency,cheap-g3-k10,"combined:injury,airbags",0.43045529539761884,0.7,0.14747957918771162,0.5221702482397486
+sembench-cars,injury AND airbags,2,latency,cheap-g3-k20,"combined:injury,airbags",0.43045529539761884,0.65,0.1644165963154861,0.5221702482397486
+sembench-cars,injury AND airbags,2,latency,cheap-g5-k10,"combined:injury,airbags",0.43045529539761884,0.7,0.14289383154560514,0.5221702482397486
+sembench-cars,injury AND airbags,2,latency,cheap-g5-k20,"combined:injury,airbags",0.43045529539761884,0.6,0.19511085636958,0.5221702482397486
+sembench-cars,injury AND airbags,2,latency,full-k10,"combined:injury,airbags",0.43045529539761884,0.8,0.09526255436373676,0.5221702482397486
+sembench-cars,injury AND airbags,2,latency,full-k20,"combined:injury,airbags",0.43045529539761884,0.95,0.026108512411987427,0.5221702482397486
+sembench-cars,crash AND injury AND airbags,3,latency,cheap-g10-k10,"combined:crash,injury,airbags",0.3182685697452441,0.75,0.10393691736147982,0.6823726415011422
+sembench-cars,crash AND injury AND airbags,3,latency,cheap-g10-k20,"combined:crash,injury,airbags",0.3182685697452441,0.75,0.09553331668154079,0.39731163654733637
+sembench-cars,crash AND injury AND airbags,3,latency,cheap-g3-k10,"combined:crash,injury,airbags",0.3182685697452441,0.55,0.16740645908042145,0.39731163654733637
+sembench-cars,crash AND injury AND airbags,3,latency,cheap-g3-k20,"combined:crash,injury,airbags",0.3182685697452441,0.65,0.13336718410862777,0.39731163654733637
+sembench-cars,crash AND injury AND airbags,3,latency,cheap-g5-k10,"combined:crash,injury,airbags",0.3182685697452441,0.6,0.1636912237283916,0.6823726415011422
+sembench-cars,crash AND injury AND airbags,3,latency,cheap-g5-k20,"combined:crash,injury,airbags",0.3182685697452441,0.65,0.13526448033627442,0.39731163654733637
+sembench-cars,crash AND injury AND airbags,3,latency,full-k10,"combined:crash,injury,airbags",0.3182685697452441,0.75,0.10788907070158443,0.6823726415011422
+sembench-cars,crash AND injury AND airbags,3,latency,full-k20,"combined:crash,injury,airbags",0.3182685697452441,0.95,0.019865581827366818,0.39731163654733637
