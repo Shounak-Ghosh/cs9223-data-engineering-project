@@ -123,6 +123,12 @@ def build_parser() -> argparse.ArgumentParser:
         default=0.95,
         help="Combined plan is allowed only if its sample decisions agree with independent ones at least this often",
     )
+    parser.add_argument(
+        "--tie-tolerance",
+        type=float,
+        default=0.0,
+        help="Choose the combined plan unless a sequential plan is predicted to be more than this fraction cheaper (0 = cheapest wins)",
+    )
     parser.add_argument("--threshold", type=float, default=THRESHOLD)
     parser.add_argument("--model", default=MODEL)
     parser.add_argument("--input-usd-per-million", type=float)
@@ -187,6 +193,8 @@ def main(argv: Sequence[str] | None = None) -> None:
         validate(records, sample_plans, 1, args.threshold, prompts)
         if not 0 <= args.agreement_threshold <= 1:
             raise ValueError("--agreement-threshold must be between 0 and 1")
+        if not args.tie_tolerance >= 0:
+            raise ValueError("--tie-tolerance must be >= 0")
         sample = draw_sample(records, args.k, args.seed)
         if not args.plan_only and len(sample) == len(records):
             raise ValueError(
@@ -254,6 +262,7 @@ def main(argv: Sequence[str] | None = None) -> None:
         "threshold": args.threshold,
         "objective": args.objective,
         "agreement_threshold": args.agreement_threshold,
+        **({"tie_tolerance": args.tie_tolerance} if args.tie_tolerance else {}),
         "k": args.k,
         "seed": args.seed,
         "mode": "plan_only"
@@ -334,6 +343,7 @@ def main(argv: Sequence[str] | None = None) -> None:
                 estimates,
                 objective=args.objective,
                 agreement_threshold=args.agreement_threshold,
+                tie_tolerance=args.tie_tolerance,
             )
             plan_doc = {"estimates": estimates, "choice": choice}
             write_json(out / "plan.json", plan_doc)

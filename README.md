@@ -92,3 +92,19 @@ uv run jev-collect --input data/sembench_medical.jsonl --task data/medical_task.
 
 See [Milestone 6 instructions](src/jev_milestone_6/README.md) for the dataset and
 label rules, run sequence, outputs, and results.
+
+# Milestone 7
+
+Failure analysis (0 API calls): when the optimizer picks the right plan, where its
+sample-based estimates fail, and whether combining questions changes Jev's answers,
+plus a tie-tolerance refinement (`--tie-tolerance`, default 0 = unchanged):
+
+```bash
+uv sync --locked
+uv run pytest -q
+uv run jev-failure-analysis --reports results/milestone6/*-replay-* \
+  --output-dir /tmp/failure-analysis
+```
+
+See [Milestone 7 instructions](src/jev_milestone_7/README.md) for the findings,
+failure-case tables, plots, and the tie-tolerance results.

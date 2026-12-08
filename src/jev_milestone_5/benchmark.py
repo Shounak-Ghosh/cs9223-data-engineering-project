@@ -61,6 +61,12 @@ def build_parser() -> argparse.ArgumentParser:
         "--objective", choices=sorted(OBJECTIVES), default="input_tokens"
     )
     parser.add_argument("--agreement-threshold", type=float, default=0.95)
+    parser.add_argument(
+        "--tie-tolerance",
+        type=float,
+        default=0.0,
+        help="Prefer the combined plan unless a sequential plan is predicted more than this fraction cheaper",
+    )
     parser.add_argument("--threshold", type=float, default=THRESHOLD)
     parser.add_argument("--input-usd-per-million", type=float)
     parser.add_argument("--output-usd-per-million", type=float)
@@ -96,6 +102,8 @@ def main(argv: Sequence[str] | None = None) -> None:
         parser.error("Supply both input and output token rates, or neither")
     if args.seeds < 1 or not 0 <= args.agreement_threshold <= 1:
         parser.error("--seeds must be positive and --agreement-threshold in [0, 1]")
+    if not args.tie_tolerance >= 0:
+        parser.error("--tie-tolerance must be >= 0")
     if args.output_dir.exists():
         parser.error(f"Output directory already exists: {args.output_dir}")
     try:
@@ -168,6 +176,7 @@ def main(argv: Sequence[str] | None = None) -> None:
                         guard_rows=g or k,
                         objective=objective,
                         agreement_threshold=args.agreement_threshold,
+                        tie_tolerance=args.tie_tolerance,
                     )
                     for seed in range(args.seeds)
                 ]
@@ -270,6 +279,7 @@ def main(argv: Sequence[str] | None = None) -> None:
             "guard_rows": args.guard_rows,
             "objective": objective,
             "agreement_threshold": args.agreement_threshold,
+            **({"tie_tolerance": args.tie_tolerance} if args.tie_tolerance else {}),
             "threshold": args.threshold,
             "pricing": vars(pricing) if pricing else None,
             "repeat_check": check_repeats(store),

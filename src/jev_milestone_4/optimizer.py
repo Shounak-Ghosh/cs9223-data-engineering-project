@@ -238,9 +238,21 @@ def independence_cost(
 
 
 def choose_plan(
-    estimates: dict[str, Any], *, objective: str, agreement_threshold: float
+    estimates: dict[str, Any],
+    *,
+    objective: str,
+    agreement_threshold: float,
+    tie_tolerance: float = 0.0,
 ) -> dict[str, Any]:
-    """Score every fixed order and the combined plan; pick the cheapest allowed."""
+    """Score every fixed order and the combined plan; pick the cheapest allowed.
+
+    With `tie_tolerance` t > 0, the combined plan is chosen whenever the quality
+    guard allows it and its predicted cost is within (1 + t) x the cheapest
+    prediction ("combine unless a sequential plan is clearly cheaper"). The
+    default t = 0 is the original rule.
+    """
+    if not (math.isfinite(tie_tolerance) and tie_tolerance >= 0):
+        raise ValueError("tie_tolerance must be a finite number >= 0")
     if objective not in OBJECTIVES:
         raise ValueError(
             f"Unknown objective {objective!r}; choose from {sorted(OBJECTIVES)}"
@@ -304,6 +316,17 @@ def choose_plan(
             c["plan"],
         ),
     )
+    combined_candidate = next(c for c in candidates if c["strategy"] == "combined")
+    tie_override = (
+        tie_tolerance > 0
+        and chosen["strategy"] != "combined"
+        and combined_candidate["allowed"]
+        and combined_candidate["predicted_cost_per_row"] is not None
+        and combined_candidate["predicted_cost_per_row"]
+        <= (1 + tie_tolerance) * chosen["predicted_cost_per_row"]
+    )
+    if tie_override:
+        chosen = combined_candidate
     ranked = sorted(
         candidates,
         key=lambda c: (
@@ -314,7 +337,7 @@ def choose_plan(
             c["plan"],
         ),
     )
-    return {
+    result = {
         "objective": objective,
         "agreement_threshold": agreement_threshold,
         "combined_agreement_with_independent": agreement,
@@ -323,6 +346,10 @@ def choose_plan(
         "chosen_filters": chosen["filters"],
         "candidates": ranked,
     }
+    if tie_tolerance > 0:  # recorded only when used, so t = 0 output is unchanged
+        result["tie_tolerance"] = tie_tolerance
+        result["tie_override"] = tie_override
+    return result
 
 
 def plan_from_choice(choice: dict[str, Any]) -> Plan:

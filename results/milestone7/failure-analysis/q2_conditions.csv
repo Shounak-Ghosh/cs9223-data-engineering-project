@@ -1,0 +1,11 @@
+objective,condition,seeds_with,failure_rate_with,failure_rate_without,tagged
+input_tokens,near_tie,160,0.63125,0.1638888888888889,101
+input_tokens,zero_pass,40,0.875,0.2604166666666667,35
+input_tokens,selectivity_error,229,0.31004366812227074,0.30584192439862545,71
+input_tokens,cost_noise,14,0.5714285714285714,0.30039525691699603,8
+input_tokens,guard_rejected,2,1.0,0.305019305019305,2
+latency,near_tie,120,0.525,0.31,51
+latency,zero_pass,40,0.475,0.35,19
+latency,selectivity_error,229,0.3537117903930131,0.3642611683848797,81
+latency,cost_noise,222,0.5405405405405406,0.22483221476510068,120
+latency,guard_rejected,2,1.0,0.35714285714285715,2
